@@ -12,43 +12,44 @@
   "page_number": null,
   "fields": {
     "document_type": {
-      "status": "uncertain",
-      "value": null,
-      "evidence": [],
-      "notes": "TODO"
+      "status": "present",
+      "value": "award_decision",
+      "evidence": [
+        {"page": 1, "text": "Την έγκριση της σύμβασης ανάθεσης έργου με τα παρακάτω στοιχεία", "source_kind": "digital"}
+      ],
+      "notes": "Approval of a new work contract."
     },
     "issuing_authority": {
-      "status": "uncertain",
-      "value": null,
-      "evidence": [],
-      "notes": "TODO"
+      "status": "present",
+      "value": "Διοικητικό Συμβούλιο του Εθνικού Αστεροσκοπείου Αθηνών",
+      "evidence": [
+        {"page": 1, "text": "Το Διοικητικό Συμβούλιο του Εθνικού Αστεροσκοπείου Αθηνών στη Συνεδρίασή του", "source_kind": "digital"}
+      ],
+      "notes": "Deciding body; 'Ειδικός Λογαριασμός Κονδυλίων Έρευνας' is the administrative unit in the header."
     },
     "recipient": {
-      "status": "uncertain",
+      "status": "not_present",
       "value": null,
       "evidence": [],
-      "notes": "TODO"
+      "notes": "No explicit addressee (no ΠΡΟΣ)."
     },
     "contractor": {
-      "status": "uncertain",
-      "value": null,
-      "evidence": [],
-      "notes": "TODO"
+      "status": "present",
+      "value": "ΓΕΩΡΓΙΟΥ ΣΤΡ. ΑΘΑΝΑΣΙΟΣ",
+      "evidence": [
+        {"page": 1, "text": "ΓΕΩΡΓΙΟΥ ΣΤΡ. ΑΘΑΝΑΣΙΟΣ", "source_kind": "digital"}
+      ],
+      "notes": "Listed as 'Συμβαλλόμενος'. Surname ΓΕΩΡΓΙΟΥ is not a genitive. Object is a travel allowance formalized as a work contract. ΜΑΡΙΝΟΥ ΙΩΑ. ΕΛΕΝΗ is the scientific lead."
     },
     "contractor_tax_id": {
-      "status": "uncertain",
+      "status": "not_present",
       "value": null,
       "evidence": [],
-      "notes": "TODO"
+      "notes": "No AFM in the document."
     }
   },
   "financial_observations": [],
-  "review": {
-    "status": "pending",
-    "reviewer": null,
-    "reviewed_at": null,
-    "notes": ""
-  },
+  "review": {"status": "verified", "reviewer": "N. Tiniakos", "reviewed_at": "2026-11-30", "notes": ""},
   "annotation_hints": {
     "stratum": "contracts",
     "diavgeia_type": "Γ.3.4",

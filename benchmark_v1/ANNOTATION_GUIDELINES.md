@@ -62,3 +62,16 @@ The above observations came from supplied extracted-text review material, not an
 - Individual service providers in concluded work/service contracts count as `contractor` under the operational definition above. Record a note about their role; do not treat the issuing body’s tax ID as `contractor_tax_id`.
 - All nine records are draft candidate labels transcribed from supplied page images; `review.status=pending`, not human-verified.
 - Do not score these pilot development annotations as held-out test results.
+
+
+## Test-set annotation decisions (v1)
+
+- Contract amendments / extensions decided by a body → `administrative_decision` (not `contract`, not `award_decision`).
+- Names are recorded verbatim as written (including patronymic abbreviations, e.g. «ΣΤΡΑΤΑΚΟΣ ΕΥΑ. ΓΕΩΡΓΙΟΣ»).
+  If a name appears only in genitive, the value is the nominative and the evidence quotes the genitive.
+- Counterparty of a work contract listed as «Συμβαλλόμενος» counts as contractor; scientific leads and signatories do not.
+- Issuing authority = the body that takes the decision (e.g. Research Committee), not the administrative unit in the header.
+
+- Approval of a **new** contract / award → `award_decision`; amendment or extension of an existing one → `administrative_decision`.
+- When a board (Δ.Σ., Επιτροπή Ερευνών) decides, the board is the issuing authority; the special account / unit in the header is not.
+- Contractual role follows the document's formal designation («Συμβαλλόμενος»), even when the object is an allowance; note it.

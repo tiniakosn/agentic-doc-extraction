@@ -12,43 +12,44 @@
   "page_number": null,
   "fields": {
     "document_type": {
-      "status": "uncertain",
-      "value": null,
-      "evidence": [],
-      "notes": "TODO"
+      "status": "present",
+      "value": "administrative_decision",
+      "evidence": [
+        {"page": 1, "text": "Την τροποποίηση της υπ. αρίθμ. 2928 σύμβασης ανάθεσης έργου", "source_kind": "digital"}
+      ],
+      "notes": "Decision amending an existing work contract; not the contract itself, not a new award."
     },
     "issuing_authority": {
-      "status": "uncertain",
-      "value": null,
-      "evidence": [],
-      "notes": "TODO"
+      "status": "present",
+      "value": "Επιτροπή Ερευνών του Ειδικού Λογαριασμού Κονδυλίων Έρευνας ΠΑ.ΠΕΙ.",
+      "evidence": [
+        {"page": 1, "text": "Η Επιτροπή Ερευνών του Ειδικού Λογαριασμού Κονδυλίων Έρευνας ΠΑ.ΠΕΙ. στη Συνεδρίασή", "source_kind": "digital"}
+      ],
+      "notes": "Decision taken by the Research Committee; Μ.Ο.Δ.Υ. ΕΛΚΕ is the administrative unit in the header."
     },
     "recipient": {
-      "status": "uncertain",
+      "status": "not_present",
       "value": null,
       "evidence": [],
-      "notes": "TODO"
+      "notes": "No explicit addressee (no ΠΡΟΣ)."
     },
     "contractor": {
-      "status": "uncertain",
-      "value": null,
-      "evidence": [],
-      "notes": "TODO"
+      "status": "present",
+      "value": "ΣΤΡΑΤΑΚΟΣ ΕΥΑ. ΓΕΩΡΓΙΟΣ",
+      "evidence": [
+        {"page": 1, "text": "ΣΤΡΑΤΑΚΟΣ ΕΥΑ. ΓΕΩΡΓΙΟΣ", "source_kind": "digital"}
+      ],
+      "notes": "Listed as 'Συμβαλλόμενος' of work contract 2928 (individual service provider). ΚΑΝΑΤΑΣ ΓΕΩ. ΑΘΑΝΑΣΙΟΣ is the scientific lead, not the contractor."
     },
     "contractor_tax_id": {
-      "status": "uncertain",
+      "status": "not_present",
       "value": null,
       "evidence": [],
-      "notes": "TODO"
+      "notes": "No AFM in the document."
     }
   },
   "financial_observations": [],
-  "review": {
-    "status": "pending",
-    "reviewer": null,
-    "reviewed_at": null,
-    "notes": ""
-  },
+  "review": {"status": "verified", "reviewer": "N. Tiniakos", "reviewed_at": "2026-11-30", "notes": ""},
   "annotation_hints": {
     "stratum": "contracts",
     "diavgeia_type": "Γ.3.4",
