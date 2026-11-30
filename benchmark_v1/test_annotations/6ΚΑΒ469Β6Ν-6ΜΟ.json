@@ -10,16 +10,15 @@
   },
   "scope": "document",
   "page_number": null,
-  "fields": 
-  {
-  "document_type": {"status": "present", "value": "administrative_decision", "notes": "Έγκριση μετάθεσης χρόνου παράδοσης/τροποποίησης σύμβασης → κανόνας τροποποίησης"},
-  "issuing_authority": {"status": "present", "value": "Επιτροπή Ερευνών", "notes": "Όργανο του ΕΛΚΕ Πολυτεχνείου Κρήτης (απόφαση οργάνου → το όργανο)"},
-  "recipient": {"status": "not_present", "value": null, "notes": ""},
-  "contractor": {"status": "present", "value": "VECTOR TECHNOLOGIES Ε.Π.Ε.", "notes": "Πλήρης επωνυμία σελ. 6: VECTOR TECHNOLOGIES ΕΙΣΑΓΩΓΗ & ΕΜΠΟΡΙΑ ΗΛΕΚΤΡΟΝΙΚΩΝ ΣΥΣΤΗΜΑΤΩΝ ΕΤΑΙΡΕΙΑ ΠΕΡΙΟΡΙΣΜΕΝΗΣ ΕΥΘΥΝΗΣ"},
-  "contractor_tax_id": {"status": "present", "value": "998870930", "notes": "σελ. 6. Distractor: 090087411 = ΑΦΜ Πολυτεχνείου"}
+  "fields": {
+    "document_type": {"status": "present", "value": "administrative_decision", "evidence": [{"page": 4, "text": "την έγκριση της μετάθεσης", "source_kind": "digital"}], "notes": "Έγκριση μετάθεσης χρόνου παράδοσης / τροποποίηση σύμβασης → administrative_decision"},
+    "issuing_authority": {"status": "present", "value": "Επιτροπή Ερευνών", "evidence": [{"page": 4, "text": "η Επιτροπή Ερευνών, μετά από συζήτηση", "source_kind": "digital"}], "notes": "Όργανο του ΕΛΚΕ Πολυτεχνείου Κρήτης (απόφαση οργάνου → το όργανο)"},
+    "recipient": {"status": "not_present", "value": null, "evidence": [], "notes": ""},
+    "contractor": {"status": "present", "value": "VECTOR TECHNOLOGIES Ε.Π.Ε.", "evidence": [{"page": 2, "text": "η εταιρεία «VECTOR TECHNOLOGIES Ε.Π.Ε.» κηρύχθηκε ανάδοχος", "source_kind": "digital"}], "notes": "Πλήρης επωνυμία σελ. 6: VECTOR TECHNOLOGIES ΕΙΣΑΓΩΓΗ & ΕΜΠΟΡΙΑ ΗΛΕΚΤΡΟΝΙΚΩΝ ΣΥΣΤΗΜΑΤΩΝ ΕΤΑΙΡΕΙΑ ΠΕΡΙΟΡΙΣΜΕΝΗΣ ΕΥΘΥΝΗΣ"},
+    "contractor_tax_id": {"status": "present", "value": "998870930", "evidence": [{"page": 6, "text": "με ΑΦΜ: 998870930", "source_kind": "digital"}], "notes": "Distractor: 090087411 = ΑΦΜ Πολυτεχνείου"}
   },
   "financial_observations": [],
-  "review": {"status": "verified", "reviewer": "N. Tiniakos", "reviewed_at": "2026-11-30", "notes": ""},
+  "review": {"status": "verified", "reviewer": "N. Tiniakos", "reviewed_at": "2026-11-30", "notes": "none"},
   "annotation_hints": {
     "stratum": "assignments",
     "diavgeia_type": "Δ.1",

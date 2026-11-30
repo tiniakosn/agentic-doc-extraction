@@ -11,44 +11,14 @@
   "scope": "document",
   "page_number": null,
   "fields": {
-    "document_type": {
-      "status": "uncertain",
-      "value": null,
-      "evidence": [],
-      "notes": "TODO"
-    },
-    "issuing_authority": {
-      "status": "uncertain",
-      "value": null,
-      "evidence": [],
-      "notes": "TODO"
-    },
-    "recipient": {
-      "status": "uncertain",
-      "value": null,
-      "evidence": [],
-      "notes": "TODO"
-    },
-    "contractor": {
-      "status": "uncertain",
-      "value": null,
-      "evidence": [],
-      "notes": "TODO"
-    },
-    "contractor_tax_id": {
-      "status": "uncertain",
-      "value": null,
-      "evidence": [],
-      "notes": "TODO"
-    }
+    "document_type": {"status": "present", "value": "award_decision", "evidence": [{"page": 1, "text": "Απόφαση Απευθείας Ανάθεσης", "source_kind": "digital"}], "notes": ""},
+    "issuing_authority": {"status": "present", "value": "79 ΕΠΙΛΑΡΧΙΑ ΑΡΜΑΤΩΝ ΕΘΝΟΦΥΛΑΚΗΣ", "evidence": [{"page": 1, "text": "79 ΕΠΙΛΑΡΧΙΑ ΑΡΜΑΤΩΝ", "source_kind": "digital"}, {"page": 1, "text": "ΕΘΝΟΦΥΛΑΚΗΣ", "source_kind": "digital"}], "notes": "Ακρωνύμιο στο κείμενο: 79 ΕΑΡΜΕΘ (lenient)"},
+    "recipient": {"status": "uncertain", "value": null, "evidence": [{"page": 1, "text": "Πίνακα Αποδεκτών", "source_kind": "digital"}], "notes": "ΠΡΟΣ: Πίνακα Αποδεκτών· για ενέργεια ο ανάδοχος (ΣΑΜΟΞΥΛ). Κανόνας: Πίνακας Αποδεκτών → uncertain"},
+    "contractor": {"status": "present", "value": "ΣΑΜΟΞΥΛ Α.Β.Ε.Ε. ΔΗΜ. ΣΑΡΑΝΤΟΥ & ΥΙΟΙ", "evidence": [{"page": 2, "text": "ΣΑΜΟΞΥΛ Α.Β.Ε.Ε. ΔΗΜ. ΣΑΡΑΝΤΟΥ & ΥΙΟΙ", "source_kind": "digital"}], "notes": "Στο κείμενο η επωνυμία συνεχίζεται με δραστηριότητα/διεύθυνση"},
+    "contractor_tax_id": {"status": "present", "value": "094402885", "evidence": [{"page": 1, "text": "094402885", "source_kind": "digital"}], "notes": "Το «ΑΦΜ» και ο αριθμός είναι σε διαφορετικές γραμμές"}
   },
   "financial_observations": [],
-  "review": {
-    "status": "pending",
-    "reviewer": null,
-    "reviewed_at": null,
-    "notes": ""
-  },
+  "review": {"status": "verified", "reviewer": "N. Tiniakos", "reviewed_at": "2026-11-30", "notes": ""},
   "annotation_hints": {
     "stratum": "assignments",
     "diavgeia_type": "Δ.1",

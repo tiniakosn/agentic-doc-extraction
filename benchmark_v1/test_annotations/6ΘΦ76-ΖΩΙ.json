@@ -11,11 +11,11 @@
   "scope": "document",
   "page_number": null,
   "fields": {
-    "document_type": {"status": "present", "value": "award_decision", "notes": "Απόφαση απευθείας ανάθεσης"},
-    "issuing_authority": {"status": "present", "value": "ΛΟΧΟΣ ΣΤΡΑΤΗΓΕΙΟΥ", "notes": "Σημ. 7 «Αναθέτουσα Αρχή: ΛΟΧΟΣ ΣΤΡΑΤΗΓΕΙΟΥ/ΜΕΡΑΡΧΙΑ ΥΠΟΣΤΗΡΙΞΗΣ ΒΑΣΗΣ». Lenient: και οι δύο μορφές"},
-    "recipient": {"status": "uncertain", "value": "Βασιλέρης Αλέξανδρος και ΣΙΑ Ε.Ε", "notes": "ΠΡΟΣ: Πίνακας Αποδεκτών· σελ. 3 «Αποδέκτες για Ενέργεια» = ο ανάδοχος. Χρειάζεται απόφασή σου"},
-    "contractor": {"status": "present", "value": "Βασιλέρης Αλέξανδρος και ΣΙΑ Ε.Ε", "notes": "σελ. 2"},
-    "contractor_tax_id": {"status": "present", "value": "093747459", "notes": "σελ. 2 και 3"}
+    "document_type": {"status": "present", "value": "award_decision", "evidence": [{"page": 1, "text": "Απόφαση Απευθείας Ανάθεσης", "source_kind": "digital"}], "notes": ""},
+    "issuing_authority": {"status": "present", "value": "ΛΟΧΟΣ ΣΤΡΑΤΗΓΕΙΟΥ", "evidence": [{"page": 2, "text": "Στοιχεία Αναθέτουσας Αρχής: ΛΟΧΟΣ ΣΤΡΑΤΗΓΕΙΟΥ/ΜΕΡΑΡΧΙΑ", "source_kind": "digital"}], "notes": "Αναθέτουσα Αρχή = issuing. Lenient: ΛΟΧΟΣ ΣΤΡΑΤΗΓΕΙΟΥ/ΜΕΡΑΡΧΙΑ ΥΠΟΣΤΗΡΙΞΗΣ ΒΑΣΗΣ"},
+    "recipient": {"status": "uncertain", "value": null, "evidence": [{"page": 3, "text": "Αποδέκτες για Ενέργεια", "source_kind": "digital"}], "notes": "ΠΡΟΣ: Πίνακας Αποδεκτών· για ενέργεια ο ανάδοχος (Βασιλέρης Αλέξανδρος και ΣΙΑ Ε.Ε). Κανόνας: Πίνακας Αποδεκτών → uncertain"},
+    "contractor": {"status": "present", "value": "Βασιλέρης Αλέξανδρος και ΣΙΑ Ε.Ε", "evidence": [{"page": 2, "text": "επιχείρηση Βασιλέρης Αλέξανδρος και", "source_kind": "digital"}], "notes": ""},
+    "contractor_tax_id": {"status": "present", "value": "093747459", "evidence": [{"page": 2, "text": "ΑΦΜ 093747459", "source_kind": "digital"}], "notes": ""}
   },
   "financial_observations": [],
   "review": {"status": "verified", "reviewer": "N. Tiniakos", "reviewed_at": "2026-11-30", "notes": ""},
