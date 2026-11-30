@@ -96,6 +96,7 @@ def main():
     parser.add_argument("--resume", type=Path, default=None)
     parser.add_argument("--no-reflection", action="store_true")
     parser.add_argument("--no-vlm-escalation", action="store_true")
+    parser.add_argument("--no-cross-modal", action="store_true")
     args = parser.parse_args()
 
     if args.limit is not None and args.limit < 1:
@@ -139,6 +140,7 @@ def main():
             "config": {
                 "reflection_enabled": not args.no_reflection,
                 "vlm_escalation_enabled": not args.no_vlm_escalation,
+                "cross_modal_enabled": not args.no_cross_modal,
             },
             "results": [],
         }
@@ -165,6 +167,7 @@ def main():
             "retry_count": 0,
             "reflection_enabled": not args.no_reflection,
             "vlm_escalation_enabled": not args.no_vlm_escalation,
+            "cross_modal_enabled": not args.no_cross_modal,
         }
 
         start = perf_counter()
