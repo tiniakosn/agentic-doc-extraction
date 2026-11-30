@@ -193,6 +193,7 @@ def main():
                 ),
                 "final_decisions": result.get("final_decisions"),
                 "evidence_repairs": result.get("evidence_repairs"),
+                "cross_modal": result.get("cross_modal"),
                 "retry_count": result.get("retry_count", 0),
                 "correction_history": result.get(
                     "correction_history", []
