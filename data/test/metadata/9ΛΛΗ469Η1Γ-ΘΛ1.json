@@ -1,0 +1,53 @@
+{
+  "source": "diavgeia",
+  "ada": "9ΛΛΗ469Η1Γ-ΘΛ1",
+  "collected_at": "2026-11-30T16:52:31.262778+00:00",
+  "pdf_sha256": "63e4bca273ea4bfc133f43af7e55e78ca998aa57b3b1d96487c9161639a6eac1",
+  "pdf_size_bytes": 753988,
+  "page_count": 2,
+  "decision": {
+    "protocolNumber": "4500089126",
+    "adam": null,
+    "subject": "ΑΕΡΟΠΟΡΙΚΗ ΜΕΤΑΦΟΡΑ ΥΛΙΚΩΝ ΑΠΟ ΤΟΝ ΟΙΚΟ OLYMPIC AVIATION ΣΤΗΝ ΚΑΛΙΦΟΡΝΙΑ ΤΩΝ Η.Π.Α. ΕΩΣ ΤΟ ΑΕΡΟΔΡΟΜΙΟ ΑΘΗΝΩΝ ΕΛ. ΒΕΝΙΖΕΛΟΣ",
+    "issueDate": 1750377600000,
+    "organizationId": "99221129",
+    "signerIds": [
+      "100097808"
+    ],
+    "unitIds": [
+      "100097807"
+    ],
+    "decisionTypeId": "Δ.1",
+    "thematicCategoryIds": [
+      "68"
+    ],
+    "extraFieldValues": {
+      "person": [],
+      "awardAmount": {
+        "amount": 460.0,
+        "currency": "EUR"
+      },
+      "assignmentType": "Υπηρεσίες",
+      "cpv": [
+        "60400000-2"
+      ],
+      "textRelatedADA": null,
+      "relatedDecisions": [],
+      "documentType": "ΠΡΑΞΗ",
+      "adam": null,
+      "decisionDocumentHash": null
+    },
+    "privateData": false,
+    "ada": "9ΛΛΗ469Η1Γ-ΘΛ1",
+    "publishTimestamp": 1755063671247,
+    "submissionTimestamp": 1755063671247,
+    "versionId": "888c8041-17f6-4fca-a2af-629775148c7e",
+    "status": "PUBLISHED",
+    "url": "https://diavgeia.gov.gr/luminapi/api/decisions/9ΛΛΗ469Η1Γ-ΘΛ1",
+    "documentUrl": "https://diavgeia.gov.gr/doc/9ΛΛΗ469Η1Γ-ΘΛ1",
+    "documentChecksum": null,
+    "attachments": [],
+    "warnings": null,
+    "correctedVersionId": null
+  }
+}

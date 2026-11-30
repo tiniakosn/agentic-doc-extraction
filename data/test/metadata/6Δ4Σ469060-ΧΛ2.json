@@ -1,0 +1,54 @@
+{
+  "source": "diavgeia",
+  "ada": "6Δ4Σ469060-ΧΛ2",
+  "collected_at": "2026-11-30T16:53:38.551444+00:00",
+  "pdf_sha256": "dd1e061f19e82c8e4841cb1dca6b4bd9cd2b35d6359908a5d989e8345a174b60",
+  "pdf_size_bytes": 1048382,
+  "page_count": 4,
+  "decision": {
+    "protocolNumber": "Λ223/2025",
+    "adam": null,
+    "subject": "ΠΡΟΣΚΛΗΣΗ Λ223/2025\nΕΚΔΗΛΩΣΗΣ ΕΝΔΙΑΦΕΡΟΝΤΟΣ ΓΙΑ ΠΡΟΜΗΘΕΙΑ «ΔΙΑΤΑΞΕΙΣ ΕΝΔΟΣΚΟΠΙΑΣ & ΕΝΔΟΧΕΙΡΟΥΡΓΙΚΗΣ» ΤΟΥ\nΠ.Γ.Ν. ΛΑΡΙΣΑΣ, ΣΥΝΟΛΙΚΗΣ ΠΡΟΫΠΟΛΟΓΙΖΟΜΕΝΗΣ ΔΑΠΑΝΗΣ 35.468,20€ ΜΕ ΤΟ ΦΠΑ ΜΕ ΚΡΙΤΗΡΙΟ\nΚΑΤΑΚΥΡΩΣΗΣ ΤΗΝ ΠΛΕΟΝ ΣΥΜΦΕΡΟΥΣΑ ΑΠΟ ΟΙΚΟΝΟΜΙΚΗ ΑΠΟΨΗ ΠΡΟΣΦΟΡΑ ΜΟΝΟ ΒΑΣΕΙ ΤΙΜΗΣ",
+    "issueDate": 1750723200000,
+    "organizationId": "99222012",
+    "signerIds": [
+      "100098362"
+    ],
+    "unitIds": [
+      "91863"
+    ],
+    "decisionTypeId": "Δ.2.1",
+    "thematicCategoryIds": [
+      "10004"
+    ],
+    "extraFieldValues": {
+      "cpv": [
+        "33168000-5"
+      ],
+      "contestProgressType": "Πρόχειρος",
+      "manifestSelectionCriterion": "Συμφερότερη από οικονομικής άποψης",
+      "manifestContractType": "Προμήθειες",
+      "orgBudgetCode": "Τακτικός Προϋπολογισμός",
+      "estimatedAmount": {
+        "currency": "EUR"
+      },
+      "textRelatedADA": null,
+      "relatedDecisions": [],
+      "documentType": "ΠΡΑΞΗ",
+      "adam": null,
+      "decisionDocumentHash": null
+    },
+    "privateData": false,
+    "ada": "6Δ4Σ469060-ΧΛ2",
+    "publishTimestamp": 1750746597207,
+    "submissionTimestamp": 1750746597207,
+    "versionId": "39ed4988-d515-468f-8719-0c2c9bed9b3d",
+    "status": "PUBLISHED",
+    "url": "https://diavgeia.gov.gr/luminapi/api/decisions/6Δ4Σ469060-ΧΛ2",
+    "documentUrl": "https://diavgeia.gov.gr/doc/6Δ4Σ469060-ΧΛ2",
+    "documentChecksum": null,
+    "attachments": [],
+    "warnings": null,
+    "correctedVersionId": null
+  }
+}

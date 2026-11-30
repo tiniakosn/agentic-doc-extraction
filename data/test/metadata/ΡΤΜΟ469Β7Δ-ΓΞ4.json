@@ -1,0 +1,55 @@
+{
+  "source": "diavgeia",
+  "ada": "ΡΤΜΟ469Β7Δ-ΓΞ4",
+  "collected_at": "2026-11-30T16:54:02.037913+00:00",
+  "pdf_sha256": "938a281e905a330683f87cec3afd607c9b025aaf47d1bb49656068d2d90a1222",
+  "pdf_size_bytes": 536749,
+  "page_count": 2,
+  "decision": {
+    "protocolNumber": "11483/2025",
+    "adam": null,
+    "subject": "Σύμβαση Πρόσθετης Απασχόλησης #31172 #156590",
+    "issueDate": 1747180800000,
+    "organizationId": "99206924",
+    "signerIds": [
+      "100036306"
+    ],
+    "unitIds": [
+      "73149"
+    ],
+    "decisionTypeId": "Γ.3.4",
+    "thematicCategoryIds": [
+      "44"
+    ],
+    "extraFieldValues": {
+      "contractType": "Σύμβαση Έργου",
+      "numberOfPeople": 1,
+      "financedProject": null,
+      "person": [
+        {
+          "afm": "",
+          "name": "ΠΛΥΜΑΚΗΣ ΙΩΣΗΦ"
+        }
+      ],
+      "contractAmount": {
+        "amount": 6000.0,
+        "currency": "EUR"
+      },
+      "duration": "14/05/2025 - 15/04/2026",
+      "relatedDecisions": null,
+      "documentType": "ΠΡΑΞΗ"
+    },
+    "privateData": true,
+    "ada": "ΡΤΜΟ469Β7Δ-ΓΞ4",
+    "publishTimestamp": 1771261370095,
+    "submissionTimestamp": 1771261370095,
+    "versionId": "cf923f6e-d09e-45de-bc08-5ea7162f10c8",
+    "status": "PUBLISHED",
+    "url": "https://diavgeia.gov.gr/luminapi/api/decisions/ΡΤΜΟ469Β7Δ-ΓΞ4",
+    "documentUrl": "https://diavgeia.gov.gr/doc/ΡΤΜΟ469Β7Δ-ΓΞ4",
+    "documentChecksum": null,
+    "attachments": [],
+    "warnings": null,
+    "correctedVersionId": null
+  }
+}

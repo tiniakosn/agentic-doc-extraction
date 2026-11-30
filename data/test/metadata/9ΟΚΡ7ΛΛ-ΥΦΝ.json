@@ -1,0 +1,59 @@
+{
+  "source": "diavgeia",
+  "ada": "9ΟΚΡ7ΛΛ-ΥΦΝ",
+  "collected_at": "2026-11-30T16:53:28.188477+00:00",
+  "pdf_sha256": "bbc6a1464087a25f0745180a4a61634bf8b2f41d1e498d4884b71ae4777dd7d5",
+  "pdf_size_bytes": 945657,
+  "page_count": 2,
+  "decision": {
+    "protocolNumber": "Φ2.3.3/7/449443(1532)/24-06-25",
+    "adam": null,
+    "subject": "Περίληψη Διακήρυξης του έργου:«Εργασίες αποκατάστασης οδοστρώματος και συμπλήρωση σήμανσης – ασφάλειας της Ε.Ο.4 : Αλεξάνδρεια − Βέροια – Ανατολική παράκαμψη Βέροιας − Όρια Ν. Κοζάνης»",
+    "issueDate": 1750723200000,
+    "organizationId": "5009",
+    "signerIds": [
+      "100086359"
+    ],
+    "unitIds": [
+      "100086357"
+    ],
+    "decisionTypeId": "Δ.2.1",
+    "thematicCategoryIds": [
+      "16"
+    ],
+    "extraFieldValues": {
+      "cpv": [
+        "45233141-9"
+      ],
+      "contestProgressType": "Ανοικτός",
+      "manifestSelectionCriterion": "Χαμηλότερη Τιμή",
+      "manifestContractType": "Έργα",
+      "orgBudgetCode": "Τακτικός Προϋπολογισμός",
+      "estimatedAmount": {
+        "amount": 1370967.74,
+        "currency": "EUR"
+      },
+      "textRelatedADA": "61Μ47ΛΛ-Χ6Ρ",
+      "relatedDecisions": [
+        {
+          "relatedDecisionsADA": "9Θ257ΛΛ-0Ξ6"
+        }
+      ],
+      "documentType": "ΠΡΑΞΗ",
+      "adam": null,
+      "decisionDocumentHash": null
+    },
+    "privateData": false,
+    "ada": "9ΟΚΡ7ΛΛ-ΥΦΝ",
+    "publishTimestamp": 1750769503380,
+    "submissionTimestamp": 1750769503380,
+    "versionId": "4db7e394-438a-4fa8-96cb-bf5b935b9bef",
+    "status": "PUBLISHED",
+    "url": "https://diavgeia.gov.gr/luminapi/api/decisions/9ΟΚΡ7ΛΛ-ΥΦΝ",
+    "documentUrl": "https://diavgeia.gov.gr/doc/9ΟΚΡ7ΛΛ-ΥΦΝ",
+    "documentChecksum": null,
+    "attachments": [],
+    "warnings": null,
+    "correctedVersionId": null
+  }
+}

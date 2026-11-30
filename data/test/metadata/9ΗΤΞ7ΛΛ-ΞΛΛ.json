@@ -1,0 +1,50 @@
+{
+  "source": "diavgeia",
+  "ada": "9ΗΤΞ7ΛΛ-ΞΛΛ",
+  "collected_at": "2026-11-30T16:52:48.692800+00:00",
+  "pdf_sha256": "6f7a4eaf1bc0bcd898286ee14657b1f0930a42c0b772cf9450081a87de15ba50",
+  "pdf_size_bytes": 905708,
+  "page_count": 3,
+  "decision": {
+    "protocolNumber": "ΠΚΜ425601(2266)",
+    "adam": null,
+    "subject": "Συντήρηση των ανελκυστήρων των υπηρεσιών της Π.Ε. Πέλλας, καθώς και των υπηρεσιών του Υπουργείου Παιδείας, συνολικής δαπάνης 7.000,00€ συμπεριλαμβανομένου του Φ.Π.Α. 24%",
+    "issueDate": 1750118400000,
+    "organizationId": "5009",
+    "signerIds": [
+      "100050298"
+    ],
+    "unitIds": [
+      "100026238"
+    ],
+    "decisionTypeId": "Δ.1",
+    "thematicCategoryIds": [
+      "20"
+    ],
+    "extraFieldValues": {
+      "person": [],
+      "awardAmount": {
+        "currency": "EUR"
+      },
+      "assignmentType": "Υπηρεσίες",
+      "cpv": null,
+      "textRelatedADA": null,
+      "relatedDecisions": [],
+      "documentType": "ΠΡΑΞΗ",
+      "adam": null,
+      "decisionDocumentHash": null
+    },
+    "privateData": false,
+    "ada": "9ΗΤΞ7ΛΛ-ΞΛΛ",
+    "publishTimestamp": 1750154426374,
+    "submissionTimestamp": 1758021279242,
+    "versionId": "63eeff6d-88b6-415c-8a8e-78dd4b7fc833",
+    "status": "PUBLISHED",
+    "url": "https://diavgeia.gov.gr/luminapi/api/decisions/9ΗΤΞ7ΛΛ-ΞΛΛ",
+    "documentUrl": "https://diavgeia.gov.gr/doc/9ΗΤΞ7ΛΛ-ΞΛΛ",
+    "documentChecksum": null,
+    "attachments": [],
+    "warnings": null,
+    "correctedVersionId": "e615f620-c3a7-41bb-a0ba-d8be8be279e4"
+  }
+}

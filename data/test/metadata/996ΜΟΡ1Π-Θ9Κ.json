@@ -1,0 +1,49 @@
+{
+  "source": "diavgeia",
+  "ada": "996ΜΟΡ1Π-Θ9Κ",
+  "collected_at": "2026-11-30T16:54:03.246032+00:00",
+  "pdf_sha256": "a885dd855950aef87fd88776ebd57ed36dadf19352f1720ec0c689ab71c8cf7b",
+  "pdf_size_bytes": 322771,
+  "page_count": 1,
+  "decision": {
+    "protocolNumber": "32655",
+    "adam": null,
+    "subject": "ΠΕΡΙΛΗΨΗ ΠΑΡΑΤΑΣΗΣ ΣΥΜΒΑΣΗΣ Ι.Δ.Ο.Χ. ΕΠΙΚΟΥΡΙΚΟΥ ΠΡΟΣΩΠΙΚΟΥ, Δ.Ε. ΠΛΗΡΩΜΑΤΩΝ ΑΣΘΕΝΟΦΟΡΩΝ - ΣΦΥΡΙΔΑΚΗΣ",
+    "issueDate": 1746403200000,
+    "organizationId": "50184",
+    "signerIds": [
+      "100058426"
+    ],
+    "unitIds": [
+      "77457"
+    ],
+    "decisionTypeId": "Γ.3.4",
+    "thematicCategoryIds": [
+      "44",
+      "10004",
+      "10007"
+    ],
+    "extraFieldValues": {
+      "contractType": "Σύμβαση Ιδιωτικού Δικαίου Ορισμένου Χρόνου",
+      "numberOfPeople": 1,
+      "financedProject": false,
+      "person": null,
+      "contractAmount": null,
+      "duration": null,
+      "relatedDecisions": [],
+      "documentType": "ΠΡΑΞΗ"
+    },
+    "privateData": false,
+    "ada": "996ΜΟΡ1Π-Θ9Κ",
+    "publishTimestamp": 1770895631557,
+    "submissionTimestamp": 1770895631557,
+    "versionId": "3fa518e2-3d3e-4a3c-b1e8-5c3919c6e36c",
+    "status": "PUBLISHED",
+    "url": "https://diavgeia.gov.gr/luminapi/api/decisions/996ΜΟΡ1Π-Θ9Κ",
+    "documentUrl": "https://diavgeia.gov.gr/doc/996ΜΟΡ1Π-Θ9Κ",
+    "documentChecksum": null,
+    "attachments": [],
+    "warnings": null,
+    "correctedVersionId": null
+  }
+}

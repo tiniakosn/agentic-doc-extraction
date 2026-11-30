@@ -1,0 +1,60 @@
+{
+  "source": "diavgeia",
+  "ada": "951646ΨΧΕΔ-Η0Χ",
+  "collected_at": "2026-11-30T16:53:02.280748+00:00",
+  "pdf_sha256": "2da4925f5c50f125ffc95d9d378dd8bc794426c788ecbd634c4447cfd60107b0",
+  "pdf_size_bytes": 814220,
+  "page_count": 2,
+  "decision": {
+    "protocolNumber": "9046273",
+    "adam": null,
+    "subject": "Αναγγελία κατακύρωσης προμήθειας και εγκατάστασης υλικών-ανταλλακτικών στο ΚΗΙ 7011",
+    "issueDate": 1750118400000,
+    "organizationId": "99200192",
+    "signerIds": [
+      "100056006"
+    ],
+    "unitIds": [
+      "90579"
+    ],
+    "decisionTypeId": "Δ.2.2",
+    "thematicCategoryIds": [
+      "48"
+    ],
+    "extraFieldValues": {
+      "person": [
+        {
+          "afm": "112407710",
+          "name": "ΒΛΑΧΑΚΗΣ,,ΑΘΑΝΑΣΙΟΣ,ΚΩΝΣΤΑΝΤΙΝΟΣ",
+          "afmType": "EL",
+          "enterName": false
+        }
+      ],
+      "awardAmount": {
+        "amount": 496.0,
+        "currency": "EUR"
+      },
+      "textRelatedADA": null,
+      "relatedDecisions": [
+        {
+          "relatedDecisionsADA": "Ψ25Β46ΨΧΕΔ-63Ν"
+        }
+      ],
+      "documentType": "ΠΡΑΞΗ",
+      "adam": null,
+      "decisionDocumentHash": null
+    },
+    "privateData": false,
+    "ada": "951646ΨΧΕΔ-Η0Χ",
+    "publishTimestamp": 1750929075474,
+    "submissionTimestamp": 1750929075474,
+    "versionId": "cd033f9a-225c-4952-af4d-7f1073c5893e",
+    "status": "PUBLISHED",
+    "url": "https://diavgeia.gov.gr/luminapi/api/decisions/951646ΨΧΕΔ-Η0Χ",
+    "documentUrl": "https://diavgeia.gov.gr/doc/951646ΨΧΕΔ-Η0Χ",
+    "documentChecksum": null,
+    "attachments": [],
+    "warnings": null,
+    "correctedVersionId": null
+  }
+}

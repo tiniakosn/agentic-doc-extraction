@@ -1,0 +1,60 @@
+{
+  "source": "diavgeia",
+  "ada": "6ΜΜΝ6-ΝΑ5",
+  "collected_at": "2026-11-30T16:52:20.826978+00:00",
+  "pdf_sha256": "5b6d8955d442d206347adaeaacec17d1933df1fef2e96af36f188f7219b0dd0a",
+  "pdf_size_bytes": 226219,
+  "page_count": 2,
+  "decision": {
+    "protocolNumber": "12424",
+    "adam": null,
+    "subject": "Απόφαση απευθείας ανάθεσης",
+    "issueDate": 1749772800000,
+    "organizationId": "6",
+    "signerIds": [
+      "100093220"
+    ],
+    "unitIds": [
+      "100081813"
+    ],
+    "decisionTypeId": "Δ.1",
+    "thematicCategoryIds": [
+      "16"
+    ],
+    "extraFieldValues": {
+      "person": [
+        {
+          "afm": "094402885",
+          "name": "ΔΗΜ ΣΑΡΑΝΤΟΥ ΥΙΟΙ ΣΑΜΟΞΥΛ ΑΒΕΕ",
+          "enterName": false,
+          "afmType": "EL"
+        }
+      ],
+      "awardAmount": {
+        "amount": 1485.0,
+        "currency": "EUR"
+      },
+      "assignmentType": "Προμήθειες",
+      "cpv": [
+        "45259000-7"
+      ],
+      "textRelatedADA": "92ΛΖ6-ΧΕΜ",
+      "relatedDecisions": [],
+      "documentType": "ΠΡΑΞΗ",
+      "adam": null,
+      "decisionDocumentHash": null
+    },
+    "privateData": false,
+    "ada": "6ΜΜΝ6-ΝΑ5",
+    "publishTimestamp": 1755084040300,
+    "submissionTimestamp": 1755084040300,
+    "versionId": "4558584f-daf3-4745-9715-722f084bfbc0",
+    "status": "PUBLISHED",
+    "url": "https://diavgeia.gov.gr/luminapi/api/decisions/6ΜΜΝ6-ΝΑ5",
+    "documentUrl": "https://diavgeia.gov.gr/doc/6ΜΜΝ6-ΝΑ5",
+    "documentChecksum": null,
+    "attachments": [],
+    "warnings": null,
+    "correctedVersionId": null
+  }
+}

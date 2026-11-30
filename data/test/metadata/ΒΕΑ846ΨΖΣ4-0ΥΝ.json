@@ -1,0 +1,56 @@
+{
+  "source": "diavgeia",
+  "ada": "ΒΕΑ846ΨΖΣ4-0ΥΝ",
+  "collected_at": "2026-11-30T16:55:49.957952+00:00",
+  "pdf_sha256": "67a5b55fff3cb84bb6d8526519365e93a03294acbdd08194f6cca2f7483f4c42",
+  "pdf_size_bytes": 84314,
+  "page_count": 1,
+  "decision": {
+    "protocolNumber": "23646",
+    "adam": null,
+    "subject": "Έγκριση Σύναψης Σύμβασης Έργου #403226",
+    "issueDate": 1326146400000,
+    "organizationId": "99203026",
+    "signerIds": [
+      "103923"
+    ],
+    "unitIds": [
+      "73955"
+    ],
+    "decisionTypeId": "Δ.1",
+    "thematicCategoryIds": [
+      "64"
+    ],
+    "extraFieldValues": {
+      "person": {
+        "afm": "",
+        "name": "",
+        "afmCountry": "EL",
+        "afmType": "EL"
+      },
+      "awardAmount": {
+        "amount": 0.0,
+        "currency": "EUR"
+      },
+      "assignmentType": "Έργα",
+      "cpv": null,
+      "textRelatedADA": null,
+      "relatedDecisions": [],
+      "documentType": "ΠΡΑΞΗ",
+      "adam": null,
+      "decisionDocumentHash": null
+    },
+    "privateData": false,
+    "ada": "ΒΕΑ846ΨΖΣ4-0ΥΝ",
+    "publishTimestamp": 1366620915000,
+    "submissionTimestamp": 1366620915000,
+    "versionId": "46126337-ead9-46f6-8379-f928882954aa",
+    "status": "PUBLISHED",
+    "url": "https://diavgeia.gov.gr/luminapi/api/decisions/ΒΕΑ846ΨΖΣ4-0ΥΝ",
+    "documentUrl": "https://diavgeia.gov.gr/doc/ΒΕΑ846ΨΖΣ4-0ΥΝ",
+    "documentChecksum": null,
+    "attachments": [],
+    "warnings": null,
+    "correctedVersionId": null
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "source": "diavgeia",
+  "ada": "93ΧΖΩ6Τ-ΛΘ0",
+  "collected_at": "2026-11-30T16:53:12.227633+00:00",
+  "pdf_sha256": "17ab810a33f46402e915d1e570f6c4ea8f5aad8e0d4dfd4ae5140be95b3504c7",
+  "pdf_size_bytes": 740661,
+  "page_count": 4,
+  "decision": {
+    "protocolNumber": "11982",
+    "adam": null,
+    "subject": "Έγκριση πρακτικού και ανάθεση της προμήθειας «ΔΑΠΑΝΗ ΣΙΤΙΣΗΣ ΜΕΤΑΝΑΣΤΩΝ (ΚΑΤΟΠΙΝ ΡΑΓΔΑΙΑΣ ΕΠΙΔΕΙΝΩΣΗΣ ΤΟΥ ΜΕΤΑΝΑΣΤΕΥΤΙΚΟΥ ΡΕΥΜΑΤΟΣ)» προϋπολογισμού 99.998,22 €, κατόπιν προσφυγής στην διαδικασία της διαπραγμάτευσης χωρίς προηγούμενη δημοσίευση, σύμφωνα με το άρθρο 32 παρ. 2 (γ) του Ν. 4412/2016 όπως τροποποιήθηκε με το άρθρο 2 του Ν.4782/2021, λόγω κατεπείγουσας ανάγκης",
+    "issueDate": 1750809600000,
+    "organizationId": "6006",
+    "signerIds": [
+      "100002137"
+    ],
+    "unitIds": [
+      "83413"
+    ],
+    "decisionTypeId": "Δ.2.2",
+    "thematicCategoryIds": [
+      "20",
+      "28"
+    ],
+    "extraFieldValues": {
+      "person": [],
+      "awardAmount": {
+        "currency": "EUR"
+      },
+      "textRelatedADA": null,
+      "relatedDecisions": [],
+      "documentType": "ΠΡΑΞΗ",
+      "adam": null,
+      "decisionDocumentHash": null
+    },
+    "privateData": false,
+    "ada": "93ΧΖΩ6Τ-ΛΘ0",
+    "publishTimestamp": 1750929003238,
+    "submissionTimestamp": 1750929003238,
+    "versionId": "b8a1b4e5-06a1-442d-b8cb-176cecbd1c2b",
+    "status": "PUBLISHED",
+    "url": "https://diavgeia.gov.gr/luminapi/api/decisions/93ΧΖΩ6Τ-ΛΘ0",
+    "documentUrl": "https://diavgeia.gov.gr/doc/93ΧΖΩ6Τ-ΛΘ0",
+    "documentChecksum": null,
+    "attachments": [],
+    "warnings": null,
+    "correctedVersionId": null
+  }
+}

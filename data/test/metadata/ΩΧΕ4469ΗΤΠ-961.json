@@ -1,0 +1,58 @@
+{
+  "source": "diavgeia",
+  "ada": "ΩΧΕ4469ΗΤΠ-961",
+  "collected_at": "2026-11-30T16:56:42.794387+00:00",
+  "pdf_sha256": "66e7ffa4229f6a83ac098c8f3e1bcfb620ef8e8d9e617d89a058c2fc298ecde2",
+  "pdf_size_bytes": 1881674,
+  "page_count": 3,
+  "decision": {
+    "protocolNumber": "1014",
+    "adam": null,
+    "subject": "ΙΔΙΩΤΙΚΟ ΣΥΜΦΩΝΗΤΙΚΟ _ΣΚΗΝΟΓΡΑΦΙΚΟΣ ΚΑΙ ΕΝΔΥΜΑΤΟΛΟΓΙΚΟΣ ΣΧΕΔΙΑΣΜΟΣ_ ΕΛΑ ΑΠΟΨΕ ΣΤΟΥ ΜΕΛΑ",
+    "issueDate": 1337040000000,
+    "organizationId": "99221384",
+    "signerIds": [
+      "100022038"
+    ],
+    "unitIds": [
+      "77792"
+    ],
+    "decisionTypeId": "Δ.1",
+    "thematicCategoryIds": [
+      "20"
+    ],
+    "extraFieldValues": {
+      "person": [
+        {
+          "afm": "031009760",
+          "name": "ΠΑΠΑΔΑΚΗΣ,ΜΕΤΖΙΚΩΦ,ΙΩΑΝΝΗΣ,ΜΕΤΖΙΚΩΦ",
+          "enterName": false,
+          "afmType": "EL"
+        }
+      ],
+      "awardAmount": {
+        "amount": 12000.0,
+        "currency": "EUR"
+      },
+      "assignmentType": "Έργα",
+      "cpv": null,
+      "textRelatedADA": null,
+      "relatedDecisions": [],
+      "documentType": "ΠΡΑΞΗ",
+      "adam": null,
+      "decisionDocumentHash": null
+    },
+    "privateData": false,
+    "ada": "ΩΧΕ4469ΗΤΠ-961",
+    "publishTimestamp": 1468575103750,
+    "submissionTimestamp": 1468575103750,
+    "versionId": "2e110e8d-840b-4db4-8627-d3d14b265aa6",
+    "status": "PUBLISHED",
+    "url": "https://diavgeia.gov.gr/luminapi/api/decisions/ΩΧΕ4469ΗΤΠ-961",
+    "documentUrl": "https://diavgeia.gov.gr/doc/ΩΧΕ4469ΗΤΠ-961",
+    "documentChecksum": null,
+    "attachments": [],
+    "warnings": null,
+    "correctedVersionId": null
+  }
+}

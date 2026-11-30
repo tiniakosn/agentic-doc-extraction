@@ -1,0 +1,60 @@
+{
+  "source": "diavgeia",
+  "ada": "6ΓΩ44690ΒΞ-Κ7Φ",
+  "collected_at": "2026-11-30T16:53:17.154430+00:00",
+  "pdf_sha256": "803b1dc4888ced0e3fcc73a75ccdb43c5d6aa7ca467f0978b6e4761d9bd17eef",
+  "pdf_size_bytes": 831040,
+  "page_count": 8,
+  "decision": {
+    "protocolNumber": "81/2025",
+    "adam": null,
+    "subject": "ΣΥΜΒΑΣΗ ΥΠ. ΑΡΙΘΜ. ..81/2025 SARSTEDT Μ. ΕΠΕ Για την  Προμήθεια: \nΑΝΑΛΩΣΙΜΩΝ ΥΛΙΚΩΝ ΕΡΓΑΣΤΗΡΙΩΝ, για κάλυψη αναγκών περίπου ενός (1) έτους",
+    "issueDate": 1750982400000,
+    "organizationId": "99221907",
+    "signerIds": [
+      "100089589"
+    ],
+    "unitIds": [
+      "92742"
+    ],
+    "decisionTypeId": "Δ.2.2",
+    "thematicCategoryIds": [
+      "20"
+    ],
+    "extraFieldValues": {
+      "person": [
+        {
+          "afm": "095591419",
+          "name": "SARSTEDT ΜΟΝΟΠΡΟΣΩΠΗ ΕΤΑΙΡΕΙΑ ΠΕΡΙΟΡΙΣΜΕΝΗΣ ΕΥΘΥΝΗΣ",
+          "enterName": false,
+          "afmType": "EL"
+        }
+      ],
+      "awardAmount": {
+        "amount": 736.68,
+        "currency": "EUR"
+      },
+      "textRelatedADA": "9ΑΞ34690ΒΞ-ΠΓ1",
+      "relatedDecisions": [
+        {
+          "relatedDecisionsADA": "97Π14690ΒΞ-ΒΣ8"
+        }
+      ],
+      "documentType": "ΠΡΑΞΗ",
+      "adam": null,
+      "decisionDocumentHash": null
+    },
+    "privateData": false,
+    "ada": "6ΓΩ44690ΒΞ-Κ7Φ",
+    "publishTimestamp": 1751002597833,
+    "submissionTimestamp": 1751002597833,
+    "versionId": "f1a7a4f9-a29f-4561-9ee2-bc8c34b6918e",
+    "status": "PUBLISHED",
+    "url": "https://diavgeia.gov.gr/luminapi/api/decisions/6ΓΩ44690ΒΞ-Κ7Φ",
+    "documentUrl": "https://diavgeia.gov.gr/doc/6ΓΩ44690ΒΞ-Κ7Φ",
+    "documentChecksum": null,
+    "attachments": [],
+    "warnings": null,
+    "correctedVersionId": null
+  }
+}

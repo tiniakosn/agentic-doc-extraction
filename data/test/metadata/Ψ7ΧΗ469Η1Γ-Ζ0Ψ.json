@@ -1,0 +1,53 @@
+{
+  "source": "diavgeia",
+  "ada": "Ψ7ΧΗ469Η1Γ-Ζ0Ψ",
+  "collected_at": "2026-11-30T16:52:32.576278+00:00",
+  "pdf_sha256": "cce5ff925421da3b04b803359253a2a49836fede475b2f17ef62b4026bfe8d43",
+  "pdf_size_bytes": 755083,
+  "page_count": 2,
+  "decision": {
+    "protocolNumber": "4500089178",
+    "adam": null,
+    "subject": "ΑΕΡΟΠΟΡΙΚΗ ΜΕΤΑΦΟΡΑ ΥΛΙΚΩΝ ΑΠΟ ΤΟΝ ΟΙΚΟ TPS AVIATION ΣΤΗΝ ΚΑΛΙΦΟΡΝΙΑ ΤΩΝ Η.Π.Α. ΕΩΣ ΤΟ ΑΕΡΟΔΡΟΜΙΟ ΑΘΗΝΩΝ ΕΛ. ΒΕΝΙΖΕΛΟΣ",
+    "issueDate": 1750636800000,
+    "organizationId": "99221129",
+    "signerIds": [
+      "100097808"
+    ],
+    "unitIds": [
+      "100097807"
+    ],
+    "decisionTypeId": "Δ.1",
+    "thematicCategoryIds": [
+      "68"
+    ],
+    "extraFieldValues": {
+      "person": [],
+      "awardAmount": {
+        "amount": 304.0,
+        "currency": "EUR"
+      },
+      "assignmentType": "Υπηρεσίες",
+      "cpv": [
+        "60400000-2"
+      ],
+      "textRelatedADA": null,
+      "relatedDecisions": [],
+      "documentType": "ΠΡΑΞΗ",
+      "adam": null,
+      "decisionDocumentHash": null
+    },
+    "privateData": false,
+    "ada": "Ψ7ΧΗ469Η1Γ-Ζ0Ψ",
+    "publishTimestamp": 1755063859160,
+    "submissionTimestamp": 1755063859160,
+    "versionId": "c8d89c6c-d8e9-4505-b7ec-744e5c19a431",
+    "status": "PUBLISHED",
+    "url": "https://diavgeia.gov.gr/luminapi/api/decisions/Ψ7ΧΗ469Η1Γ-Ζ0Ψ",
+    "documentUrl": "https://diavgeia.gov.gr/doc/Ψ7ΧΗ469Η1Γ-Ζ0Ψ",
+    "documentChecksum": null,
+    "attachments": [],
+    "warnings": null,
+    "correctedVersionId": null
+  }
+}

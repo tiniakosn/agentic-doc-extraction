@@ -1,0 +1,55 @@
+{
+  "source": "diavgeia",
+  "ada": "97ΠΤ469Β7Τ-Ε0Σ",
+  "collected_at": "2026-11-30T16:53:50.975611+00:00",
+  "pdf_sha256": "578b71e152bd0bccc2f8aad65cd33a7f896a1e077693846792e6d17e10e9b14f",
+  "pdf_size_bytes": 528224,
+  "page_count": 1,
+  "decision": {
+    "protocolNumber": "1/2025",
+    "adam": null,
+    "subject": "Σύμβαση Έργου #2928 #37907",
+    "issueDate": 1736294400000,
+    "organizationId": "99206922",
+    "signerIds": [
+      "100069826"
+    ],
+    "unitIds": [
+      "74304"
+    ],
+    "decisionTypeId": "Γ.3.4",
+    "thematicCategoryIds": [
+      "44"
+    ],
+    "extraFieldValues": {
+      "contractType": "Σύμβαση Έργου",
+      "numberOfPeople": 1,
+      "financedProject": null,
+      "person": [
+        {
+          "afm": "",
+          "name": "ΣΤΡΑΤΑΚΟΣ ΓΕΩΡΓΙΟΣ"
+        }
+      ],
+      "contractAmount": {
+        "amount": 16410.0,
+        "currency": "EUR"
+      },
+      "duration": "02/07/2024 - 30/06/2026",
+      "relatedDecisions": null,
+      "documentType": "ΠΡΑΞΗ"
+    },
+    "privateData": true,
+    "ada": "97ΠΤ469Β7Τ-Ε0Σ",
+    "publishTimestamp": 1768290936145,
+    "submissionTimestamp": 1768290936145,
+    "versionId": "49eb17c0-2630-4767-a1d8-4a690fdaae31",
+    "status": "PUBLISHED",
+    "url": "https://diavgeia.gov.gr/luminapi/api/decisions/97ΠΤ469Β7Τ-Ε0Σ",
+    "documentUrl": "https://diavgeia.gov.gr/doc/97ΠΤ469Β7Τ-Ε0Σ",
+    "documentChecksum": null,
+    "attachments": [],
+    "warnings": null,
+    "correctedVersionId": null
+  }
+}

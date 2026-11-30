@@ -1,0 +1,51 @@
+{
+  "source": "diavgeia",
+  "ada": "9Θ3ΥΩΛΘ-53Π",
+  "collected_at": "2026-11-30T16:52:38.637286+00:00",
+  "pdf_sha256": "38f76801ea3a389b104bd02b3afc7f7eab15556603f82a878b3b4dd217a7b615",
+  "pdf_size_bytes": 149682,
+  "page_count": 2,
+  "decision": {
+    "protocolNumber": "6712",
+    "adam": null,
+    "subject": "ΑΝΑΘΕΣΗ ΠΡΟΜΗΘΕΙΑΣ ΕΙΔΩΝ ΚΑΘΑΡΙΟΤΗΤΑΣ ΚΗΦΗ",
+    "issueDate": 1746748800000,
+    "organizationId": "6174",
+    "signerIds": [
+      "100084253"
+    ],
+    "unitIds": [
+      "81216"
+    ],
+    "decisionTypeId": "Δ.1",
+    "thematicCategoryIds": [
+      "20"
+    ],
+    "extraFieldValues": {
+      "person": [],
+      "awardAmount": {
+        "amount": 853.36,
+        "currency": "EUR"
+      },
+      "assignmentType": "Προμήθειες",
+      "cpv": null,
+      "textRelatedADA": null,
+      "relatedDecisions": [],
+      "documentType": "ΠΡΑΞΗ",
+      "adam": null,
+      "decisionDocumentHash": null
+    },
+    "privateData": false,
+    "ada": "9Θ3ΥΩΛΘ-53Π",
+    "publishTimestamp": 1755671135611,
+    "submissionTimestamp": 1755756916890,
+    "versionId": "d694df4b-63d8-4a5d-8109-8cb56a3f5db4",
+    "status": "PUBLISHED",
+    "url": "https://diavgeia.gov.gr/luminapi/api/decisions/9Θ3ΥΩΛΘ-53Π",
+    "documentUrl": "https://diavgeia.gov.gr/doc/9Θ3ΥΩΛΘ-53Π",
+    "documentChecksum": null,
+    "attachments": [],
+    "warnings": null,
+    "correctedVersionId": "d65908d9-b758-4f2f-bd0c-ff24a96524b1"
+  }
+}

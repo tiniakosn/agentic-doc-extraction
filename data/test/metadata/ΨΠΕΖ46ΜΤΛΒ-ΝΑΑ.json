@@ -1,0 +1,58 @@
+{
+  "source": "diavgeia",
+  "ada": "ΨΠΕΖ46ΜΤΛΒ-ΝΑΑ",
+  "collected_at": "2026-11-30T16:52:26.307636+00:00",
+  "pdf_sha256": "790d544a3b98ff4179e0e1721fa430b67c0041231d9f92f51b9e882e4ed6f778",
+  "pdf_size_bytes": 152723,
+  "page_count": 1,
+  "decision": {
+    "protocolNumber": "8045/22/25/86-γ",
+    "adam": null,
+    "subject": "ΑΠΟΦΑΣΗ ΑΠΕΥΘΕΙΑΣ ΑΝΑΘΕΣΗΣ",
+    "issueDate": 1749859200000,
+    "organizationId": "100054489",
+    "signerIds": [
+      "100087162"
+    ],
+    "unitIds": [
+      "100001811"
+    ],
+    "decisionTypeId": "Δ.1",
+    "thematicCategoryIds": [
+      "20"
+    ],
+    "extraFieldValues": {
+      "person": [
+        {
+          "afm": "095300694",
+          "name": "ΔΗΛΕΙΑ ΤΟΥΡΙΣΤΙΚΟ ΓΡΑΦΕΙΟ ΜΟΝΟΠΟΡΟΣΩΠΗ ΕΤΑΙΡΙΑ ΠΕΡΙΟΡΙΣΜΕΝΗΣ ΕΥΘΥΝΗΣ",
+          "enterName": false,
+          "afmType": "EL"
+        }
+      ],
+      "awardAmount": {
+        "amount": 20.0,
+        "currency": "EUR"
+      },
+      "assignmentType": "Προμήθειες",
+      "cpv": null,
+      "textRelatedADA": null,
+      "relatedDecisions": [],
+      "documentType": "ΠΡΑΞΗ",
+      "adam": null,
+      "decisionDocumentHash": null
+    },
+    "privateData": false,
+    "ada": "ΨΠΕΖ46ΜΤΛΒ-ΝΑΑ",
+    "publishTimestamp": 1754469870645,
+    "submissionTimestamp": 1754469870645,
+    "versionId": "b0060491-96d5-4875-80f8-d8c24e0ec1ba",
+    "status": "PUBLISHED",
+    "url": "https://diavgeia.gov.gr/luminapi/api/decisions/ΨΠΕΖ46ΜΤΛΒ-ΝΑΑ",
+    "documentUrl": "https://diavgeia.gov.gr/doc/ΨΠΕΖ46ΜΤΛΒ-ΝΑΑ",
+    "documentChecksum": null,
+    "attachments": [],
+    "warnings": null,
+    "correctedVersionId": null
+  }
+}

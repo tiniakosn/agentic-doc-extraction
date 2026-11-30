@@ -1,0 +1,62 @@
+{
+  "source": "diavgeia",
+  "ada": "ΒΛΩΜ469Β7Η-ΟΝΝ",
+  "collected_at": "2026-11-30T16:57:15.537334+00:00",
+  "pdf_sha256": "d5645ab4ad1ee53b4316d4221af420208b18979cc84be908c25f1760d8040794",
+  "pdf_size_bytes": 225434,
+  "page_count": 1,
+  "decision": {
+    "protocolNumber": "Σ167",
+    "adam": null,
+    "subject": "ΑΝΑΘΕΣΗ ΣΥΜΒΑΣΗΣ ΓΙΑ ΤΗΝ ΕΚΤΕΛΕΣΗ ΕΡΓΑΣΙΩΝ ΣΥΝΤΗΡΗΣΗΣ ΑΥΤΟΝΟΜΩΝ ΚΛΙΜΑΤΙΣΤΙΚΩΝ ΜΟΝΑΔΩΝ ΤΟΥ Π.Ι.",
+    "issueDate": 1337634000000,
+    "organizationId": "99206915",
+    "signerIds": [
+      "104399"
+    ],
+    "unitIds": [
+      "74331"
+    ],
+    "decisionTypeId": "Δ.1",
+    "thematicCategoryIds": [
+      "20",
+      "40",
+      "24"
+    ],
+    "extraFieldValues": {
+      "person": {
+        "afm": "061160605",
+        "name": "ΜΑΝΤΗΛΑΣ ΑΘ. ΝΙΚΟΛΑΟΣ",
+        "afmCountry": "EL",
+        "afmType": "EL"
+      },
+      "awardAmount": {
+        "amount": 0.0,
+        "currency": "EUR"
+      },
+      "assignmentType": null,
+      "cpv": null,
+      "textRelatedADA": null,
+      "relatedDecisions": [
+        {
+          "relatedDecisionsADA": "ΒΛ4Ν469Β7Η-ΥΚ7"
+        }
+      ],
+      "documentType": "ΠΡΑΞΗ",
+      "adam": null,
+      "decisionDocumentHash": null
+    },
+    "privateData": false,
+    "ada": "ΒΛΩΜ469Β7Η-ΟΝΝ",
+    "publishTimestamp": 1377601975000,
+    "submissionTimestamp": 1377601975000,
+    "versionId": "4a89ddbc-7cec-4fb0-95c3-56be7d05b041",
+    "status": "PUBLISHED",
+    "url": "https://diavgeia.gov.gr/luminapi/api/decisions/ΒΛΩΜ469Β7Η-ΟΝΝ",
+    "documentUrl": "https://diavgeia.gov.gr/doc/ΒΛΩΜ469Β7Η-ΟΝΝ",
+    "documentChecksum": null,
+    "attachments": [],
+    "warnings": null,
+    "correctedVersionId": null
+  }
+}

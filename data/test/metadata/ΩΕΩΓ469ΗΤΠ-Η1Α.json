@@ -1,0 +1,57 @@
+{
+  "source": "diavgeia",
+  "ada": "ΩΕΩΓ469ΗΤΠ-Η1Α",
+  "collected_at": "2026-11-30T16:56:39.772533+00:00",
+  "pdf_sha256": "39db9756d5423eed50ce660846e5cafb4bf199e4acc2b9fee9ec189e977d31dc",
+  "pdf_size_bytes": 2509514,
+  "page_count": 7,
+  "decision": {
+    "protocolNumber": "1029",
+    "adam": null,
+    "subject": "ΣΥΜΒΑΣΗ ΧΟΡΗΣΗΣ ΑΔΕΙΑΣ ΔΗΜΟΣΙΑΣ ΠΑΡΑΣΤΑΣΗΣ _ΝΤΙΜΠΟΥΚ_ ΕΞΩΤΕΡΙΚΟ",
+    "issueDate": 1329177600000,
+    "organizationId": "99221384",
+    "signerIds": [
+      "100022038"
+    ],
+    "unitIds": [
+      "77792"
+    ],
+    "decisionTypeId": "Δ.1",
+    "thematicCategoryIds": [
+      "20"
+    ],
+    "extraFieldValues": {
+      "person": [
+        {
+          "afm": "092015841",
+          "name": "ΣΟΠΕ ΟΜΟΡΡΥΘΜΗ ΕΤΑΙΡΕΙΑ ΠΡΟΣΤΑΣΙΑΣ ΣΥΓΓΡΑΦΙΚΟΥ ΔΙΚΑΙΩΜΑΤΟΣ",
+          "enterName": false,
+          "afmType": "EL"
+        }
+      ],
+      "awardAmount": {
+        "currency": "EUR"
+      },
+      "assignmentType": "Έργα",
+      "cpv": null,
+      "textRelatedADA": null,
+      "relatedDecisions": [],
+      "documentType": "ΠΡΑΞΗ",
+      "adam": null,
+      "decisionDocumentHash": null
+    },
+    "privateData": false,
+    "ada": "ΩΕΩΓ469ΗΤΠ-Η1Α",
+    "publishTimestamp": 1468587517892,
+    "submissionTimestamp": 1468587517892,
+    "versionId": "e0c684f3-5f6a-498e-b72d-c857f5403e0b",
+    "status": "PUBLISHED",
+    "url": "https://diavgeia.gov.gr/luminapi/api/decisions/ΩΕΩΓ469ΗΤΠ-Η1Α",
+    "documentUrl": "https://diavgeia.gov.gr/doc/ΩΕΩΓ469ΗΤΠ-Η1Α",
+    "documentChecksum": null,
+    "attachments": [],
+    "warnings": null,
+    "correctedVersionId": null
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "source": "diavgeia",
+  "ada": "6ΔΖΒ469074-7Δ1",
+  "collected_at": "2026-11-30T16:53:23.332950+00:00",
+  "pdf_sha256": "7d7e84e2dfba7e8ce4b5f96e482075acf5be66de5b0cfce33bccc0c25bf8e829",
+  "pdf_size_bytes": 182280,
+  "page_count": 3,
+  "decision": {
+    "protocolNumber": "7118",
+    "adam": null,
+    "subject": "Πρόσκληση εκδήλωσης ενδιαφέροντος με την διαδικασία συλλογής προσφορών για την προμήθεια Αντιδραστηρίων Εργαστηρίων",
+    "issueDate": 1750723200000,
+    "organizationId": "99221930",
+    "signerIds": [
+      "100057292"
+    ],
+    "unitIds": [
+      "92212"
+    ],
+    "decisionTypeId": "Δ.2.1",
+    "thematicCategoryIds": [
+      "20"
+    ],
+    "extraFieldValues": {
+      "cpv": [
+        "33696300-8",
+        "33696500-0"
+      ],
+      "contestProgressType": "Πρόχειρος",
+      "manifestSelectionCriterion": "Χαμηλότερη Τιμή",
+      "manifestContractType": "Προμήθειες",
+      "orgBudgetCode": "Τακτικός Προϋπολογισμός",
+      "estimatedAmount": {
+        "amount": 1007.6,
+        "currency": "EUR"
+      },
+      "textRelatedADA": null,
+      "relatedDecisions": [],
+      "documentType": "ΠΡΑΞΗ",
+      "adam": null,
+      "decisionDocumentHash": null
+    },
+    "privateData": false,
+    "ada": "6ΔΖΒ469074-7Δ1",
+    "publishTimestamp": 1750765291992,
+    "submissionTimestamp": 1750765291992,
+    "versionId": "0624e4ce-a416-4dfa-8dd3-9f1c8ddac655",
+    "status": "PUBLISHED",
+    "url": "https://diavgeia.gov.gr/luminapi/api/decisions/6ΔΖΒ469074-7Δ1",
+    "documentUrl": "https://diavgeia.gov.gr/doc/6ΔΖΒ469074-7Δ1",
+    "documentChecksum": null,
+    "attachments": [],
+    "warnings": null,
+    "correctedVersionId": null
+  }
+}

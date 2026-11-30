@@ -1,0 +1,51 @@
+{
+  "source": "diavgeia",
+  "ada": "6ΘΦ76-ΖΩΙ",
+  "collected_at": "2026-11-30T16:52:22.044494+00:00",
+  "pdf_sha256": "e6bdc3c073ba41de317321c939a3f47aa996d4c289f4bef7f5de7a4bf00166e3",
+  "pdf_size_bytes": 217249,
+  "page_count": 3,
+  "decision": {
+    "protocolNumber": "2257",
+    "adam": null,
+    "subject": "Απόφαση Απευθείας Ανάθεσης για την Κάλυψη Αναγκών Εξόδων Υπηρεσιών Καθαριότητας των χώρων του κτιρίου του Α΄ Βρεφονηπιακού Σταθμού Αθηνών",
+    "issueDate": 1749168000000,
+    "organizationId": "6",
+    "signerIds": [
+      "100092270"
+    ],
+    "unitIds": [
+      "100068011"
+    ],
+    "decisionTypeId": "Δ.1",
+    "thematicCategoryIds": [
+      "24"
+    ],
+    "extraFieldValues": {
+      "person": [],
+      "awardAmount": {
+        "amount": 9335.98,
+        "currency": "EUR"
+      },
+      "assignmentType": "Υπηρεσίες",
+      "cpv": null,
+      "textRelatedADA": "9Σ326-Ξ4Θ",
+      "relatedDecisions": [],
+      "documentType": "ΠΡΑΞΗ",
+      "adam": null,
+      "decisionDocumentHash": null
+    },
+    "privateData": false,
+    "ada": "6ΘΦ76-ΖΩΙ",
+    "publishTimestamp": 1755068670995,
+    "submissionTimestamp": 1755068670995,
+    "versionId": "6cb71e75-2d66-49ef-9f20-a295c4cc4ad1",
+    "status": "PUBLISHED",
+    "url": "https://diavgeia.gov.gr/luminapi/api/decisions/6ΘΦ76-ΖΩΙ",
+    "documentUrl": "https://diavgeia.gov.gr/doc/6ΘΦ76-ΖΩΙ",
+    "documentChecksum": null,
+    "attachments": [],
+    "warnings": null,
+    "correctedVersionId": null
+  }
+}

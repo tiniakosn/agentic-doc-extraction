@@ -1,0 +1,55 @@
+{
+  "source": "diavgeia",
+  "ada": "94ΖΙ46ΜΑΠΣ-07Π",
+  "collected_at": "2026-11-30T16:53:33.541708+00:00",
+  "pdf_sha256": "5b55c41505efb20b0764c2d655f1a85e71fb15e1fab15f95e5a707402ba5c288",
+  "pdf_size_bytes": 207868,
+  "page_count": 7,
+  "decision": {
+    "protocolNumber": "OJ S 120/2025 26/06/2025",
+    "adam": null,
+    "subject": "Προκήρυξη Ανοικτού Ηλεκτρονικού Διαγωνισμού άνω των ορίων για την παροχή υπηρεσιών ασφάλισης των περιουσιακών στοιχείων του e-ΕΦΚΑ χρονικής διάρκειας δύο (2) ετών με μονομερές δικαίωμα του e-ΕΦΚΑ προαίρεσης για την παράταση ενός  (1) επιπλέον έτους σύμφωνα με το άρθρο 27 του ν.4412/2016. (ΦΠΥ 30/25)",
+    "issueDate": 1750896000000,
+    "organizationId": "100059918",
+    "signerIds": [
+      "100066519"
+    ],
+    "unitIds": [
+      "100025469"
+    ],
+    "decisionTypeId": "Δ.2.1",
+    "thematicCategoryIds": [
+      "20"
+    ],
+    "extraFieldValues": {
+      "cpv": [
+        "66510000-8"
+      ],
+      "contestProgressType": "Ανοικτός",
+      "manifestSelectionCriterion": "Χαμηλότερη Τιμή",
+      "manifestContractType": "Υπηρεσίες",
+      "orgBudgetCode": "Τακτικός Προϋπολογισμός",
+      "estimatedAmount": {
+        "amount": 1374000.0,
+        "currency": "EUR"
+      },
+      "textRelatedADA": "99ΡΡ46ΜΑΠΣ-2Ξ6",
+      "relatedDecisions": [],
+      "documentType": "ΠΡΑΞΗ",
+      "adam": null,
+      "decisionDocumentHash": null
+    },
+    "privateData": false,
+    "ada": "94ΖΙ46ΜΑΠΣ-07Π",
+    "publishTimestamp": 1750928315589,
+    "submissionTimestamp": 1750928315589,
+    "versionId": "107cc1f5-53d9-4c4f-8a2f-7abdc3eb13e7",
+    "status": "PUBLISHED",
+    "url": "https://diavgeia.gov.gr/luminapi/api/decisions/94ΖΙ46ΜΑΠΣ-07Π",
+    "documentUrl": "https://diavgeia.gov.gr/doc/94ΖΙ46ΜΑΠΣ-07Π",
+    "documentChecksum": null,
+    "attachments": [],
+    "warnings": null,
+    "correctedVersionId": null
+  }
+}

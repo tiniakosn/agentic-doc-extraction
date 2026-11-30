@@ -1,0 +1,48 @@
+{
+  "source": "diavgeia",
+  "ada": "ΨΤΨΞ46ΝΚΟΤ-8ΧΑ",
+  "collected_at": "2026-11-30T16:52:42.392119+00:00",
+  "pdf_sha256": "2011b2659f24231959c8015e9945092dd6bc63682988ba466dc3d28c9050adad",
+  "pdf_size_bytes": 881375,
+  "page_count": 4,
+  "decision": {
+    "protocolNumber": "268700",
+    "adam": null,
+    "subject": "ΠΡΟΜΗΘΕΙΑ ΤΗΛΕΦΩΝΙΚΟΥ ΕΞΟΠΛΙΣΜΟΥ",
+    "issueDate": 1749686400000,
+    "organizationId": "100081912",
+    "signerIds": [
+      "100028238"
+    ],
+    "unitIds": [
+      "100073162"
+    ],
+    "decisionTypeId": "Δ.1",
+    "thematicCategoryIds": [
+      "16"
+    ],
+    "extraFieldValues": {
+      "person": [],
+      "awardAmount": null,
+      "assignmentType": "Προμήθειες",
+      "cpv": [],
+      "textRelatedADA": null,
+      "relatedDecisions": [],
+      "documentType": "ΠΡΑΞΗ",
+      "adam": null,
+      "decisionDocumentHash": null
+    },
+    "privateData": false,
+    "ada": "ΨΤΨΞ46ΝΚΟΤ-8ΧΑ",
+    "publishTimestamp": 1759128550527,
+    "submissionTimestamp": 1759128550527,
+    "versionId": "5e7ed56a-a46e-4e6e-9e20-7e2fd524c4ec",
+    "status": "PUBLISHED",
+    "url": "https://diavgeia.gov.gr/luminapi/api/decisions/ΨΤΨΞ46ΝΚΟΤ-8ΧΑ",
+    "documentUrl": "https://diavgeia.gov.gr/doc/ΨΤΨΞ46ΝΚΟΤ-8ΧΑ",
+    "documentChecksum": null,
+    "attachments": [],
+    "warnings": null,
+    "correctedVersionId": null
+  }
+}

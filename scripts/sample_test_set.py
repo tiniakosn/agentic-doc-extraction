@@ -10,6 +10,7 @@ import time
 from dataclasses import asdict
 from datetime import datetime, timezone
 from pathlib import Path
+from collections import Counter
 
 import pymupdf
 
@@ -32,6 +33,8 @@ MANIFEST = OUT / "manifest.json"
 MAX_PAGES = 15
 PAGE_SIZE = 20
 MAX_RESULT_PAGES = 50
+MAX_PER_ORG = 2           # diversity: at most 2 documents per issuing organization
+MAX_PER_RESULT_PAGE = 2   # diversity: spread picks across result pages
 
 STRATA = [
     {"name": "assignments", "type": "Δ.1", "quota": 14, "from": "2025-01-01", "to": "2025-12-31", "hard": False},
@@ -102,6 +105,7 @@ def main():
     rng = random.Random(SEED)
     excluded_adas, excluded_hashes = load_exclusions()
     seen = set()
+    org_counts = Counter()
 
     records, rejected, shortfall = [], [], {}
 
@@ -126,9 +130,12 @@ def main():
                 decisions, _ = search(session, stratum["type"], stratum["from"], stratum["to"], result_page)
                 rng.shuffle(decisions)
                 time.sleep(args.delay)
+                taken_here = 0
 
                 for item in decisions:
                     if selected >= stratum["quota"]:
+                        break
+                    if taken_here >= MAX_PER_RESULT_PAGE:
                         break
 
                     ada = item.get("ada")
@@ -151,8 +158,11 @@ def main():
                     finally:
                         time.sleep(args.delay)
 
+                    org = decision.get("organizationId")
                     reason = None
-                    if technical["pdf_sha256"] in excluded_hashes:
+                    if org_counts[org] >= MAX_PER_ORG:
+                        reason = "organization_cap"
+                    elif technical["pdf_sha256"] in excluded_hashes:
                         reason = "duplicate_hash"
                     elif technical["page_count"] > MAX_PAGES:
                         reason = "too_long"
@@ -194,8 +204,11 @@ def main():
                         "pdf_path": str(pdf_path),
                         "page1_quality": asdict(quality),
                         "split": "test",
+                        "organization_id": org,
                     })
                     selected += 1
+                    org_counts[org] += 1
+                    taken_here += 1
                     print(f"  + {ada} ({technical['page_count']} p.) {(decision.get('subject') or '')[:60]}", flush=True)
 
             if selected < stratum["quota"]:
@@ -217,6 +230,8 @@ def main():
             "max_pages": MAX_PAGES,
             "excluded_adas": len(excluded_adas),
             "candidates_seen": len(seen),
+            "max_per_org": MAX_PER_ORG,
+            "max_per_result_page": MAX_PER_RESULT_PAGE,
         },
         "shortfall": shortfall,
         "records": records,

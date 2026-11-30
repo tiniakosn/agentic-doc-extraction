@@ -1,0 +1,51 @@
+{
+  "source": "diavgeia",
+  "ada": "ΨΚΞΙΩΛΘ-ΕΙΒ",
+  "collected_at": "2026-11-30T16:52:49.887375+00:00",
+  "pdf_sha256": "75a09f508167dbcca904fb6e44071d2e64c0565b39322f64cd40bc94dc971dc2",
+  "pdf_size_bytes": 243853,
+  "page_count": 1,
+  "decision": {
+    "protocolNumber": "8826",
+    "adam": null,
+    "subject": "Απ' ευθείας ανάθεση για την προμήθεια διαφημιστικού υλικού για την προβολή των καλοκαιρινών εκδηλώσεων του\nΔήμου Λήμνου",
+    "issueDate": 1750118400000,
+    "organizationId": "6174",
+    "signerIds": [
+      "100084253"
+    ],
+    "unitIds": [
+      "81216"
+    ],
+    "decisionTypeId": "Δ.1",
+    "thematicCategoryIds": [
+      "20"
+    ],
+    "extraFieldValues": {
+      "person": [],
+      "awardAmount": {
+        "amount": 415.4,
+        "currency": "EUR"
+      },
+      "assignmentType": "Προμήθειες",
+      "cpv": null,
+      "textRelatedADA": null,
+      "relatedDecisions": [],
+      "documentType": "ΠΡΑΞΗ",
+      "adam": null,
+      "decisionDocumentHash": null
+    },
+    "privateData": false,
+    "ada": "ΨΚΞΙΩΛΘ-ΕΙΒ",
+    "publishTimestamp": 1757663064971,
+    "submissionTimestamp": 1757663064971,
+    "versionId": "2199b30d-7721-469b-be08-7539a5bfc56b",
+    "status": "PUBLISHED",
+    "url": "https://diavgeia.gov.gr/luminapi/api/decisions/ΨΚΞΙΩΛΘ-ΕΙΒ",
+    "documentUrl": "https://diavgeia.gov.gr/doc/ΨΚΞΙΩΛΘ-ΕΙΒ",
+    "documentChecksum": null,
+    "attachments": [],
+    "warnings": null,
+    "correctedVersionId": null
+  }
+}

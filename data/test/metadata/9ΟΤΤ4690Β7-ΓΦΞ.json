@@ -1,0 +1,56 @@
+{
+  "source": "diavgeia",
+  "ada": "9ΟΤΤ4690Β7-ΓΦΞ",
+  "collected_at": "2026-11-30T16:53:39.844155+00:00",
+  "pdf_sha256": "18ea5fd0128c570f36af6c8251bf14759433a0fb352f862d1da78ab5e21d5dc2",
+  "pdf_size_bytes": 646343,
+  "page_count": 3,
+  "decision": {
+    "protocolNumber": "10466",
+    "adam": null,
+    "subject": "342/24-06-2025 Πρόσκληση Υποβολής Προσφοράς για την Προμήθεια Υγειονομικού υλικού (Μπαλόνια αγγειοπλαστικής πολύ υψηλών πιέσεων - Συσκευή πλήρωσης υψηλών πιέσεων)\r\n",
+    "issueDate": 1750723200000,
+    "organizationId": "99221898",
+    "signerIds": [
+      "100056495"
+    ],
+    "unitIds": [
+      "72430"
+    ],
+    "decisionTypeId": "Δ.2.1",
+    "thematicCategoryIds": [
+      "20"
+    ],
+    "extraFieldValues": {
+      "cpv": [
+        "33184200-5",
+        "33111710-1"
+      ],
+      "contestProgressType": "Πρόχειρος",
+      "manifestSelectionCriterion": "Χαμηλότερη Τιμή",
+      "manifestContractType": "Προμήθειες",
+      "orgBudgetCode": "Τακτικός Προϋπολογισμός",
+      "estimatedAmount": {
+        "amount": 1185.0,
+        "currency": "EUR"
+      },
+      "textRelatedADA": null,
+      "relatedDecisions": [],
+      "documentType": "ΠΡΑΞΗ",
+      "adam": null,
+      "decisionDocumentHash": null
+    },
+    "privateData": false,
+    "ada": "9ΟΤΤ4690Β7-ΓΦΞ",
+    "publishTimestamp": 1750748098289,
+    "submissionTimestamp": 1750748098289,
+    "versionId": "8932139d-4091-444e-a78e-d0ea1f91607d",
+    "status": "PUBLISHED",
+    "url": "https://diavgeia.gov.gr/luminapi/api/decisions/9ΟΤΤ4690Β7-ΓΦΞ",
+    "documentUrl": "https://diavgeia.gov.gr/doc/9ΟΤΤ4690Β7-ΓΦΞ",
+    "documentChecksum": null,
+    "attachments": [],
+    "warnings": null,
+    "correctedVersionId": null
+  }
+}

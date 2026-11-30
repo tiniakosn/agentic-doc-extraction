@@ -1,0 +1,51 @@
+{
+  "source": "diavgeia",
+  "ada": "ΨΑΤΨΩ0Π-0ΞΘ",
+  "collected_at": "2026-11-30T16:52:37.448001+00:00",
+  "pdf_sha256": "5e6c01dce4f0d4fb89345f9a35263c6bb77f5692c8aa286b726865207c35279d",
+  "pdf_size_bytes": 148642,
+  "page_count": 3,
+  "decision": {
+    "protocolNumber": "8158",
+    "adam": null,
+    "subject": "«Απευθείας ανάθεση προμήθειας υλικών για εργασίες επισκευής οργάνων παιδικών χαρών και εγκαταστάσεων παιδικών χαρών στηνι Παραλία Μαρκοπούλου (Φέρρυ) τέρμα Αγ.Νικολάου της Δημοτικής Κοινότητας Μαρκοπούλου του Δήμου Ωρωπού»",
+    "issueDate": 1743984000000,
+    "organizationId": "6324",
+    "signerIds": [
+      "100085921"
+    ],
+    "unitIds": [
+      "100006199"
+    ],
+    "decisionTypeId": "Δ.1",
+    "thematicCategoryIds": [
+      "20"
+    ],
+    "extraFieldValues": {
+      "person": [],
+      "awardAmount": {
+        "amount": 395.06,
+        "currency": "EUR"
+      },
+      "assignmentType": "Προμήθειες",
+      "cpv": null,
+      "textRelatedADA": null,
+      "relatedDecisions": [],
+      "documentType": "ΠΡΑΞΗ",
+      "adam": null,
+      "decisionDocumentHash": null
+    },
+    "privateData": false,
+    "ada": "ΨΑΤΨΩ0Π-0ΞΘ",
+    "publishTimestamp": 1744019572023,
+    "submissionTimestamp": 1755760874665,
+    "versionId": "08796cca-e406-4497-902c-9a1c565d73e8",
+    "status": "PUBLISHED",
+    "url": "https://diavgeia.gov.gr/luminapi/api/decisions/ΨΑΤΨΩ0Π-0ΞΘ",
+    "documentUrl": "https://diavgeia.gov.gr/doc/ΨΑΤΨΩ0Π-0ΞΘ",
+    "documentChecksum": null,
+    "attachments": [],
+    "warnings": null,
+    "correctedVersionId": "f26515a0-fd20-4620-ad7d-54d425550bf9"
+  }
+}

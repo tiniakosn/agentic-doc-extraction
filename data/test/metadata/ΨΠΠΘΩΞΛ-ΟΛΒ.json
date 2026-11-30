@@ -1,0 +1,56 @@
+{
+  "source": "diavgeia",
+  "ada": "ΨΠΠΘΩΞΛ-ΟΛΒ",
+  "collected_at": "2026-11-30T16:52:57.349203+00:00",
+  "pdf_sha256": "40f94696f2b7d4949aa5e7289643f1e6d99a92d8fce442716501b47e9a6f2fd3",
+  "pdf_size_bytes": 477201,
+  "page_count": 7,
+  "decision": {
+    "protocolNumber": "Α.Δ.Ε. 182",
+    "adam": null,
+    "subject": "Συζήτηση και λήψη απόφασης περί Έγκρισης ή μη του πρακτικού της επιτροπής διενέργειας της ανάθεσης του έργου, με την προσφυγή στη διαδικασία με διαπραγμάτευση χωρίς προηγούμενη δημοσίευση καθώς συντρέχουν οι προϋποθέσεις του άρθρου άρθρο 32A του Ν.4412/2016, για το έργο με τίτλο : «ΚΑΤΕΔΑΦΙΣΗ ΕΠΙΚΙΝΔΥΝΩΣ ΕΤΟΙΜΟΡΡΟΠΩΝ ΚΤΙΡΙΩΝ ΛΟΓΩ ΠΛΗΜΜΥΡΩΝ DANIEL & ELIAS Δ.Ε. ΦΥΛΛΟΥ» Προϋπολογισμού Μελέτης 150.000,00 Ευρώ με Φ.Π.Α. 24%",
+    "issueDate": 1750896000000,
+    "organizationId": "6233",
+    "signerIds": [
+      "100084292"
+    ],
+    "unitIds": [
+      "100086370"
+    ],
+    "decisionTypeId": "Δ.2.2",
+    "thematicCategoryIds": [
+      "20"
+    ],
+    "extraFieldValues": {
+      "person": [
+        {
+          "afm": "099139489",
+          "name": "ΑΛΚ ΣΠΑΝΟΣ ΚΑΙ ΣΙΑ ΕΤΕ",
+          "enterName": false,
+          "afmType": "EL"
+        }
+      ],
+      "awardAmount": {
+        "amount": 148116.0,
+        "currency": "EUR"
+      },
+      "textRelatedADA": null,
+      "relatedDecisions": [],
+      "documentType": "ΠΡΑΞΗ",
+      "adam": null,
+      "decisionDocumentHash": null
+    },
+    "privateData": false,
+    "ada": "ΨΠΠΘΩΞΛ-ΟΛΒ",
+    "publishTimestamp": 1750927119663,
+    "submissionTimestamp": 1754891107220,
+    "versionId": "cd18777f-c66a-47da-a46d-4d4f9674d194",
+    "status": "PUBLISHED",
+    "url": "https://diavgeia.gov.gr/luminapi/api/decisions/ΨΠΠΘΩΞΛ-ΟΛΒ",
+    "documentUrl": "https://diavgeia.gov.gr/doc/ΨΠΠΘΩΞΛ-ΟΛΒ",
+    "documentChecksum": null,
+    "attachments": [],
+    "warnings": null,
+    "correctedVersionId": "31794db1-7f96-4702-83a2-fb94ca890879"
+  }
+}
