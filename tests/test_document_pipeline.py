@@ -30,20 +30,20 @@ def test_long_document_selects_first_last_and_cue_pages():
 
 def test_contractor_found_on_second_page_is_accepted():
     states = {1: page_state(), 2: page_state("ΑΛΦΑ")}
-    document, decisions = summarize_document("doc", 2, states)
+    document, decisions, _ = summarize_document("doc", 2, states)
     assert document.fields["contractor"].value == "ΑΛΦΑ"
     assert decisions["contractor"]["final_action"] == "accept"
 
 
 def test_conflicting_pages_require_review():
     states = {1: page_state("ΑΛΦΑ"), 2: page_state("ΒΗΤΑ")}
-    _, decisions = summarize_document("doc", 2, states)
+    _, decisions, _ = summarize_document("doc", 2, states)
     assert decisions["contractor"]["final_action"] == "review"
 
 
 def test_absence_needs_acceptance_on_every_processed_page():
     states = {1: page_state(), 2: page_state(action="review")}
-    _, decisions = summarize_document("doc", 2, states)
+    _, decisions, _ = summarize_document("doc", 2, states)
     assert decisions["recipient"]["final_action"] == "review"
 
 
@@ -51,3 +51,15 @@ def test_partial_aggregation_for_selected_pages():
     extraction = PageExtraction.model_validate(page_state("ΑΛΦΑ")["extraction"])
     document = aggregate_document("doc", 10, {1: extraction, 10: extraction}, require_all_pages=False)
     assert document.fields["contractor"].status == "present"
+
+def test_recipient_equal_to_authority_requires_review():
+    state = page_state()
+    state["extraction"]["issuing_authority"] = {
+        "status": "present", "value": "ΠΡΩΤΟΔΙΚΕΙΟ ΚΟΡΙΝΘΟΥ", "evidence": "ΠΡΩΤΟΔΙΚΕΙΟ ΚΟΡΙΝΘΟΥ",
+    }
+    state["extraction"]["recipient"] = {
+        "status": "present", "value": "Πρωτοδικείο Κορίνθου", "evidence": "Πρωτοδικείο Κορίνθου",
+    }
+    _, decisions, risks = summarize_document("doc", 1, {1: state})
+    assert decisions["recipient"]["final_action"] == "review"
+    assert risks[0]["risk_type"] == "same_as_issuing_authority"

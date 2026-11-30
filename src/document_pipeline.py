@@ -8,6 +8,7 @@ import pymupdf
 from src.evaluation.document_aggregator import FIELDS, aggregate_document
 from src.evaluation.normalization import normalized
 from src.schemas.page_extraction import PageExtraction
+from src.evaluation.document_role_risks import detect_document_role_risks
 
 
 # Cues on accent-free, casefolded text.
@@ -79,6 +80,8 @@ def summarize_document(
         extractions,
         require_all_pages=False,
     )
+    risks = detect_document_role_risks(document)
+    risky_fields = {risk["field"]: risk for risk in risks}
 
     decisions = {}
 
@@ -106,6 +109,10 @@ def summarize_document(
         else:
             accepted = False
             reason = f"Document-level status: {doc_field.status}"
+        
+        if field in risky_fields:
+            accepted = False
+            reason = risky_fields[field]["reason"]
 
         decisions[field] = {
             "final_action": "accept" if accepted else "review",
@@ -113,7 +120,7 @@ def summarize_document(
             "page_actions": page_actions,
         }
 
-    return document, decisions
+    return document, decisions, risks
 
 
 def run_document(
@@ -139,7 +146,7 @@ def run_document(
             **(flags or {}),
         })
 
-    document, decisions = summarize_document(pdf_path.stem, page_count, page_states)
+    document, decisions, risks = summarize_document(pdf_path.stem, page_count, page_states)
 
     status = (
         "completed"
@@ -155,6 +162,7 @@ def run_document(
         "status": status,
         "document_extraction": document.model_dump(mode="json"),
         "document_decisions": decisions,
+        "role_risks": risks,
         "page_results": {
             str(page): {
                 "workflow_status": state.get("status"),
