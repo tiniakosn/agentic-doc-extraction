@@ -10,17 +10,16 @@
 
 ## 1. System (active implementation)
 
-`src/multimodal_graph.py` (LangGraph, page-level):
+`src/multimodal_graph.py` (LangGraph, page-level) + `src/document_pipeline.py` (document-level):
 
-    load → assess_and_route → [process_page] → extract → verify → semantic_verify → correction_controller → (retry | end)
+    load → route → [process] → extract → verify → semantic_verify → cross_modal_check → correction → (retry | reflect | escalate | end)
 
-- Routing: digital text / Tesseract OCR by page-quality rules (VLM only if requested explicitly).
-- Extraction: 5 fields (document_type, issuing_authority, recipient, contractor, contractor_tax_id),
-  each with value / status / evidence. Model: `qwen/qwen3.8-27b` via Groq (free tier), temperature 0.
-- Verification: value & evidence grounding, AFM checksum, spatial check (ΠΡΟΣ:),
-  absence check for not_present fields, LLM role verification (max 2 per page).
-- Correction: 1 bounded retry with alternative processing method.
-- Token usage and latency logged per LLM call.
+- Routing: digital text / Tesseract OCR by page-quality rules.
+- Correction cascade (max 2): modality retry → reflection with verifier feedback → escalation OCR→VLM. Each method once.
+- Verification: value & evidence grounding (inflection-tolerant), document_type as classification,
+  AFM checksum, absence check, LLM role verification, cross-modal OCR↔VLM agreement on OCR pages.
+- Document level: cue-based page selection (max 6), aggregation, conflict & role-risk checks.
+- Ablation switches: --no-reflection, --no-vlm-escalation, --no-cross-modal.
 
 ## 2. Data
 
@@ -50,6 +49,12 @@ Index of result files: `evaluation_results/benchmark_v1/README.md`.
 4. OCR reading order can merge header columns, producing wrong authority/recipient that still passes grounding.
 5. Grounding against a noisy OCR source confirms OCR errors (e.g. misread surname accepted).
 6. Payment beneficiary vs. awarded contractor remains a role-confusion case even with LLM role verification.
+7. Reflection is only as good as its verifier: false alarms (document_type, Greek inflection) made the model
+   degrade a correct answer; after fixing the verifier, no false reflections occurred (dev v3→v4).
+8. Errors split into detectable (invalid AFM, ungrounded) and "grounded-but-wrong" (OCR misreads, column merges,
+   role confusion); text grounding cannot catch the latter.
+9. Cross-modal OCR↔VLM disagreement caught 3 of 4 flagged errors; false acceptance 29% → 24% (dev v4→v5).
+10. Document-level role-risk check caught recipient = issuing authority (Corinth).
 
 ## 5. Timeline (target: core work complete by end of December 2026)
 
