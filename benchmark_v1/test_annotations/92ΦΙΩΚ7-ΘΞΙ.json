@@ -11,44 +11,14 @@
   "scope": "document",
   "page_number": null,
   "fields": {
-    "document_type": {
-      "status": "uncertain",
-      "value": null,
-      "evidence": [],
-      "notes": "TODO"
-    },
-    "issuing_authority": {
-      "status": "uncertain",
-      "value": null,
-      "evidence": [],
-      "notes": "TODO"
-    },
-    "recipient": {
-      "status": "uncertain",
-      "value": null,
-      "evidence": [],
-      "notes": "TODO"
-    },
-    "contractor": {
-      "status": "uncertain",
-      "value": null,
-      "evidence": [],
-      "notes": "TODO"
-    },
-    "contractor_tax_id": {
-      "status": "uncertain",
-      "value": null,
-      "evidence": [],
-      "notes": "TODO"
-    }
+    "document_type": {"status": "present", "value": "administrative_decision", "evidence": [{"page": 2, "text": "Διαπιστώνει την αδυναμία εκτέλεσης", "source_kind": "digital"}], "notes": "Διαπίστωση αδυναμίας εκτέλεσης έργου, χωρίς ανάθεση"},
+    "issuing_authority": {"status": "present", "value": "Δημοτική Επιτροπή Δήμου Μετσόβου", "evidence": [{"page": 1, "text": "Δημοτική Επιτροπή Δήμου", "source_kind": "digital"}], "notes": "Απόφαση οργάνου → το όργανο"},
+    "recipient": {"status": "not_present", "value": null, "evidence": [], "notes": ""},
+    "contractor": {"status": "not_present", "value": null, "evidence": [], "notes": "Παγίδα: εμφανίζεται «Αναθέτουσας Αρχής» αλλά δεν γίνεται ανάθεση"},
+    "contractor_tax_id": {"status": "not_present", "value": null, "evidence": [], "notes": ""}
   },
   "financial_observations": [],
-  "review": {
-    "status": "pending",
-    "reviewer": null,
-    "reviewed_at": null,
-    "notes": ""
-  },
+  "review": {"status": "verified", "reviewer": "N. Tiniakos", "reviewed_at": "2026-11-30", "notes": ""},
   "annotation_hints": {
     "stratum": "assignments",
     "diavgeia_type": "Δ.1",
