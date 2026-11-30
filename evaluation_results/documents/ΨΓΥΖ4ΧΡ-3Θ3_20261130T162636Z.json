@@ -1,0 +1,382 @@
+{
+  "document_id": "ΨΓΥΖ4ΧΡ-3Θ3",
+  "page_count": 2,
+  "pages_processed": [
+    1,
+    2
+  ],
+  "pages_skipped": [],
+  "status": "review_required",
+  "document_extraction": {
+    "document_id": "ΨΓΥΖ4ΧΡ-3Θ3",
+    "page_count": 2,
+    "fields": {
+      "document_type": {
+        "status": "present",
+        "value": "ΑΝΑΘΕΣΗ ΠΡΟΜΗΘΕΙΑΣ",
+        "sources": [
+          {
+            "page_number": 1,
+            "value": "ΑΝΑΘΕΣΗ ΠΡΟΜΗΘΕΙΑΣ",
+            "evidence": "Το κείμενο αναφέρει ρητά 'ΑΝΑΘΕΣΗ ΠΡΟΜΗΘΕΙΑΣ ΜΙΑΣ (1) ΚΛΙΜΑΤΙΣΤΙΚΗΣ ΜΟΝΑΔΑΣ' στον τίτλο του εγγράφου."
+          },
+          {
+            "page_number": 2,
+            "value": "Πράξη αναθέσεως",
+            "evidence": "Η φράση 'Αναθέτουμε στην επιχείρηση...' και η υπογραφή του Διευθύνοντος το Πρωτοδικείο Κορίνθου υποδηλώνουν ότι πρόκειται για πράξη αναθέσεως."
+          }
+        ],
+        "notes": ""
+      },
+      "issuing_authority": {
+        "status": "present",
+        "value": "ΠΡΩΤΟΔΙΚΕΙΟ ΚΟΡΙΝΘΟΥ",
+        "sources": [
+          {
+            "page_number": 1,
+            "value": "ΠΡΩΤΟΔΙΚΕΙΟ ΚΟΡΙΝΘΟΥ",
+            "evidence": "Το έγγραφο εκδίδεται από το 'ΠΡΩΤΟΔΙΚΕΙΟ ΚΟΡΙΝΘΟΥ', όπως φαίνεται στην κεφαλίδα και στην υπογραφή 'Ο Διευθύνων το Πρωτοδικείο Κορίνθου'."
+          },
+          {
+            "page_number": 2,
+            "value": "Πρωτοδικείο Κορίνθου",
+            "evidence": "Αναφέρεται ρητά ως 'Πρωτοδικείο Κορίνθου' και υπογράφεται από τον 'Διευθύνων το Πρωτοδικείο Κορίνθου'."
+          }
+        ],
+        "notes": ""
+      },
+      "recipient": {
+        "status": "present",
+        "value": "Πρωτοδικείο Κορίνθου",
+        "sources": [
+          {
+            "page_number": 2,
+            "value": "Πρωτοδικείο Κορίνθου",
+            "evidence": "Η αναθέτωση γίνεται για την κάλυψη ανάγκης του ίδιου του Πρωτοδικείου Κορίνθου (τοποθέτηση κλιματισμού στην αίθουσα ακροατηρίου του)."
+          }
+        ],
+        "notes": ""
+      },
+      "contractor": {
+        "status": "present",
+        "value": "ΨΥΞΗ ΚΛΙΜΑΤΙΣΜΟΣ ΕΞΑΕΡΙΣΜΟΣ. ΙΩΑΚΕΙΜΑΡΟΣ",
+        "sources": [
+          {
+            "page_number": 2,
+            "value": "ΨΥΞΗ ΚΛΙΜΑΤΙΣΜΟΣ ΕΞΑΕΡΙΣΜΟΣ. ΙΩΑΚΕΙΜΑΡΟΣ",
+            "evidence": "Αναφέρεται ρητά ως 'επιχείρηση με την επωνυμία «ΨΥΞΗ ΚΛΙΜΑΤΙΣΜΟΣ ΕΞΑΕΡΙΣΜΟΣ. ΙΩΑΚΕΙΜΑΡΟΣ»' στην οποία γίνεται η αναθέτωση."
+          }
+        ],
+        "notes": ""
+      },
+      "contractor_tax_id": {
+        "status": "not_present",
+        "value": null,
+        "sources": [],
+        "notes": "Not established on any reviewed page"
+      }
+    }
+  },
+  "document_decisions": {
+    "document_type": {
+      "final_action": "accept",
+      "reason": "Accepted on at least one source page",
+      "page_actions": {
+        "1": "accept_with_evidence",
+        "2": "review"
+      }
+    },
+    "issuing_authority": {
+      "final_action": "accept",
+      "reason": "Accepted on at least one source page",
+      "page_actions": {
+        "1": "repair_evidence",
+        "2": "repair_evidence"
+      }
+    },
+    "recipient": {
+      "final_action": "review",
+      "reason": "Recipient and issuing authority have the same normalized value; verify whether the document explicitly addresses this recipient.",
+      "page_actions": {
+        "1": "accept",
+        "2": "repair_evidence"
+      }
+    },
+    "contractor": {
+      "final_action": "accept",
+      "reason": "Accepted on at least one source page",
+      "page_actions": {
+        "1": "accept",
+        "2": "accept_with_evidence"
+      }
+    },
+    "contractor_tax_id": {
+      "final_action": "accept",
+      "reason": "Absence accepted on all processed pages",
+      "page_actions": {
+        "1": "accept",
+        "2": "accept"
+      }
+    }
+  },
+  "role_risks": [
+    {
+      "field": "recipient",
+      "risk_type": "same_as_issuing_authority",
+      "reason": "Recipient and issuing authority have the same normalized value; verify whether the document explicitly addresses this recipient.",
+      "source_pages": [
+        2
+      ]
+    }
+  ],
+  "page_results": {
+    "1": {
+      "workflow_status": "completed",
+      "processing_method": "digital",
+      "prediction": {
+        "document_type": {
+          "value": "ΑΝΑΘΕΣΗ ΠΡΟΜΗΘΕΙΑΣ",
+          "status": "present",
+          "evidence": "Το κείμενο αναφέρει ρητά 'ΑΝΑΘΕΣΗ ΠΡΟΜΗΘΕΙΑΣ ΜΙΑΣ (1) ΚΛΙΜΑΤΙΣΤΙΚΗΣ ΜΟΝΑΔΑΣ' στον τίτλο του εγγράφου."
+        },
+        "issuing_authority": {
+          "value": "ΠΡΩΤΟΔΙΚΕΙΟ ΚΟΡΙΝΘΟΥ",
+          "status": "present",
+          "evidence": "Το έγγραφο εκδίδεται από το 'ΠΡΩΤΟΔΙΚΕΙΟ ΚΟΡΙΝΘΟΥ', όπως φαίνεται στην κεφαλίδα και στην υπογραφή 'Ο Διευθύνων το Πρωτοδικείο Κορίνθου'."
+        },
+        "recipient": {
+          "value": null,
+          "status": "not_present",
+          "evidence": null
+        },
+        "contractor": {
+          "value": null,
+          "status": "not_present",
+          "evidence": null
+        },
+        "contractor_tax_id": {
+          "value": null,
+          "status": "not_present",
+          "evidence": null
+        }
+      },
+      "final_decisions": {
+        "document_type": {
+          "initial_action": "review",
+          "final_action": "accept_with_evidence",
+          "reason": "Semantic verification supports the claim",
+          "semantic_verdict": "supported",
+          "supporting_sources": [
+            {
+              "document_id": "ΨΓΥΖ4ΧΡ-3Θ3",
+              "page_number": 1,
+              "method": "digital",
+              "region_index": 16,
+              "text": "ΑΝΑΘΕΣΗ ΠΡΟΜΗΘΕΙΑΣ ΜΙΑΣ (1) ΚΛΙΜΑΤΙΣΤΙΚΗΣ ΜΟΝΑΔΑΣ",
+              "bbox": [
+                94.80000305175781,
+                287.16497802734375,
+                504.1205139160156,
+                303.18499755859375
+              ],
+              "normalized_bbox": [
+                0.15924209145574464,
+                0.34108345668995477,
+                0.846805932462917,
+                0.3601114164206119
+              ]
+            }
+          ],
+          "supporting_text_anchors": [
+            {
+              "document_id": "ΨΓΥΖ4ΧΡ-3Θ3",
+              "page_number": 1,
+              "method": "digital",
+              "text": "ΑΝΑΘΕΣΗ ΠΡΟΜΗΘΕΙΑΣ",
+              "start": 331,
+              "end": 349,
+              "context": "ορίνθου  \nΚολοκοτρώνη 27 \nΤ.Κ. – Πόλη: \n201 31 Κόρινθος \nΠληροφορίες: \nΕιρήνη Παπαμίκου \nΤηλέφωνo: \n27410 41007 \neMail:  \ngramprot@protodikieio-korinthou.gov.gr  \n \n \nΑΝΑΡΤΗΤΕA ΣΤΟ ΔΙΑΔΙΚΤΥΟ \n \n \n \nΚόρινθος, 16 Ιουνίου 2026 \n \n \n \nΠράξη  199 / 2026 \nΑΝΑΘΕΣΗ ΠΡΟΜΗΘΕΙΑΣ ΜΙΑΣ (1) ΚΛΙΜΑΤΙΣΤΙΚΗΣ ΜΟΝΑΔΑΣ \nΣΤΗΝ ΠΕΡΙΦΕΡΕΙΑΚΗ ΕΔΡΑ ΣΙΚΥΩΝΟΣ ΤΟΥ ΠΡΩΤΟΔΙΚΕΙΟΥ \nΚΟΡΙΝΘΟΥ \nΟ Διευθύνων το Πρωτοδικείο Κορίνθου \nΑφού λάβαμε υπόψη: \n1) Τη με αρ. πρωτ. 7202/2026 με ημερομηνία 27-03-2026 (ΑΔΑ: \n9Ο7Β46ΨΧΥΙ-Β6Φ) Απόφαση Ανάληψης Υποχρέ",
+              "context_start": 81,
+              "context_end": 599
+            }
+          ],
+          "decision_source": "verification"
+        },
+        "issuing_authority": {
+          "initial_action": "repair_evidence",
+          "final_action": "repair_evidence",
+          "reason": "Value anchored; evidence quotation needs repair",
+          "semantic_verdict": null,
+          "supporting_sources": [],
+          "supporting_text_anchors": [],
+          "decision_source": "verification"
+        },
+        "recipient": {
+          "initial_action": "accept",
+          "final_action": "accept",
+          "reason": "No field cues found in page text",
+          "semantic_verdict": null,
+          "supporting_sources": [],
+          "supporting_text_anchors": [],
+          "decision_source": "absence_check"
+        },
+        "contractor": {
+          "initial_action": "accept",
+          "final_action": "accept",
+          "reason": "No field cues found in page text",
+          "semantic_verdict": null,
+          "supporting_sources": [],
+          "supporting_text_anchors": [],
+          "decision_source": "absence_check"
+        },
+        "contractor_tax_id": {
+          "initial_action": "accept",
+          "final_action": "accept",
+          "reason": "No field cues found in page text",
+          "semantic_verdict": null,
+          "supporting_sources": [],
+          "supporting_text_anchors": [],
+          "decision_source": "absence_check"
+        }
+      },
+      "cross_modal": null,
+      "correction_actions": [],
+      "metrics": {
+        "load_duration_sec": 0.016,
+        "routing_duration_sec": 0.042,
+        "processing_duration_sec": 0.0,
+        "extraction_duration_sec": 2.267,
+        "reflection_feedback_used": false,
+        "verification_duration_sec": 0.003,
+        "semantic_verification_duration_sec": 1.075
+      }
+    },
+    "2": {
+      "workflow_status": "review_required",
+      "processing_method": "digital",
+      "prediction": {
+        "document_type": {
+          "value": "Πράξη αναθέσεως",
+          "status": "present",
+          "evidence": "Η φράση 'Αναθέτουμε στην επιχείρηση...' και η υπογραφή του Διευθύνοντος το Πρωτοδικείο Κορίνθου υποδηλώνουν ότι πρόκειται για πράξη αναθέσεως."
+        },
+        "issuing_authority": {
+          "value": "Πρωτοδικείο Κορίνθου",
+          "status": "present",
+          "evidence": "Αναφέρεται ρητά ως 'Πρωτοδικείο Κορίνθου' και υπογράφεται από τον 'Διευθύνων το Πρωτοδικείο Κορίνθου'."
+        },
+        "recipient": {
+          "value": "Πρωτοδικείο Κορίνθου",
+          "status": "present",
+          "evidence": "Η αναθέτωση γίνεται για την κάλυψη ανάγκης του ίδιου του Πρωτοδικείου Κορίνθου (τοποθέτηση κλιματισμού στην αίθουσα ακροατηρίου του)."
+        },
+        "contractor": {
+          "value": "ΨΥΞΗ ΚΛΙΜΑΤΙΣΜΟΣ ΕΞΑΕΡΙΣΜΟΣ. ΙΩΑΚΕΙΜΑΡΟΣ",
+          "status": "present",
+          "evidence": "Αναφέρεται ρητά ως 'επιχείρηση με την επωνυμία «ΨΥΞΗ ΚΛΙΜΑΤΙΣΜΟΣ ΕΞΑΕΡΙΣΜΟΣ. ΙΩΑΚΕΙΜΑΡΟΣ»' στην οποία γίνεται η αναθέτωση."
+        },
+        "contractor_tax_id": {
+          "value": null,
+          "status": "not_present",
+          "evidence": null
+        }
+      },
+      "final_decisions": {
+        "document_type": {
+          "initial_action": "review",
+          "final_action": "review",
+          "reason": "Available evidence is insufficient",
+          "semantic_verdict": "insufficient_evidence",
+          "supporting_sources": [],
+          "supporting_text_anchors": [],
+          "decision_source": "verification"
+        },
+        "issuing_authority": {
+          "initial_action": "repair_evidence",
+          "final_action": "repair_evidence",
+          "reason": "Value anchored; evidence quotation needs repair",
+          "semantic_verdict": null,
+          "supporting_sources": [],
+          "supporting_text_anchors": [],
+          "decision_source": "verification"
+        },
+        "recipient": {
+          "initial_action": "repair_evidence",
+          "final_action": "repair_evidence",
+          "reason": "Value anchored; evidence quotation needs repair",
+          "semantic_verdict": null,
+          "supporting_sources": [],
+          "supporting_text_anchors": [],
+          "decision_source": "verification"
+        },
+        "contractor": {
+          "initial_action": "review",
+          "final_action": "accept_with_evidence",
+          "reason": "Semantic verification supports the claim",
+          "semantic_verdict": "supported",
+          "supporting_sources": [
+            {
+              "document_id": "ΨΓΥΖ4ΧΡ-3Θ3",
+              "page_number": 2,
+              "method": "digital",
+              "region_index": 13,
+              "text": "στην επιχείρηση με την επωνυμία «ΨΥΞΗ ΚΛΙΜΑΤΙΣΜΟΣ ΕΞΑΕΡΙΣΜΟΣ.",
+              "bbox": [
+                96.41999816894531,
+                288.45501708984375,
+                521.8825073242188,
+                302.43499755859375
+              ],
+              "normalized_bbox": [
+                0.16196330877963214,
+                0.34261571520464273,
+                0.8766419755820418,
+                0.3592205954219137
+              ]
+            }
+          ],
+          "supporting_text_anchors": [
+            {
+              "document_id": "ΨΓΥΖ4ΧΡ-3Θ3",
+              "page_number": 2,
+              "method": "digital",
+              "text": "ΨΥΞΗ ΚΛΙΜΑΤΙΣΜΟΣ ΕΞΑΕΡΙΣΜΟΣ. \nΙΩΑΚΕΙΜΑΡΟΣ",
+              "start": 432,
+              "end": 473,
+              "context": " ΡΠΓ4ΧΡ-5ΚΧ) \n3) Την άμεση και επιτακτική ανάγκη για προμήθεια και τοποθέτηση μίας \n(1) \nκλιματιστικής \nμονάδας \nστην \nαίθουσα \nακροατηρίου \nτης \nΠεριφερειακής Έδρας Σικυώνος του Πρωτοδικείου Κορίνθου  \n \nΑναθέτουμε \nστην επιχείρηση με την επωνυμία «ΨΥΞΗ ΚΛΙΜΑΤΙΣΜΟΣ ΕΞΑΕΡΙΣΜΟΣ. \nΙΩΑΚΕΙΜΑΡΟΣ», Κιάτο Κορινθίας (Εθνικής Αντίστασης αρ. 98), την προμήθεια \nκαι τοποθέτηση μίας (1) κλιματιστικής μονάδας τύπου ντουλάπας στην \nαίθουσα ακροατηρίου της Περιφερειακής Έδρας Σικυώνος του Πρωτοδικείου \nΚορίνθου, \nαντί \nτου \nσυνολικού \nποσού \nτων \n3.5",
+              "context_start": 182,
+              "context_end": 723
+            }
+          ],
+          "decision_source": "verification"
+        },
+        "contractor_tax_id": {
+          "initial_action": "accept",
+          "final_action": "accept",
+          "reason": "No field cues found in page text",
+          "semantic_verdict": null,
+          "supporting_sources": [],
+          "supporting_text_anchors": [],
+          "decision_source": "absence_check"
+        }
+      },
+      "cross_modal": null,
+      "correction_actions": [],
+      "metrics": {
+        "load_duration_sec": 0.023,
+        "routing_duration_sec": 0.016,
+        "processing_duration_sec": 0.0,
+        "extraction_duration_sec": 1.255,
+        "reflection_feedback_used": false,
+        "verification_duration_sec": 0.002,
+        "semantic_verification_duration_sec": 29.54
+      }
+    }
+  },
+  "config": {
+    "reflection_enabled": true,
+    "vlm_escalation_enabled": true,
+    "cross_modal_enabled": true,
+    "max_pages": 6
+  }
+}
