@@ -11,44 +11,14 @@
   "scope": "document",
   "page_number": null,
   "fields": {
-    "document_type": {
-      "status": "uncertain",
-      "value": null,
-      "evidence": [],
-      "notes": "TODO"
-    },
-    "issuing_authority": {
-      "status": "uncertain",
-      "value": null,
-      "evidence": [],
-      "notes": "TODO"
-    },
-    "recipient": {
-      "status": "uncertain",
-      "value": null,
-      "evidence": [],
-      "notes": "TODO"
-    },
-    "contractor": {
-      "status": "uncertain",
-      "value": null,
-      "evidence": [],
-      "notes": "TODO"
-    },
-    "contractor_tax_id": {
-      "status": "uncertain",
-      "value": null,
-      "evidence": [],
-      "notes": "TODO"
-    }
+    "document_type": {"status": "present", "value": "tender_notice", "evidence": [{"page": 1, "text": "ΠΡΟΣΚΛΗΣΗ ΕΚΔΗΛΩΣΗΣ ΕΝΔΙΑΦΕΡΟΝΤΟΣ", "source_kind": "digital"}], "notes": "Πρόσκληση υποβολής προσφοράς (απευθείας ανάθεση)"},
+    "issuing_authority": {"status": "present", "value": "ΓΕΝΙΚΟ ΝΟΣΟΚΟΜΕΙΟ ΗΜΑΘΙΑΣ", "evidence": [{"page": 1, "text": "ΓΕΝΙΚΟ ΝΟΣΟΚΟΜΕΙΟ ΗΜΑΘΙΑΣ", "source_kind": "digital"}], "notes": "Lenient: Υγειονομική Μονάδα Βέροιας. Distractor: 3η ΥΓΕΙΟΝΟΜΙΚΗ ΠΕΡΙΦΕΡΕΙΑ"},
+    "recipient": {"status": "uncertain", "value": null, "evidence": [{"page": 1, "text": "ΚΑΘΕ ΕΝΔΙΑΦΕΡΟΜΕΝΟ", "source_kind": "digital"}], "notes": "ΠΡΟΣ: ΚΑΘΕ ΕΝΔΙΑΦΕΡΟΜΕΝΟ → γενικός παραλήπτης → uncertain"},
+    "contractor": {"status": "not_present", "value": null, "evidence": [], "notes": "Πρόσκληση: δεν υπάρχει ακόμα ανάδοχος"},
+    "contractor_tax_id": {"status": "not_present", "value": null, "evidence": [], "notes": ""}
   },
   "financial_observations": [],
-  "review": {
-    "status": "pending",
-    "reviewer": null,
-    "reviewed_at": null,
-    "notes": ""
-  },
+  "review": {"status": "verified", "reviewer": "N. Tiniakos", "reviewed_at": "2026-11-30", "notes": ""},
   "annotation_hints": {
     "stratum": "tenders",
     "diavgeia_type": "Δ.2.1",

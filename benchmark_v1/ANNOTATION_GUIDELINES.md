@@ -81,3 +81,14 @@ The above observations came from supplied extracted-text review material, not an
 - Issuing authority = the legal entity acting as «Αναθέτουσα Αρχή» / signing; procurement departments are internal units.
   If the operative text names hospital + unit together as the actor, record both.
 - In contracts, the non-authority party is the contractor; the authority's own AFM is a distractor, never contractor_tax_id.
+
+- ΠΡΟΣ: «Πίνακας Αποδεκτών» (στρατιωτικά έγγραφα) → recipient `uncertain`, με τους «Αποδέκτες για Ενέργεια» στα notes. Το ΚΟΙΝ. δεν είναι ποτέ recipient.
+- ΠΡΟΣ: «ΚΑΘΕ ΕΝΔΙΑΦΕΡΟΜΕΝΟ» (προσκλήσεις) → γενικός παραλήπτης → `uncertain`.
+- Προσκλήσεις και διακηρύξεις → `tender_notice`, contractor και contractor_tax_id `not_present`.
+- Συμβάσεις → `contract`. issuing_authority = ο «Αναθέτων»/Αναθέτουσα Αρχή, contractor = ο «Ανάδοχος» βάσει του ορισμού των μερών στην αρχή της σύμβασης, όχι κάθε εμφάνιση της λέξης «ανάδοχος».
+- Εντολές αγοράς (π.χ. ΕΑΒ) που αναθέτουν ρητά («ανατίθεται») → `award_decision`.
+- Ανάθεση χωρίς κατονομασία αναδόχου → contractor `not_present`, και ας υπάρχει η λέξη «ανάθεση» στο κείμενο.
+- ΑΦΜ με πρόθεμα EL → value χωρίς το πρόθεμα (9 ψηφία).
+- Προσωπικοί ΑΦΜ υπογραφόντων/εκπροσώπων (π.χ. σε ψηφιακή υπογραφή) = distractor, όχι contractor_tax_id.
+- Όταν η απόφαση εκδίδεται «δια» οργάνου (π.χ. Περιφέρεια δια της Περιφερειακής Επιτροπής) → issuing_authority = το όργανο, ο φορέας γράφεται στα notes ως lenient.
+- Γνωστό θέμα κειμένου: σε ορισμένα PDF υπάρχουν λατινικοί χαρακτήρες που μοιάζουν με ελληνικούς (π.χ. «ΑΝΑΤIΘETAI», «ETAIΡEIA»). Το evidence αντιγράφεται όπως είναι στο PDF.
