@@ -75,3 +75,9 @@ The above observations came from supplied extracted-text review material, not an
 - Approval of a **new** contract / award → `award_decision`; amendment or extension of an existing one → `administrative_decision`.
 - When a board (Δ.Σ., Επιτροπή Ερευνών) decides, the board is the issuing authority; the special account / unit in the header is not.
 - Contractual role follows the document's formal designation («Συμβαλλόμενος»), even when the object is an allowance; note it.
+
+- Invitations / tenders: contractor and contractor_tax_id are `not_present`; generic words like «αναδόχου» do not name a contractor.
+- Generic or collective addressee («ΚΑΘΕ ΕΝΔΙΑΦΕΡΟΜΕΝΟ», «Ως Πίνακας Αποδεκτών») → recipient `uncertain` with note (excluded from scoring).
+- Issuing authority = the legal entity acting as «Αναθέτουσα Αρχή» / signing; procurement departments are internal units.
+  If the operative text names hospital + unit together as the actor, record both.
+- In contracts, the non-authority party is the contractor; the authority's own AFM is a distractor, never contractor_tax_id.

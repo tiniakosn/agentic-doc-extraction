@@ -12,43 +12,29 @@
   "page_number": null,
   "fields": {
     "document_type": {
-      "status": "uncertain",
-      "value": null,
-      "evidence": [],
-      "notes": "TODO"
+      "status": "present", "value": "contract",
+      "evidence": [{"page": 1, "text": "ΣΥΜΒΑΣΗ ΥΠ. ΑΡΙΘΜ. ……..81/2025", "source_kind": "digital"}],
+      "notes": ""
     },
     "issuing_authority": {
-      "status": "uncertain",
-      "value": null,
-      "evidence": [],
-      "notes": "TODO"
+      "status": "present", "value": "ΓΕΝΙΚΟ ΝΟΣΟΚΟΜΕΙΟ ΖΑΚΥΝΘΟΥ «ΑΓΙΟΣ ΔΙΟΝΥΣΙΟΣ»",
+      "evidence": [{"page": 1, "text": "ΓΕΝΙΚΟ ΝΟΣΟΚΟΜΕΙΟ ΖΑΚΥΝΘΟΥ «ΑΓΙΟΣ ΔΙΟΝΥΣΙΟΣ»", "source_kind": "digital"}],
+      "notes": "Contracting authority («Αναθέτουσα Αρχή»)."
     },
-    "recipient": {
-      "status": "uncertain",
-      "value": null,
-      "evidence": [],
-      "notes": "TODO"
-    },
+    "recipient": {"status": "not_present", "value": null, "evidence": [], "notes": "Bilateral contract; no addressee."},
     "contractor": {
-      "status": "uncertain",
-      "value": null,
-      "evidence": [],
-      "notes": "TODO"
+      "status": "present", "value": "SARSTEDT Μ. ΕΠΕ",
+      "evidence": [{"page": 2, "text": "και αφετέρου της εταιρείας με την επωνυμία: SARSTEDT Μ. ΕΠΕ", "source_kind": "digital"}],
+      "notes": "Supplier («προμηθευτής») of the concluded contract."
     },
     "contractor_tax_id": {
-      "status": "uncertain",
-      "value": null,
-      "evidence": [],
-      "notes": "TODO"
+      "status": "present", "value": "095591419",
+      "evidence": [{"page": 2, "text": "με ΑΦΜ.: 095591419  που υπάγεται στη ΔΟΥ: ΚΕΦΟΔΕ ΑΤΤΙΚΗΣ", "source_kind": "digital"}],
+      "notes": "Distractor: 999519547 is the hospital's AFM, not the contractor's."
     }
   },
   "financial_observations": [],
-  "review": {
-    "status": "pending",
-    "reviewer": null,
-    "reviewed_at": null,
-    "notes": ""
-  },
+  "review": {"status": "verified", "reviewer": "N. Tiniakos", "reviewed_at": "2026-11-30", "notes": ""},
   "annotation_hints": {
     "stratum": "awards",
     "diavgeia_type": "Δ.2.2",

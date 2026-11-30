@@ -12,43 +12,21 @@
   "page_number": null,
   "fields": {
     "document_type": {
-      "status": "uncertain",
-      "value": null,
-      "evidence": [],
-      "notes": "TODO"
+      "status": "present", "value": "invitation",
+      "evidence": [{"page": 1, "text": "ΠΡΟΣΚΛΗΣΗ Λ223/2025", "source_kind": "digital"}],
+      "notes": "Invitation to submit offers (εκδήλωση ενδιαφέροντος)."
     },
     "issuing_authority": {
-      "status": "uncertain",
-      "value": null,
-      "evidence": [],
-      "notes": "TODO"
+      "status": "present", "value": "ΠΑΝΕΠΙΣΤΗΜΙΑΚΟ ΓΕΝΙΚΟ ΝΟΣΟΚΟΜΕΙΟ ΛΑΡΙΣΑΣ",
+      "evidence": [{"page": 1, "text": "ΑΝΑΘΕΤΟΥΣΑ ΑΡΧΗ: ΠΑΝΕΠΙΣΤΗΜΙΑΚΟ ΓΕΝΙΚΟ ΝΟΣΟΚΟΜΕΙΟ ΛΑΡΙΣΑΣ", "source_kind": "digital"}],
+      "notes": "Contracting authority, signed by its Director; Τμήμα Προμηθειών is an internal unit."
     },
-    "recipient": {
-      "status": "uncertain",
-      "value": null,
-      "evidence": [],
-      "notes": "TODO"
-    },
-    "contractor": {
-      "status": "uncertain",
-      "value": null,
-      "evidence": [],
-      "notes": "TODO"
-    },
-    "contractor_tax_id": {
-      "status": "uncertain",
-      "value": null,
-      "evidence": [],
-      "notes": "TODO"
-    }
+    "recipient": {"status": "not_present", "value": null, "evidence": [], "notes": "No explicit addressee."},
+    "contractor": {"status": "not_present", "value": null, "evidence": [], "notes": "Invitation; no contractor selected yet ('αναδόχου' is generic)."},
+    "contractor_tax_id": {"status": "not_present", "value": null, "evidence": [], "notes": "No contractor."}
   },
   "financial_observations": [],
-  "review": {
-    "status": "pending",
-    "reviewer": null,
-    "reviewed_at": null,
-    "notes": ""
-  },
+  "review": {"status": "verified", "reviewer": "N. Tiniakos", "reviewed_at": "2026-11-30", "notes": ""},
   "annotation_hints": {
     "stratum": "tenders",
     "diavgeia_type": "Δ.2.1",
