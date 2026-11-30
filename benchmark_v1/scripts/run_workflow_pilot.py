@@ -51,7 +51,7 @@ def parse_retry_delay(message: str) -> float | None:
 def invoke_with_rate_limit_retry(
     graph,
     initial_state,
-    max_retries: int = 3,
+    max_retries: int = 5,
 ):
     """Retry transient rate limits with bounded backoff."""
 
@@ -74,7 +74,7 @@ def invoke_with_rate_limit_retry(
                 else min(2 ** retries, 30)
             )
 
-            delay = min(max(delay, 1.0), 60.0)
+            delay = min(max(delay, 15.0), 90.0)
 
             retries += 1
 

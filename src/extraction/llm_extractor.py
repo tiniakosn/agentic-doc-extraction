@@ -34,7 +34,7 @@ def extract_from_text(
     llm = get_llm(
         model_name=model,
         temperature=0,
-        max_retries=0,
+        max_retries=4,
     ).with_structured_output(
         PageExtraction,
         method="json_mode",
