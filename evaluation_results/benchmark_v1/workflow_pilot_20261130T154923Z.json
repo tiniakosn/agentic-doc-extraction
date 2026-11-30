@@ -509,19 +509,6 @@
       "api_rate_limit_retries": 0
     },
     {
-      "annotation_id": "65ΓΦ6-Θ5Μ_page1_pilot_candidate_v1",
-      "pdf_path": "data/discovery/65ΓΦ6-Θ5Μ.pdf",
-      "page_number": 1,
-      "review_status": "verified",
-      "split": "dev",
-      "status": "failed",
-      "latency_sec": 153.178,
-      "error": {
-        "type": "RateLimitError",
-        "message": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m39tkn7pe18r3bpz4s25xrxf` service tier `on_demand` on output tokens per minute (OTPM): Limit 1000, Used 846, Requested 472. Please try again in 19.08s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}"
-      }
-    },
-    {
       "annotation_id": "685Κ465274-Χ1Ψ_page1_pilot_candidate_v1",
       "pdf_path": "data/discovery/685Κ465274-Χ1Ψ.pdf",
       "page_number": 1,
@@ -2888,17 +2875,640 @@
       "api_rate_limit_retries": 1
     },
     {
+      "annotation_id": "65ΓΦ6-Θ5Μ_page1_pilot_candidate_v1",
+      "pdf_path": "data/discovery/65ΓΦ6-Θ5Μ.pdf",
+      "page_number": 1,
+      "review_status": "verified",
+      "split": "dev",
+      "status": "success",
+      "latency_sec": 11.965,
+      "workflow_status": "review_required",
+      "routing": {
+        "decision": "tesseract",
+        "execution_method": "tesseract",
+        "reason": "Unassigned Unicode characters in digital text",
+        "quality": {
+          "text_chars": 1799,
+          "image_count": 0,
+          "image_coverage": 0.0,
+          "suspicious_text_ratio": 0.0,
+          "visual_ink_ratio": 0.0646,
+          "greek_letter_ratio": 0.8935,
+          "unassigned_char_count": 15
+        },
+        "fallback_used": false
+      },
+      "processing_method": "tesseract",
+      "prediction": {
+        "document_type": {
+          "value": "Διάταξη Διοικητού",
+          "status": "present",
+          "evidence": "ΔΙΑΤΑΓΗ AIOIKHTOY Υπ’αριθµ. «592/26»"
+        },
+        "issuing_authority": {
+          "value": "ΚΕΝΤΡΟ ΕΚΠΑΙΔΕΥΣΗΣ «Κοστολόγηση Παροχών ΝΑΥΤΙΚΗΣ ΑΠΟΤΡΟΠΗΣ Εκπαιδεύσεων» ΔΙΕΥΘΥΝΣΗ ΔΙΟΙΚΗΣΗΣ ΚΑΙ ΕΛΕΓΧΟΥ",
+          "status": "present",
+          "evidence": "ΠΡΟΣ: Υπόλογο Ειδικής Διαχείρισης ΚΕΝΤΡΟ ΕΚΠΑΙΔΕΥΣΗΣ «Κοστολόγηση Παροχών ΝΑΥΤΙΚΗΣ ΑΠΟΤΡΟΠΗΣ Εκπαιδεύσεων» ΔΙΕΥΘΥΝΣΗ ΔΙΟΙΚΗΣΗΣ ΚΑΙ ΕΛΕΓΧΟΥ"
+        },
+        "recipient": {
+          "value": "Υπόλογο Ειδικής Διαχείρισης ΚΕΝΤΡΟ ΕΚΠΑΙΔΕΥΣΗΣ «Κοστολόγηση Παροχών ΝΑΥΤΙΚΗΣ ΑΠΟΤΡΟΠΗΣ Εκπαιδεύσεων»",
+          "status": "present",
+          "evidence": "ΠΡΟΣ: Υπόλογο Ειδικής Διαχείρισης ΚΕΝΤΡΟ ΕΚΠΑΙΔΕΥΣΗΣ «Κοστολόγηση Παροχών ΝΑΥΤΙΚΗΣ ΑΠΟΤΡΟΠΗΣ Εκπαιδεύσεων»"
+        },
+        "contractor": {
+          "value": "ΘΥΜΙΑΝΟΣ Α.Ε.",
+          "status": "present",
+          "evidence": "στην επιχείρηση: «ΘΥΜΙΑΝΟΣ Α.Ε.»"
+        },
+        "contractor_tax_id": {
+          "value": "092597210",
+          "status": "present",
+          "evidence": "(A®M:092597210)"
+        }
+      },
+      "verification": {
+        "document_type": {
+          "value_grounding": {
+            "status": "not_applicable",
+            "score": null
+          },
+          "evidence_matching": {
+            "status": "supported",
+            "score": 1.0
+          },
+          "spatial_grounding": null,
+          "source_references": [],
+          "deterministic_validation": null,
+          "verification_status": "checked",
+          "review_required": false
+        },
+        "issuing_authority": {
+          "value_grounding": {
+            "status": "supported",
+            "score": 1.0
+          },
+          "evidence_matching": {
+            "status": "supported",
+            "score": 1.0
+          },
+          "spatial_grounding": null,
+          "source_references": [],
+          "deterministic_validation": null,
+          "verification_status": "checked",
+          "review_required": false
+        },
+        "recipient": {
+          "value_grounding": {
+            "status": "supported",
+            "score": 1.0
+          },
+          "evidence_matching": {
+            "status": "supported",
+            "score": 1.0
+          },
+          "spatial_grounding": null,
+          "source_references": [],
+          "deterministic_validation": null,
+          "verification_status": "checked",
+          "review_required": false
+        },
+        "contractor": {
+          "value_grounding": {
+            "status": "supported",
+            "score": 1.0
+          },
+          "evidence_matching": {
+            "status": "supported",
+            "score": 1.0
+          },
+          "spatial_grounding": null,
+          "source_references": [],
+          "deterministic_validation": null,
+          "verification_status": "checked",
+          "review_required": false
+        },
+        "contractor_tax_id": {
+          "value_grounding": {
+            "status": "supported",
+            "score": 1.0
+          },
+          "evidence_matching": {
+            "status": "supported",
+            "score": 1.0
+          },
+          "spatial_grounding": null,
+          "source_references": [],
+          "deterministic_validation": {
+            "status": "valid",
+            "reason": "Valid Greek AFM format and checksum"
+          },
+          "verification_status": "checked",
+          "review_required": false
+        }
+      },
+      "field_decisions": {
+        "document_type": {
+          "action": "accept",
+          "reason": "Evidence quote supported; value is a classification",
+          "decision_source": "verification"
+        },
+        "issuing_authority": {
+          "action": "accept",
+          "reason": "Value and evidence are textually supported",
+          "decision_source": "verification"
+        },
+        "recipient": {
+          "action": "accept",
+          "reason": "Value and evidence are textually supported",
+          "decision_source": "verification"
+        },
+        "contractor": {
+          "action": "accept",
+          "reason": "Value and evidence are textually supported",
+          "decision_source": "verification"
+        },
+        "contractor_tax_id": {
+          "action": "accept",
+          "reason": "Value and evidence are textually supported",
+          "decision_source": "verification"
+        }
+      },
+      "semantic_verification": {
+        "contractor": {
+          "field_name": "contractor",
+          "claimed_value": "ΘΥΜΙΑΝΟΣ Α.Ε.",
+          "verdict": "supported",
+          "supporting_sources": [],
+          "supporting_text_anchors": [
+            {
+              "document_id": "65ΓΦ6-Θ5Μ",
+              "page_number": 1,
+              "method": "tesseract",
+              "text": "ΘΥΜΙΑΝΟΣ Α.Ε.",
+              "start": 754,
+              "end": 767,
+              "context": "\ny.®.800/61/2101/2.1136/13 NOE 25/KENAN\n6. NAA 091355Z IAN 26/4ΕΝ\n\n1. Παραγγέλλω, όπως διατεθεί το ποσό των Τριάντα τεσσάρων ευρώ\nκαι ενός λεπτού (34,01€) από το κεφάλαιο της Ειδικής Διαχείρισης «ΙΚοστολόγηση\nΠαροχών Εκπαιδεύσεως», στην επιχείρηση: «ΘΥΜΙΑΝΟΣ Α.Ε.», (A®M:092597210),\nγια προμήθεια ειδών εθιµοτυπίας στο πλαίσιο κάλυψης αναγκών ΚΕΝΑΠ/ΝΜΙΟΤΟ.\n\n2. Επιπλέον, να διατεθεί το ποσό των (1,36€) από το κεφάλαιο της ανωτέρω\nΔιαχείρισης για κάλυψη αντιστοιχούντος κόστους κράτησης 4% υπέρ EKOEMN.\n\n3. Αριθµό",
+              "context_start": 504,
+              "context_end": 1017
+            }
+          ],
+          "considered_text_anchors": [
+            {
+              "document_id": "65ΓΦ6-Θ5Μ",
+              "page_number": 1,
+              "method": "tesseract",
+              "text": "ΘΥΜΙΑΝΟΣ Α.Ε.",
+              "start": 754,
+              "end": 767,
+              "context": "\ny.®.800/61/2101/2.1136/13 NOE 25/KENAN\n6. NAA 091355Z IAN 26/4ΕΝ\n\n1. Παραγγέλλω, όπως διατεθεί το ποσό των Τριάντα τεσσάρων ευρώ\nκαι ενός λεπτού (34,01€) από το κεφάλαιο της Ειδικής Διαχείρισης «ΙΚοστολόγηση\nΠαροχών Εκπαιδεύσεως», στην επιχείρηση: «ΘΥΜΙΑΝΟΣ Α.Ε.», (A®M:092597210),\nγια προμήθεια ειδών εθιµοτυπίας στο πλαίσιο κάλυψης αναγκών ΚΕΝΑΠ/ΝΜΙΟΤΟ.\n\n2. Επιπλέον, να διατεθεί το ποσό των (1,36€) από το κεφάλαιο της ανωτέρω\nΔιαχείρισης για κάλυψη αντιστοιχούντος κόστους κράτησης 4% υπέρ EKOEMN.\n\n3. Αριθµό",
+              "context_start": 504,
+              "context_end": 1017
+            }
+          ],
+          "explanation": "Η απόφαση παραγγέλλει τη διάθεση ποσού στην επιχείρηση «ΘΥΜΙΑΝΟΣ Α.Ε.» για προμήθεια ειδών εθιμοτυπίας, δηλαδή ρητή ανάθεση προμήθειας αγαθών σε αυτήν, η οποία ικανοποιεί τον ορισμό του αναδόχου.",
+          "verification_method": "llm_evidence_verification"
+        },
+        "contractor_tax_id": {
+          "field_name": "contractor_tax_id",
+          "claimed_value": "092597210",
+          "verdict": "supported",
+          "supporting_sources": [],
+          "supporting_text_anchors": [
+            {
+              "document_id": "65ΓΦ6-Θ5Μ",
+              "page_number": 1,
+              "method": "tesseract",
+              "text": "092597210",
+              "start": 775,
+              "end": 784,
+              "context": "36/13 NOE 25/KENAN\n6. NAA 091355Z IAN 26/4ΕΝ\n\n1. Παραγγέλλω, όπως διατεθεί το ποσό των Τριάντα τεσσάρων ευρώ\nκαι ενός λεπτού (34,01€) από το κεφάλαιο της Ειδικής Διαχείρισης «ΙΚοστολόγηση\nΠαροχών Εκπαιδεύσεως», στην επιχείρηση: «ΘΥΜΙΑΝΟΣ Α.Ε.», (A®M:092597210),\nγια προμήθεια ειδών εθιµοτυπίας στο πλαίσιο κάλυψης αναγκών ΚΕΝΑΠ/ΝΜΙΟΤΟ.\n\n2. Επιπλέον, να διατεθεί το ποσό των (1,36€) από το κεφάλαιο της ανωτέρω\nΔιαχείρισης για κάλυψη αντιστοιχούντος κόστους κράτησης 4% υπέρ EKOEMN.\n\n3. Αριθµός untpwou δεσμεύσ",
+              "context_start": 525,
+              "context_end": 1034
+            }
+          ],
+          "considered_text_anchors": [
+            {
+              "document_id": "65ΓΦ6-Θ5Μ",
+              "page_number": 1,
+              "method": "tesseract",
+              "text": "092597210",
+              "start": 775,
+              "end": 784,
+              "context": "36/13 NOE 25/KENAN\n6. NAA 091355Z IAN 26/4ΕΝ\n\n1. Παραγγέλλω, όπως διατεθεί το ποσό των Τριάντα τεσσάρων ευρώ\nκαι ενός λεπτού (34,01€) από το κεφάλαιο της Ειδικής Διαχείρισης «ΙΚοστολόγηση\nΠαροχών Εκπαιδεύσεως», στην επιχείρηση: «ΘΥΜΙΑΝΟΣ Α.Ε.», (A®M:092597210),\nγια προμήθεια ειδών εθιµοτυπίας στο πλαίσιο κάλυψης αναγκών ΚΕΝΑΠ/ΝΜΙΟΤΟ.\n\n2. Επιπλέον, να διατεθεί το ποσό των (1,36€) από το κεφάλαιο της ανωτέρω\nΔιαχείρισης για κάλυψη αντιστοιχούντος κόστους κράτησης 4% υπέρ EKOEMN.\n\n3. Αριθµός untpwou δεσμεύσ",
+              "context_start": 525,
+              "context_end": 1034
+            }
+          ],
+          "explanation": "Η απόφαση διατάσσει τη διάθεση ποσού στην επιχείρηση «ΘΥΜΙΑΝΟΣ Α.Ε.», (ΑΦΜ:092597210), για προμήθεια ειδών, καθιστώντας την ως αναδόχο/παραλήπτη της προμήθειας και συνδέοντας ρητά το ΑΦΜ 092597210 με αυτήν.",
+          "verification_method": "llm_evidence_verification"
+        }
+      },
+      "final_decisions": {
+        "document_type": {
+          "initial_action": "accept",
+          "final_action": "accept",
+          "reason": "Evidence quote supported; value is a classification",
+          "semantic_verdict": null,
+          "supporting_sources": [],
+          "supporting_text_anchors": [],
+          "decision_source": "verification"
+        },
+        "issuing_authority": {
+          "initial_action": "accept",
+          "final_action": "review",
+          "reason": "Cross-modal value disagreement",
+          "semantic_verdict": null,
+          "supporting_sources": [],
+          "supporting_text_anchors": [],
+          "decision_source": "cross_modal",
+          "action_before_cross_modal": "accept"
+        },
+        "recipient": {
+          "initial_action": "accept",
+          "final_action": "review",
+          "reason": "Cross-modal value disagreement",
+          "semantic_verdict": null,
+          "supporting_sources": [],
+          "supporting_text_anchors": [],
+          "decision_source": "cross_modal",
+          "action_before_cross_modal": "accept"
+        },
+        "contractor": {
+          "initial_action": "accept",
+          "final_action": "accept_with_evidence",
+          "reason": "Semantic verification supports the claim",
+          "semantic_verdict": "supported",
+          "supporting_sources": [],
+          "supporting_text_anchors": [
+            {
+              "document_id": "65ΓΦ6-Θ5Μ",
+              "page_number": 1,
+              "method": "tesseract",
+              "text": "ΘΥΜΙΑΝΟΣ Α.Ε.",
+              "start": 754,
+              "end": 767,
+              "context": "\ny.®.800/61/2101/2.1136/13 NOE 25/KENAN\n6. NAA 091355Z IAN 26/4ΕΝ\n\n1. Παραγγέλλω, όπως διατεθεί το ποσό των Τριάντα τεσσάρων ευρώ\nκαι ενός λεπτού (34,01€) από το κεφάλαιο της Ειδικής Διαχείρισης «ΙΚοστολόγηση\nΠαροχών Εκπαιδεύσεως», στην επιχείρηση: «ΘΥΜΙΑΝΟΣ Α.Ε.», (A®M:092597210),\nγια προμήθεια ειδών εθιµοτυπίας στο πλαίσιο κάλυψης αναγκών ΚΕΝΑΠ/ΝΜΙΟΤΟ.\n\n2. Επιπλέον, να διατεθεί το ποσό των (1,36€) από το κεφάλαιο της ανωτέρω\nΔιαχείρισης για κάλυψη αντιστοιχούντος κόστους κράτησης 4% υπέρ EKOEMN.\n\n3. Αριθµό",
+              "context_start": 504,
+              "context_end": 1017
+            }
+          ],
+          "decision_source": "verification"
+        },
+        "contractor_tax_id": {
+          "initial_action": "accept",
+          "final_action": "accept_with_evidence",
+          "reason": "Semantic verification supports the claim",
+          "semantic_verdict": "supported",
+          "supporting_sources": [],
+          "supporting_text_anchors": [
+            {
+              "document_id": "65ΓΦ6-Θ5Μ",
+              "page_number": 1,
+              "method": "tesseract",
+              "text": "092597210",
+              "start": 775,
+              "end": 784,
+              "context": "36/13 NOE 25/KENAN\n6. NAA 091355Z IAN 26/4ΕΝ\n\n1. Παραγγέλλω, όπως διατεθεί το ποσό των Τριάντα τεσσάρων ευρώ\nκαι ενός λεπτού (34,01€) από το κεφάλαιο της Ειδικής Διαχείρισης «ΙΚοστολόγηση\nΠαροχών Εκπαιδεύσεως», στην επιχείρηση: «ΘΥΜΙΑΝΟΣ Α.Ε.», (A®M:092597210),\nγια προμήθεια ειδών εθιµοτυπίας στο πλαίσιο κάλυψης αναγκών ΚΕΝΑΠ/ΝΜΙΟΤΟ.\n\n2. Επιπλέον, να διατεθεί το ποσό των (1,36€) από το κεφάλαιο της ανωτέρω\nΔιαχείρισης για κάλυψη αντιστοιχούντος κόστους κράτησης 4% υπέρ EKOEMN.\n\n3. Αριθµός untpwou δεσμεύσ",
+              "context_start": 525,
+              "context_end": 1034
+            }
+          ],
+          "decision_source": "verification"
+        }
+      },
+      "evidence_repairs": {},
+      "retry_count": 0,
+      "correction_history": [],
+      "metrics": {
+        "load_duration_sec": 0.017,
+        "routing_duration_sec": 0.021,
+        "processing_duration_sec": 6.17,
+        "extraction_duration_sec": 1.883,
+        "reflection_feedback_used": false,
+        "verification_duration_sec": 0.001,
+        "semantic_verification_duration_sec": 1.623,
+        "cross_modal_duration_sec": 2.242
+      },
+      "error": null,
+      "api_rate_limit_retries": 0
+    },
+    {
       "annotation_id": "ΨΡ6Ξ469ΗΡΘ-7ΝΗ_page1_pilot_candidate_v1",
       "pdf_path": "data/discovery/ΨΡ6Ξ469ΗΡΘ-7ΝΗ.pdf",
       "page_number": 1,
       "review_status": "verified",
       "split": "dev",
-      "status": "failed",
-      "latency_sec": 143.393,
-      "error": {
-        "type": "RateLimitError",
-        "message": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m39tkn7pe18r3bpz4s25xrxf` service tier `on_demand` on output tokens per minute (OTPM): Limit 1000, Used 555, Requested 563. Please try again in 7.08s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}"
-      }
+      "status": "success",
+      "latency_sec": 78.542,
+      "workflow_status": "review_required",
+      "routing": {
+        "decision": "tesseract",
+        "execution_method": "tesseract",
+        "reason": "Visible content exceeds available digital text",
+        "quality": {
+          "text_chars": 304,
+          "image_count": 3,
+          "image_coverage": 0.2689,
+          "suspicious_text_ratio": 0.0,
+          "visual_ink_ratio": 0.0591,
+          "greek_letter_ratio": 0.4796,
+          "unassigned_char_count": 0
+        },
+        "fallback_used": false
+      },
+      "processing_method": "tesseract",
+      "prediction": {
+        "document_type": {
+          "value": "Απόφαση",
+          "status": "present",
+          "evidence": "Το κείμενο αναφέρει ρητά 'ΑΠΟΦΑΣΗ' και περιγράφει την έγκριση δαπάνης και ανάθεσης."
+        },
+        "issuing_authority": {
+          "value": "Βιοτεχνικό Επιμελητήριο Θεσσαλονίκης",
+          "status": "present",
+          "evidence": "Το κείμενο αναφέρει 'Διοικητική Επιτροπή του Επιμελητηρίου' και 'Προύπολογισμό Εξόδων 2026 του Επιμελητηρίου Βιοτεχνικού Επιμελητηρίου Θεσσαλονίκης'."
+        },
+        "recipient": {
+          "value": null,
+          "status": "not_present",
+          "evidence": null
+        },
+        "contractor": {
+          "value": "ΜΙΤΠΝΙΑΣ ΝΙΚΟΛΑΟΣ",
+          "status": "present",
+          "evidence": "Το κείμενο αναφέρει 'Εγκρίνουµε την ανάθεση, στην επιχείρηση µε επωνυμία «ΜΙΤΠΝΙΑΣ ΝΙΚΟΛΑΟΣ»'."
+        },
+        "contractor_tax_id": {
+          "value": "105014125",
+          "status": "present",
+          "evidence": "Το κείμενο αναφέρει 'Α.Φ.Μ. 105014125' αμέσως μετά την επωνυμία του αναδόχου."
+        }
+      },
+      "verification": {
+        "document_type": {
+          "value_grounding": {
+            "status": "not_applicable",
+            "score": null
+          },
+          "evidence_matching": {
+            "status": "unsupported",
+            "score": 0.458
+          },
+          "spatial_grounding": null,
+          "source_references": [],
+          "deterministic_validation": null,
+          "verification_status": "checked",
+          "review_required": true
+        },
+        "issuing_authority": {
+          "value_grounding": {
+            "status": "supported",
+            "score": 0.861,
+            "method": "morphological"
+          },
+          "evidence_matching": {
+            "status": "unsupported",
+            "score": 0.691
+          },
+          "spatial_grounding": null,
+          "source_references": [],
+          "deterministic_validation": null,
+          "verification_status": "checked",
+          "review_required": true
+        },
+        "recipient": {
+          "value_grounding": null,
+          "evidence_matching": null,
+          "spatial_grounding": null,
+          "source_references": [],
+          "absence_check": {
+            "status": "supported",
+            "cues": [],
+            "reason": "No field cues found in page text"
+          },
+          "verification_status": "absence_checked",
+          "review_required": false,
+          "reason": "No field cues found in page text"
+        },
+        "contractor": {
+          "value_grounding": {
+            "status": "supported",
+            "score": 1.0
+          },
+          "evidence_matching": {
+            "status": "unsupported",
+            "score": 0.83
+          },
+          "spatial_grounding": null,
+          "source_references": [],
+          "deterministic_validation": null,
+          "verification_status": "checked",
+          "review_required": true
+        },
+        "contractor_tax_id": {
+          "value_grounding": {
+            "status": "supported",
+            "score": 1.0
+          },
+          "evidence_matching": {
+            "status": "unsupported",
+            "score": 0.455
+          },
+          "spatial_grounding": null,
+          "source_references": [],
+          "deterministic_validation": {
+            "status": "valid",
+            "reason": "Valid Greek AFM format and checksum"
+          },
+          "verification_status": "checked",
+          "review_required": true
+        }
+      },
+      "field_decisions": {
+        "document_type": {
+          "action": "review",
+          "reason": "Classification evidence not grounded in source",
+          "decision_source": "verification"
+        },
+        "issuing_authority": {
+          "action": "review",
+          "reason": "Verification remains ambiguous",
+          "decision_source": "verification"
+        },
+        "recipient": {
+          "action": "accept",
+          "reason": "No field cues found in page text",
+          "decision_source": "absence_check"
+        },
+        "contractor": {
+          "action": "review",
+          "reason": "Verification remains ambiguous",
+          "decision_source": "verification"
+        },
+        "contractor_tax_id": {
+          "action": "review",
+          "reason": "Verification remains ambiguous",
+          "decision_source": "verification"
+        }
+      },
+      "semantic_verification": {
+        "contractor": {
+          "field_name": "contractor",
+          "claimed_value": "ΜΙΤΠΝΙΑΣ ΝΙΚΟΛΑΟΣ",
+          "verdict": "supported",
+          "supporting_sources": [],
+          "supporting_text_anchors": [
+            {
+              "document_id": "ΨΡ6Ξ469ΗΡΘ-7ΝΗ",
+              "page_number": 1,
+              "method": "tesseract",
+              "text": "ΜΙΤΠΝΙΑΣ ΝΙΚΟΛΑΟΣ",
+              "start": 909,
+              "end": 926,
+              "context": "χνικού Επιμελητηρίου Θεσσαλονίκης απόφαση Δ.Σ. 3/29-10-2025.\n3. Την µε Αριθ. 4-3 απόφαση Διοικητικής Επιτροπής ανάληψης υποχρέωσης.\n4. Την ανάγκη προμήθειας AOTIZTIKE> ΥΠΗΡΕΣΙΕΣ.\n\nΑΠΟΦΑΣΙΖΟΥΜΕ\n\n1. Εγκρίνουµε την ανάθεση, στην επιχείρηση µε επωνυμία «ΜΙΤΠΝΙΑΣ ΝΙΚΟΛΑΟΣ», Α.Φ.Μ. 105014125, ΔΟΥ ΘΕΣΣΑΛΟΝΙΚΗΣΕ.,\nέδρα ΜΗΤΡΟΠΟΛΕΩΣ 6 54625 ΘΕΣΣΑΛΟΝΙΚΗ, τηλ 2310270001 και φαξ της προμήθειας ΛΟΓΙΣΤΙΚΕΣ ΥΠΗΡΕΣΙΕΣ.\n\nH δαπάνη θα βαρύνει την πίστωση του Προὐπολογισμού Εξόδων 2026 του Επιμελητηρίου Βιοτεχνικού Επιμελητηρίου Θεσ",
+              "context_start": 659,
+              "context_end": 1176
+            }
+          ],
+          "considered_text_anchors": [
+            {
+              "document_id": "ΨΡ6Ξ469ΗΡΘ-7ΝΗ",
+              "page_number": 1,
+              "method": "tesseract",
+              "text": "ΜΙΤΠΝΙΑΣ ΝΙΚΟΛΑΟΣ",
+              "start": 909,
+              "end": 926,
+              "context": "χνικού Επιμελητηρίου Θεσσαλονίκης απόφαση Δ.Σ. 3/29-10-2025.\n3. Την µε Αριθ. 4-3 απόφαση Διοικητικής Επιτροπής ανάληψης υποχρέωσης.\n4. Την ανάγκη προμήθειας AOTIZTIKE> ΥΠΗΡΕΣΙΕΣ.\n\nΑΠΟΦΑΣΙΖΟΥΜΕ\n\n1. Εγκρίνουµε την ανάθεση, στην επιχείρηση µε επωνυμία «ΜΙΤΠΝΙΑΣ ΝΙΚΟΛΑΟΣ», Α.Φ.Μ. 105014125, ΔΟΥ ΘΕΣΣΑΛΟΝΙΚΗΣΕ.,\nέδρα ΜΗΤΡΟΠΟΛΕΩΣ 6 54625 ΘΕΣΣΑΛΟΝΙΚΗ, τηλ 2310270001 και φαξ της προμήθειας ΛΟΓΙΣΤΙΚΕΣ ΥΠΗΡΕΣΙΕΣ.\n\nH δαπάνη θα βαρύνει την πίστωση του Προὐπολογισμού Εξόδων 2026 του Επιμελητηρίου Βιοτεχνικού Επιμελητηρίου Θεσ",
+              "context_start": 659,
+              "context_end": 1176
+            }
+          ],
+          "explanation": "Η απόφαση εγκρίνει ρητά την ανάθεση της προμήθειας ΛΟΓΙΣΤΙΚΕΣ ΥΠΗΡΕΣΙΕΣ στην επιχείρηση με επωνυμία «ΜΙΤΠΝΙΑΣ ΝΙΚΟΛΑΟΣ», καθιστώντας τον ως τον αναθέτη/αποδέκτη της σύμβασης.",
+          "verification_method": "llm_evidence_verification"
+        },
+        "contractor_tax_id": {
+          "field_name": "contractor_tax_id",
+          "claimed_value": "105014125",
+          "verdict": "supported",
+          "supporting_sources": [],
+          "supporting_text_anchors": [
+            {
+              "document_id": "ΨΡ6Ξ469ΗΡΘ-7ΝΗ",
+              "page_number": 1,
+              "method": "tesseract",
+              "text": "105014125",
+              "start": 936,
+              "end": 945,
+              "context": "ονίκης απόφαση Δ.Σ. 3/29-10-2025.\n3. Την µε Αριθ. 4-3 απόφαση Διοικητικής Επιτροπής ανάληψης υποχρέωσης.\n4. Την ανάγκη προμήθειας AOTIZTIKE> ΥΠΗΡΕΣΙΕΣ.\n\nΑΠΟΦΑΣΙΖΟΥΜΕ\n\n1. Εγκρίνουµε την ανάθεση, στην επιχείρηση µε επωνυμία «ΜΙΤΠΝΙΑΣ ΝΙΚΟΛΑΟΣ», Α.Φ.Μ. 105014125, ΔΟΥ ΘΕΣΣΑΛΟΝΙΚΗΣΕ.,\nέδρα ΜΗΤΡΟΠΟΛΕΩΣ 6 54625 ΘΕΣΣΑΛΟΝΙΚΗ, τηλ 2310270001 και φαξ της προμήθειας ΛΟΓΙΣΤΙΚΕΣ ΥΠΗΡΕΣΙΕΣ.\n\nH δαπάνη θα βαρύνει την πίστωση του Προὐπολογισμού Εξόδων 2026 του Επιμελητηρίου Βιοτεχνικού Επιμελητηρίου Θεσσαλονίκης µε\nK.A.E.",
+              "context_start": 686,
+              "context_end": 1195
+            }
+          ],
+          "considered_text_anchors": [
+            {
+              "document_id": "ΨΡ6Ξ469ΗΡΘ-7ΝΗ",
+              "page_number": 1,
+              "method": "tesseract",
+              "text": "105014125",
+              "start": 936,
+              "end": 945,
+              "context": "ονίκης απόφαση Δ.Σ. 3/29-10-2025.\n3. Την µε Αριθ. 4-3 απόφαση Διοικητικής Επιτροπής ανάληψης υποχρέωσης.\n4. Την ανάγκη προμήθειας AOTIZTIKE> ΥΠΗΡΕΣΙΕΣ.\n\nΑΠΟΦΑΣΙΖΟΥΜΕ\n\n1. Εγκρίνουµε την ανάθεση, στην επιχείρηση µε επωνυμία «ΜΙΤΠΝΙΑΣ ΝΙΚΟΛΑΟΣ», Α.Φ.Μ. 105014125, ΔΟΥ ΘΕΣΣΑΛΟΝΙΚΗΣΕ.,\nέδρα ΜΗΤΡΟΠΟΛΕΩΣ 6 54625 ΘΕΣΣΑΛΟΝΙΚΗ, τηλ 2310270001 και φαξ της προμήθειας ΛΟΓΙΣΤΙΚΕΣ ΥΠΗΡΕΣΙΕΣ.\n\nH δαπάνη θα βαρύνει την πίστωση του Προὐπολογισμού Εξόδων 2026 του Επιμελητηρίου Βιοτεχνικού Επιμελητηρίου Θεσσαλονίκης µε\nK.A.E.",
+              "context_start": 686,
+              "context_end": 1195
+            }
+          ],
+          "explanation": "Η απόφαση εγκρίνει την ανάθεση της προμήθειας στην επιχείρηση «ΜΙΤΠΝΙΑΣ ΝΙΚΟΛΑΟΣ» με Α.Φ.Μ. 105014125, establishing both the contractor role and the explicit link of the tax ID to that contractor.",
+          "verification_method": "llm_evidence_verification"
+        }
+      },
+      "final_decisions": {
+        "document_type": {
+          "initial_action": "review",
+          "final_action": "review",
+          "reason": "Classification evidence not grounded in source",
+          "semantic_verdict": null,
+          "supporting_sources": [],
+          "supporting_text_anchors": [],
+          "decision_source": "verification"
+        },
+        "issuing_authority": {
+          "initial_action": "review",
+          "final_action": "review",
+          "reason": "Verification remains ambiguous",
+          "semantic_verdict": null,
+          "supporting_sources": [],
+          "supporting_text_anchors": [],
+          "decision_source": "verification"
+        },
+        "recipient": {
+          "initial_action": "accept",
+          "final_action": "review",
+          "reason": "Cross-modal presence disagreement",
+          "semantic_verdict": null,
+          "supporting_sources": [],
+          "supporting_text_anchors": [],
+          "decision_source": "cross_modal",
+          "action_before_cross_modal": "accept"
+        },
+        "contractor": {
+          "initial_action": "review",
+          "final_action": "review",
+          "reason": "Cross-modal value disagreement",
+          "semantic_verdict": "supported",
+          "supporting_sources": [],
+          "supporting_text_anchors": [
+            {
+              "document_id": "ΨΡ6Ξ469ΗΡΘ-7ΝΗ",
+              "page_number": 1,
+              "method": "tesseract",
+              "text": "ΜΙΤΠΝΙΑΣ ΝΙΚΟΛΑΟΣ",
+              "start": 909,
+              "end": 926,
+              "context": "χνικού Επιμελητηρίου Θεσσαλονίκης απόφαση Δ.Σ. 3/29-10-2025.\n3. Την µε Αριθ. 4-3 απόφαση Διοικητικής Επιτροπής ανάληψης υποχρέωσης.\n4. Την ανάγκη προμήθειας AOTIZTIKE> ΥΠΗΡΕΣΙΕΣ.\n\nΑΠΟΦΑΣΙΖΟΥΜΕ\n\n1. Εγκρίνουµε την ανάθεση, στην επιχείρηση µε επωνυμία «ΜΙΤΠΝΙΑΣ ΝΙΚΟΛΑΟΣ», Α.Φ.Μ. 105014125, ΔΟΥ ΘΕΣΣΑΛΟΝΙΚΗΣΕ.,\nέδρα ΜΗΤΡΟΠΟΛΕΩΣ 6 54625 ΘΕΣΣΑΛΟΝΙΚΗ, τηλ 2310270001 και φαξ της προμήθειας ΛΟΓΙΣΤΙΚΕΣ ΥΠΗΡΕΣΙΕΣ.\n\nH δαπάνη θα βαρύνει την πίστωση του Προὐπολογισμού Εξόδων 2026 του Επιμελητηρίου Βιοτεχνικού Επιμελητηρίου Θεσ",
+              "context_start": 659,
+              "context_end": 1176
+            }
+          ],
+          "decision_source": "cross_modal",
+          "action_before_cross_modal": "accept_with_evidence"
+        },
+        "contractor_tax_id": {
+          "initial_action": "review",
+          "final_action": "accept_with_evidence",
+          "reason": "Semantic verification supports the claim",
+          "semantic_verdict": "supported",
+          "supporting_sources": [],
+          "supporting_text_anchors": [
+            {
+              "document_id": "ΨΡ6Ξ469ΗΡΘ-7ΝΗ",
+              "page_number": 1,
+              "method": "tesseract",
+              "text": "105014125",
+              "start": 936,
+              "end": 945,
+              "context": "ονίκης απόφαση Δ.Σ. 3/29-10-2025.\n3. Την µε Αριθ. 4-3 απόφαση Διοικητικής Επιτροπής ανάληψης υποχρέωσης.\n4. Την ανάγκη προμήθειας AOTIZTIKE> ΥΠΗΡΕΣΙΕΣ.\n\nΑΠΟΦΑΣΙΖΟΥΜΕ\n\n1. Εγκρίνουµε την ανάθεση, στην επιχείρηση µε επωνυμία «ΜΙΤΠΝΙΑΣ ΝΙΚΟΛΑΟΣ», Α.Φ.Μ. 105014125, ΔΟΥ ΘΕΣΣΑΛΟΝΙΚΗΣΕ.,\nέδρα ΜΗΤΡΟΠΟΛΕΩΣ 6 54625 ΘΕΣΣΑΛΟΝΙΚΗ, τηλ 2310270001 και φαξ της προμήθειας ΛΟΓΙΣΤΙΚΕΣ ΥΠΗΡΕΣΙΕΣ.\n\nH δαπάνη θα βαρύνει την πίστωση του Προὐπολογισμού Εξόδων 2026 του Επιμελητηρίου Βιοτεχνικού Επιμελητηρίου Θεσσαλονίκης µε\nK.A.E.",
+              "context_start": 686,
+              "context_end": 1195
+            }
+          ],
+          "decision_source": "verification"
+        }
+      },
+      "evidence_repairs": {},
+      "retry_count": 0,
+      "correction_history": [],
+      "metrics": {
+        "load_duration_sec": 0.059,
+        "routing_duration_sec": 0.027,
+        "processing_duration_sec": 7.237,
+        "extraction_duration_sec": 16.023,
+        "reflection_feedback_used": false,
+        "verification_duration_sec": 0.003,
+        "semantic_verification_duration_sec": 43.875,
+        "cross_modal_duration_sec": 11.313
+      },
+      "error": null,
+      "api_rate_limit_retries": 0
     }
   ]
 }
