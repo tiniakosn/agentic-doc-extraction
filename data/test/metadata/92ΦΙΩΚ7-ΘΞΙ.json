@@ -1,0 +1,50 @@
+{
+  "source": "diavgeia",
+  "ada": "92ΦΙΩΚ7-ΘΞΙ",
+  "collected_at": "2026-11-30T16:35:20.706901+00:00",
+  "pdf_sha256": "2b8ac3c54bc135e38416db295a25998f96d1ddd02fd5d65a433de4f23e02fcf1",
+  "pdf_size_bytes": 201306,
+  "page_count": 2,
+  "decision": {
+    "protocolNumber": "114",
+    "adam": null,
+    "subject": "Αδυναμία εκτέλεσης έργου",
+    "issueDate": 1750204800000,
+    "organizationId": "6192",
+    "signerIds": [
+      "100084943"
+    ],
+    "unitIds": [
+      "84018"
+    ],
+    "decisionTypeId": "Δ.1",
+    "thematicCategoryIds": [
+      "10004"
+    ],
+    "extraFieldValues": {
+      "person": [],
+      "awardAmount": {
+        "currency": "EUR"
+      },
+      "assignmentType": "Έργα",
+      "cpv": null,
+      "textRelatedADA": null,
+      "relatedDecisions": [],
+      "documentType": "ΠΡΑΞΗ",
+      "adam": null,
+      "decisionDocumentHash": null
+    },
+    "privateData": false,
+    "ada": "92ΦΙΩΚ7-ΘΞΙ",
+    "publishTimestamp": 1753340567695,
+    "submissionTimestamp": 1753340567695,
+    "versionId": "ee58d415-ee22-4dd3-ad73-6ffadf7c2a26",
+    "status": "PUBLISHED",
+    "url": "https://diavgeia.gov.gr/luminapi/api/decisions/92ΦΙΩΚ7-ΘΞΙ",
+    "documentUrl": "https://diavgeia.gov.gr/doc/92ΦΙΩΚ7-ΘΞΙ",
+    "documentChecksum": null,
+    "attachments": [],
+    "warnings": null,
+    "correctedVersionId": null
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "source": "diavgeia",
+  "ada": "9ΝΠΙ4690ΒΛ-ΕΨΩ",
+  "collected_at": "2026-11-30T16:35:59.500077+00:00",
+  "pdf_sha256": "3fda370448277be60b33c5bf4a814c20ca465cf867b39eef6d3c13ff5886eb75",
+  "pdf_size_bytes": 1375817,
+  "page_count": 10,
+  "decision": {
+    "protocolNumber": "4897/23-06-2025",
+    "adam": null,
+    "subject": "ΠΡΟΣΚΛΗΣΗ ΕΚΔΗΛΩΣΗΣ ΕΝΔΙΑΦΕΡΟΝΤΟΣ\n27/2025\n\nΜΕ ΣΦΡΑΓΙΣΜΕΝΕΣ ΠΡΟΣΦΟΡΕΣ ΚΑΙ ΚΡΙΤΗΡΙΟ ΚΑΤΑΚΥΡΩΣΗΣ ΤΗΝ ΠΛΕΟΝ ΣΥΜΦΕΡΟΥΣΑ ΑΠΟ ΟΙΚΟΝΟΜΙΚΗ ΑΠΟΨΗ ΠΡΟΣΦΟΡΑ ΑΠΟΚΛΕΙΣΤΙΚΑ ΒΑΣΕΙ ΤΙΜΗΣ \nΠΑΡΟΧΗΣ ΥΠΗΡΕΣΙΩΝ ΥΓΕΙΑΣ (ΙΑΤΡΟΣ ΕΡΓΑΣΙΑΣ) ΜΕ CPV 85147000-1. \n\n\nΜΕ ΔΙΚΑΙΩΜΑ ΠΡΟΑΙΡΕΣΗΣ ΓΙΑ ΕΝΑ (1) ΕΤΟΣ ΣΤΟ ΠΛΑΙΣΙΟ ΥΛΟΠΟΙΗΣΗΣ ΤΟΥ ΔΙΑΧΕΙΡΙΣΤΙΚΟΥ ΕΤΟΥΣ 2025",
+    "issueDate": 1750636800000,
+    "organizationId": "99221905",
+    "signerIds": [
+      "100075273"
+    ],
+    "unitIds": [
+      "73264"
+    ],
+    "decisionTypeId": "Δ.2.1",
+    "thematicCategoryIds": [
+      "20"
+    ],
+    "extraFieldValues": {
+      "cpv": [
+        "85147000-1"
+      ],
+      "contestProgressType": "Ανοικτός",
+      "manifestSelectionCriterion": "Χαμηλότερη Τιμή",
+      "manifestContractType": "Υπηρεσίες",
+      "orgBudgetCode": null,
+      "estimatedAmount": {
+        "amount": 12000.0,
+        "currency": "EUR"
+      },
+      "textRelatedADA": null,
+      "relatedDecisions": [],
+      "documentType": "ΠΡΑΞΗ",
+      "adam": null,
+      "decisionDocumentHash": null
+    },
+    "privateData": false,
+    "ada": "9ΝΠΙ4690ΒΛ-ΕΨΩ",
+    "publishTimestamp": 1750662335810,
+    "submissionTimestamp": 1750662335810,
+    "versionId": "57d11618-921e-4bd4-8c75-bb32ed2a51ff",
+    "status": "PUBLISHED",
+    "url": "https://diavgeia.gov.gr/luminapi/api/decisions/9ΝΠΙ4690ΒΛ-ΕΨΩ",
+    "documentUrl": "https://diavgeia.gov.gr/doc/9ΝΠΙ4690ΒΛ-ΕΨΩ",
+    "documentChecksum": null,
+    "attachments": [],
+    "warnings": null,
+    "correctedVersionId": null
+  }
+}

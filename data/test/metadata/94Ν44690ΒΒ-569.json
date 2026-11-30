@@ -1,0 +1,54 @@
+{
+  "source": "diavgeia",
+  "ada": "94Ν44690ΒΒ-569",
+  "collected_at": "2026-11-30T16:36:03.441108+00:00",
+  "pdf_sha256": "b846c4cc710eb82865e33d0d6e650f9a0fd0c810197b471ce35fed15330693ee",
+  "pdf_size_bytes": 1061055,
+  "page_count": 2,
+  "decision": {
+    "protocolNumber": "17193",
+    "adam": null,
+    "subject": "ΠΕΡΙΛΗΨΗ ΔΙΑΚΗΡΥΞΗΣ ΔΣ 35 _2025 ΜΕ ΑΔΑΜ ΗΛΕΚΤΡΟΝΙΚΟΣ 1Η ΕΠΑΝ.ΑΠΟΛΥΜΑΝΤΙΚΑ",
+    "issueDate": 1750636800000,
+    "organizationId": "99221897",
+    "signerIds": [
+      "100079370"
+    ],
+    "unitIds": [
+      "75588"
+    ],
+    "decisionTypeId": "Δ.2.1",
+    "thematicCategoryIds": [
+      "10007"
+    ],
+    "extraFieldValues": {
+      "cpv": [
+        "24455000-8"
+      ],
+      "contestProgressType": "Ανοικτός",
+      "manifestSelectionCriterion": "Χαμηλότερη Τιμή",
+      "manifestContractType": "Προμήθειες",
+      "orgBudgetCode": null,
+      "estimatedAmount": {
+        "currency": "EUR"
+      },
+      "textRelatedADA": null,
+      "relatedDecisions": [],
+      "documentType": "ΠΡΑΞΗ",
+      "adam": null,
+      "decisionDocumentHash": null
+    },
+    "privateData": false,
+    "ada": "94Ν44690ΒΒ-569",
+    "publishTimestamp": 1750664032995,
+    "submissionTimestamp": 1750664032995,
+    "versionId": "cd3337de-2b16-486c-8072-d9c112c3c838",
+    "status": "PUBLISHED",
+    "url": "https://diavgeia.gov.gr/luminapi/api/decisions/94Ν44690ΒΒ-569",
+    "documentUrl": "https://diavgeia.gov.gr/doc/94Ν44690ΒΒ-569",
+    "documentChecksum": null,
+    "attachments": [],
+    "warnings": null,
+    "correctedVersionId": null
+  }
+}

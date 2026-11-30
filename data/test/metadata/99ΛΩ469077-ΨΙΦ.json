@@ -1,0 +1,57 @@
+{
+  "source": "diavgeia",
+  "ada": "99ΛΩ469077-ΨΙΦ",
+  "collected_at": "2026-11-30T16:35:25.718107+00:00",
+  "pdf_sha256": "f69df711689a06d720ecb21f3bae444764b36589a0d534196ebc78301efef15a",
+  "pdf_size_bytes": 415490,
+  "page_count": 12,
+  "decision": {
+    "protocolNumber": "372/16-06-2025",
+    "adam": null,
+    "subject": "ΣΥΜΒΑΣΗ  ΠΟΣΟΥ «9.850,00» € ΠΛΕΟΝ ΦΠΑ  ΓΙΑ ΤΗΝ ΑΝΑΚΑΙΝΗΣΗ -ΔΙΑΜΟΡΦΩΣΗ ΓΡΑΦΕΙΩΝ ΝΟΣΗΛΕΥΤΙΚΗΣ ΥΠΗΡΕΣΙΑΣ ΤΟΥ ΝΟΣΟΚΟΜΕΙΟΥ ΜΑΣ.",
+    "issueDate": 1750636800000,
+    "organizationId": "99221932",
+    "signerIds": [
+      "100088610"
+    ],
+    "unitIds": [
+      "77595"
+    ],
+    "decisionTypeId": "Δ.1",
+    "thematicCategoryIds": [
+      "10007"
+    ],
+    "extraFieldValues": {
+      "person": [
+        {
+          "afm": "801216308",
+          "name": "THRIACON Ε Ε",
+          "enterName": false,
+          "afmType": "EL"
+        }
+      ],
+      "awardAmount": {
+        "currency": "EUR"
+      },
+      "assignmentType": "Υπηρεσίες",
+      "cpv": null,
+      "textRelatedADA": null,
+      "relatedDecisions": [],
+      "documentType": "ΠΡΑΞΗ",
+      "adam": null,
+      "decisionDocumentHash": null
+    },
+    "privateData": false,
+    "ada": "99ΛΩ469077-ΨΙΦ",
+    "publishTimestamp": 1750833701573,
+    "submissionTimestamp": 1753262826902,
+    "versionId": "6f223e54-df61-425e-840c-a3d60d1d2b21",
+    "status": "PUBLISHED",
+    "url": "https://diavgeia.gov.gr/luminapi/api/decisions/99ΛΩ469077-ΨΙΦ",
+    "documentUrl": "https://diavgeia.gov.gr/doc/99ΛΩ469077-ΨΙΦ",
+    "documentChecksum": null,
+    "attachments": [],
+    "warnings": null,
+    "correctedVersionId": "964bb1a2-49cf-40a1-b37c-9c0d946b74dd"
+  }
+}

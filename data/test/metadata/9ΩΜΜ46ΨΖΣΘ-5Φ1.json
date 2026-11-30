@@ -1,0 +1,57 @@
+{
+  "source": "diavgeia",
+  "ada": "9ΩΜΜ46ΨΖΣΘ-5Φ1",
+  "collected_at": "2026-11-30T16:35:37.504087+00:00",
+  "pdf_sha256": "269896fa2aef36504a65deb6292a331f202ba807459e2961ba3929b0d9f70c18",
+  "pdf_size_bytes": 603726,
+  "page_count": 3,
+  "decision": {
+    "protocolNumber": "15660/2025",
+    "adam": null,
+    "subject": "Σύμβαση Προμηθειών χωρίς διαγωνισμό #2439 #326307",
+    "issueDate": 1750809600000,
+    "organizationId": "99203044",
+    "signerIds": [
+      "100093293"
+    ],
+    "unitIds": [
+      "100037362"
+    ],
+    "decisionTypeId": "Δ.1",
+    "thematicCategoryIds": [
+      "64",
+      "36"
+    ],
+    "extraFieldValues": {
+      "person": [
+        {
+          "afm": "094003929",
+          "afmType": "EL",
+          "afmCountry": null,
+          "name": "ΕΚΔΟΤΙΚΗ ΑΘΗΝΩΝ Α Ε  ΓΡΑΦΙΚΑΙ ΤΕΧΝΑΙ",
+          "enterName": false
+        }
+      ],
+      "awardAmount": null,
+      "assignmentType": "Προμήθειες",
+      "cpv": [],
+      "textRelatedADA": null,
+      "relatedDecisions": null,
+      "documentType": "ΠΡΑΞΗ",
+      "adam": null,
+      "decisionDocumentHash": null
+    },
+    "privateData": false,
+    "ada": "9ΩΜΜ46ΨΖΣΘ-5Φ1",
+    "publishTimestamp": 1753273799572,
+    "submissionTimestamp": 1753273799572,
+    "versionId": "1a396222-878d-437a-a234-ebb161418d6f",
+    "status": "PUBLISHED",
+    "url": "https://diavgeia.gov.gr/luminapi/api/decisions/9ΩΜΜ46ΨΖΣΘ-5Φ1",
+    "documentUrl": "https://diavgeia.gov.gr/doc/9ΩΜΜ46ΨΖΣΘ-5Φ1",
+    "documentChecksum": null,
+    "attachments": [],
+    "warnings": null,
+    "correctedVersionId": null
+  }
+}

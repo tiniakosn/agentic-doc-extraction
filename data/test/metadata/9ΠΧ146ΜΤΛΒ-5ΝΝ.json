@@ -1,0 +1,56 @@
+{
+  "source": "diavgeia",
+  "ada": "9ΠΧ146ΜΤΛΒ-5ΝΝ",
+  "collected_at": "2026-11-30T16:35:44.582319+00:00",
+  "pdf_sha256": "0c2701d8b8f5fe8fd5f28e5ccde0578fc5a7dc16db2cc3d0ce3e767299afd2fc",
+  "pdf_size_bytes": 840985,
+  "page_count": 2,
+  "decision": {
+    "protocolNumber": "8041/6/50-ιζ",
+    "adam": null,
+    "subject": "Κατακύρωση αποτελεσμάτων της υπ’ αριθμό 1/2025 από 06-05-2025 Διακήρυξης ανοικτού ηλεκτρονικού Διαγωνισμού άνω των ορίων, της Α΄ Διεύθυνσης Αστυνομίας Δωδεκανήσου, για την ανάδειξη παρόχου υπηρεσιών καθαριότητας των κτηριακών εγκαταστάσεων των Αστυνομικών Υπηρεσιών της Α΄ Διεύθυνσης Αστυνομίας Δωδεκανήσου, για το χρονικό διάστημα από 01-01-2026 μέχρι την 31-12-2026, με διακριτό όρο την άσκηση δικαιώματος προαίρεσης της σύμβασης για το έτος 2027",
+    "issueDate": 1750982400000,
+    "organizationId": "100054489",
+    "signerIds": [
+      "100005626"
+    ],
+    "unitIds": [
+      "100001809"
+    ],
+    "decisionTypeId": "Δ.2.2",
+    "thematicCategoryIds": [
+      "20"
+    ],
+    "extraFieldValues": {
+      "person": [
+        {
+          "afm": "800580434",
+          "name": "SL ΕΛΛΑΣ Ι Κ Ε",
+          "enterName": false,
+          "afmType": "EL"
+        }
+      ],
+      "awardAmount": {
+        "amount": 114599.04,
+        "currency": "EUR"
+      },
+      "textRelatedADA": null,
+      "relatedDecisions": [],
+      "documentType": "ΠΡΑΞΗ",
+      "adam": null,
+      "decisionDocumentHash": null
+    },
+    "privateData": false,
+    "ada": "9ΠΧ146ΜΤΛΒ-5ΝΝ",
+    "publishTimestamp": 1750997730328,
+    "submissionTimestamp": 1750997730328,
+    "versionId": "4fdc09ac-bb3e-42ec-bc38-045f4933d07e",
+    "status": "PUBLISHED",
+    "url": "https://diavgeia.gov.gr/luminapi/api/decisions/9ΠΧ146ΜΤΛΒ-5ΝΝ",
+    "documentUrl": "https://diavgeia.gov.gr/doc/9ΠΧ146ΜΤΛΒ-5ΝΝ",
+    "documentChecksum": null,
+    "attachments": [],
+    "warnings": null,
+    "correctedVersionId": null
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "source": "diavgeia",
+  "ada": "ΨΝΕΖ46Ψ8Χ4-96Φ",
+  "collected_at": "2026-11-30T16:36:07.658015+00:00",
+  "pdf_sha256": "661151e215268666f5e52e0d3eb1d04aff31315882fb958821acb98214e4b885",
+  "pdf_size_bytes": 322981,
+  "page_count": 5,
+  "decision": {
+    "protocolNumber": "1550",
+    "adam": null,
+    "subject": "Περίληψη της Διακήρυξης προμήθειας αντιδραστηρίων για την εκτέλεση προγραμμάτων ελέγχων ποιότητας των Εργαστηρίων του Νοσοκομείου για δώδεκα (12) μήνες (Δ.5/2025).",
+    "issueDate": 1750636800000,
+    "organizationId": "99202040",
+    "signerIds": [
+      "100082950"
+    ],
+    "unitIds": [
+      "93057"
+    ],
+    "decisionTypeId": "Δ.2.1",
+    "thematicCategoryIds": [
+      "20"
+    ],
+    "extraFieldValues": {
+      "cpv": [
+        "33696000-5"
+      ],
+      "contestProgressType": "Ανοικτός",
+      "manifestSelectionCriterion": "Χαμηλότερη Τιμή",
+      "manifestContractType": "Προμήθειες",
+      "orgBudgetCode": "Τακτικός Προϋπολογισμός",
+      "estimatedAmount": {
+        "amount": 57921.0,
+        "currency": "EUR"
+      },
+      "textRelatedADA": null,
+      "relatedDecisions": [],
+      "documentType": "ΠΡΑΞΗ",
+      "adam": null,
+      "decisionDocumentHash": null
+    },
+    "privateData": false,
+    "ada": "ΨΝΕΖ46Ψ8Χ4-96Φ",
+    "publishTimestamp": 1750662502540,
+    "submissionTimestamp": 1750662502540,
+    "versionId": "40d86305-582c-4bcb-ac18-9716e1289752",
+    "status": "PUBLISHED",
+    "url": "https://diavgeia.gov.gr/luminapi/api/decisions/ΨΝΕΖ46Ψ8Χ4-96Φ",
+    "documentUrl": "https://diavgeia.gov.gr/doc/ΨΝΕΖ46Ψ8Χ4-96Φ",
+    "documentChecksum": null,
+    "attachments": [],
+    "warnings": null,
+    "correctedVersionId": null
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "source": "diavgeia",
+  "ada": "ΕΚΡΜ46ΜΞ1Β-ΩΟΒ",
+  "collected_at": "2026-11-30T16:35:28.253852+00:00",
+  "pdf_sha256": "6a2ecd26c5b644fa401ae024303c0e7fbc967187236bef42499bca4eec8e3e2d",
+  "pdf_size_bytes": 421354,
+  "page_count": 1,
+  "decision": {
+    "protocolNumber": "14055",
+    "adam": null,
+    "subject": "ΥΠΟΓΡΑΦΗ ΙΔΙΩΤΙΚΟΥ ΣΥΜΦΩΝΗΤΙΚΟΥ ΠΑΡΑΧΩΡΗΣΗΣ ΧΡΗΣΗΣ ΜΗΧΑΝΗΣ (ΧΡΗΣΙΔΑΝΕΙΟ) ΜΕ ΤΗΝ ΕΤΙΑΡΕΙΑ ΣΥΝΕΡΓΙΑ ΕΜΠΟΡΙΑ ΚΑΦΕ-ΠΑΡΑΓΩΓΗ ΚΑΙ ΕΜΠΟΡΙΑ ΠΡΟΪΟΝΤΩΝ ΔΙΑΤΡΟΦΗΣ Α.Ε.",
+    "issueDate": 1750636800000,
+    "organizationId": "100044187",
+    "signerIds": [
+      "100074992"
+    ],
+    "unitIds": [
+      "100044252"
+    ],
+    "decisionTypeId": "Δ.1",
+    "thematicCategoryIds": [
+      "20"
+    ],
+    "extraFieldValues": {
+      "person": [
+        {
+          "afm": "095756187",
+          "name": "ΣΥΝΕΡΓΙΑ ΕΜΠΟΡΙΑ ΚΑΦΕ ΠΑΡΑΓΩΓΗ ΚΑΙ ΕΜΠΟΡΙΑ ΠΡΟΙΟΝΤΩΝ ΔΙΑΤΡΟΦΗΣ ΑΝΩΝΥΜΗ ΕΤΑΙΡΕΙΑ",
+          "enterName": false,
+          "afmType": "EL"
+        }
+      ],
+      "awardAmount": {
+        "amount": 1025.14,
+        "currency": "EUR"
+      },
+      "assignmentType": "Προμήθειες",
+      "cpv": null,
+      "textRelatedADA": "9ΕΤΗ46ΜΞ1Β-Κ55",
+      "relatedDecisions": [],
+      "documentType": "ΠΡΑΞΗ",
+      "adam": null,
+      "decisionDocumentHash": null
+    },
+    "privateData": false,
+    "ada": "ΕΚΡΜ46ΜΞ1Β-ΩΟΒ",
+    "publishTimestamp": 1753276517722,
+    "submissionTimestamp": 1753276517722,
+    "versionId": "860d564e-0f38-4d7d-a6ac-51b7cc08d723",
+    "status": "PUBLISHED",
+    "url": "https://diavgeia.gov.gr/luminapi/api/decisions/ΕΚΡΜ46ΜΞ1Β-ΩΟΒ",
+    "documentUrl": "https://diavgeia.gov.gr/doc/ΕΚΡΜ46ΜΞ1Β-ΩΟΒ",
+    "documentChecksum": null,
+    "attachments": [],
+    "warnings": null,
+    "correctedVersionId": null
+  }
+}

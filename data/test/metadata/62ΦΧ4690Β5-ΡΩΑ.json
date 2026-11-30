@@ -1,0 +1,46 @@
+{
+  "source": "diavgeia",
+  "ada": "62ΦΧ4690Β5-ΡΩΑ",
+  "collected_at": "2026-11-30T16:35:43.169961+00:00",
+  "pdf_sha256": "5b6ace45fafdb09268f3c7cbb23193289ab545ce753384f1b6c194fd0a1b6a06",
+  "pdf_size_bytes": 683046,
+  "page_count": 4,
+  "decision": {
+    "protocolNumber": "14560",
+    "adam": null,
+    "subject": "Απόφαση Ανάθεσης για την προμήθεια ΦΙΛΤΡΩΝ ΕΝΕΡΓΟΥ ΑΝΘΡΑΚΑ ΓΙΑ ΙΣΤΟΚΙΝΕΤΑ ΠΑΘΟΛΟΓΟΑΝΑΤΟΜΙΚΟΥ ΤΜΗΜΑΤΟΣ",
+    "issueDate": 1750896000000,
+    "organizationId": "99221922",
+    "signerIds": [
+      "100056508"
+    ],
+    "unitIds": [
+      "75816"
+    ],
+    "decisionTypeId": "Δ.2.2",
+    "thematicCategoryIds": [
+      "20"
+    ],
+    "extraFieldValues": {
+      "person": [],
+      "awardAmount": null,
+      "textRelatedADA": null,
+      "relatedDecisions": [],
+      "documentType": "ΠΡΑΞΗ",
+      "adam": null,
+      "decisionDocumentHash": null
+    },
+    "privateData": false,
+    "ada": "62ΦΧ4690Β5-ΡΩΑ",
+    "publishTimestamp": 1751001147816,
+    "submissionTimestamp": 1751001147816,
+    "versionId": "d5bf1cb7-3657-499f-812e-6eb0b11c3919",
+    "status": "PUBLISHED",
+    "url": "https://diavgeia.gov.gr/luminapi/api/decisions/62ΦΧ4690Β5-ΡΩΑ",
+    "documentUrl": "https://diavgeia.gov.gr/doc/62ΦΧ4690Β5-ΡΩΑ",
+    "documentChecksum": null,
+    "attachments": [],
+    "warnings": null,
+    "correctedVersionId": null
+  }
+}

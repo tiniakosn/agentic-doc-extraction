@@ -1,0 +1,57 @@
+{
+  "source": "diavgeia",
+  "ada": "Ψ9ΥΟ46ΨΖΣΘ-ΙΟΗ",
+  "collected_at": "2026-11-30T16:35:32.256048+00:00",
+  "pdf_sha256": "db701fe3605a98b703a532578a0a6e5df3e61ec0571c641b859159557af497cc",
+  "pdf_size_bytes": 326391,
+  "page_count": 3,
+  "decision": {
+    "protocolNumber": "15772/2025",
+    "adam": null,
+    "subject": "Σύμβαση Προμηθειών χωρίς διαγωνισμό #2441 #326311",
+    "issueDate": 1750809600000,
+    "organizationId": "99203044",
+    "signerIds": [
+      "100093293"
+    ],
+    "unitIds": [
+      "100037362"
+    ],
+    "decisionTypeId": "Δ.1",
+    "thematicCategoryIds": [
+      "64",
+      "36"
+    ],
+    "extraFieldValues": {
+      "person": [
+        {
+          "afm": "082287943",
+          "afmType": "EL",
+          "afmCountry": null,
+          "name": "ΕΚΔΟΣΕΙΣ  ΑΛΕΞΑΝΔΡΕΙΑ  ΑΝΩΝΥΜΗ  ΕΤΑΙΡΕΙΑ",
+          "enterName": false
+        }
+      ],
+      "awardAmount": null,
+      "assignmentType": "Προμήθειες",
+      "cpv": [],
+      "textRelatedADA": null,
+      "relatedDecisions": null,
+      "documentType": "ΠΡΑΞΗ",
+      "adam": null,
+      "decisionDocumentHash": null
+    },
+    "privateData": false,
+    "ada": "Ψ9ΥΟ46ΨΖΣΘ-ΙΟΗ",
+    "publishTimestamp": 1753273822276,
+    "submissionTimestamp": 1753273822276,
+    "versionId": "0b36a4d1-8400-43ad-9f6a-555ce6aa7640",
+    "status": "PUBLISHED",
+    "url": "https://diavgeia.gov.gr/luminapi/api/decisions/Ψ9ΥΟ46ΨΖΣΘ-ΙΟΗ",
+    "documentUrl": "https://diavgeia.gov.gr/doc/Ψ9ΥΟ46ΨΖΣΘ-ΙΟΗ",
+    "documentChecksum": null,
+    "attachments": [],
+    "warnings": null,
+    "correctedVersionId": null
+  }
+}
