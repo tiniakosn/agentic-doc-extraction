@@ -163,10 +163,8 @@ def main():
             "page_number": case["page_number"],
             "extraction_method": "text",
             "retry_count": 0,
-            "config": {
-                "reflection_enabled": not args.no_reflection,
-                "vlm_escalation_enabled": not args.no_vlm_escalation,
-            },
+            "reflection_enabled": not args.no_reflection,
+            "vlm_escalation_enabled": not args.no_vlm_escalation,
         }
 
         start = perf_counter()
