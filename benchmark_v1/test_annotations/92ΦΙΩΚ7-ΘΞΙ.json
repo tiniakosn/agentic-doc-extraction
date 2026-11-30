@@ -1,0 +1,60 @@
+{
+  "schema_version": "1.0",
+  "annotation_id": "92ΦΙΩΚ7-ΘΞΙ_test_v1",
+  "document": {
+    "document_id": "92ΦΙΩΚ7-ΘΞΙ",
+    "pdf_path": "data/test/pdf/92ΦΙΩΚ7-ΘΞΙ.pdf",
+    "sha256": "2b8ac3c54bc135e38416db295a25998f96d1ddd02fd5d65a433de4f23e02fcf1",
+    "page_count": 2,
+    "split": "test"
+  },
+  "scope": "document",
+  "page_number": null,
+  "fields": {
+    "document_type": {
+      "status": "uncertain",
+      "value": null,
+      "evidence": [],
+      "notes": "TODO"
+    },
+    "issuing_authority": {
+      "status": "uncertain",
+      "value": null,
+      "evidence": [],
+      "notes": "TODO"
+    },
+    "recipient": {
+      "status": "uncertain",
+      "value": null,
+      "evidence": [],
+      "notes": "TODO"
+    },
+    "contractor": {
+      "status": "uncertain",
+      "value": null,
+      "evidence": [],
+      "notes": "TODO"
+    },
+    "contractor_tax_id": {
+      "status": "uncertain",
+      "value": null,
+      "evidence": [],
+      "notes": "TODO"
+    }
+  },
+  "financial_observations": [],
+  "review": {
+    "status": "pending",
+    "reviewer": null,
+    "reviewed_at": null,
+    "notes": ""
+  },
+  "annotation_hints": {
+    "stratum": "assignments",
+    "diavgeia_type": "Δ.1",
+    "subject": "Αδυναμία εκτέλεσης έργου",
+    "document_url": "https://diavgeia.gov.gr/doc/92ΦΙΩΚ7-ΘΞΙ",
+    "metadata_persons": [],
+    "warning": "Hints only. Confirm every value in the PDF."
+  }
+}

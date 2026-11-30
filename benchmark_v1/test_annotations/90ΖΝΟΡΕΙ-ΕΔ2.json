@@ -1,0 +1,65 @@
+{
+  "schema_version": "1.0",
+  "annotation_id": "90ΖΝΟΡΕΙ-ΕΔ2_test_v1",
+  "document": {
+    "document_id": "90ΖΝΟΡΕΙ-ΕΔ2",
+    "pdf_path": "data/test/pdf/90ΖΝΟΡΕΙ-ΕΔ2.pdf",
+    "sha256": "1cb5480aa3465bd2e0bf9f9fd3cc2c0d3ab63da21de831b9a8d60d36f0a9a904",
+    "page_count": 1,
+    "split": "test"
+  },
+  "scope": "document",
+  "page_number": null,
+  "fields": {
+    "document_type": {
+      "status": "uncertain",
+      "value": null,
+      "evidence": [],
+      "notes": "TODO"
+    },
+    "issuing_authority": {
+      "status": "uncertain",
+      "value": null,
+      "evidence": [],
+      "notes": "TODO"
+    },
+    "recipient": {
+      "status": "uncertain",
+      "value": null,
+      "evidence": [],
+      "notes": "TODO"
+    },
+    "contractor": {
+      "status": "uncertain",
+      "value": null,
+      "evidence": [],
+      "notes": "TODO"
+    },
+    "contractor_tax_id": {
+      "status": "uncertain",
+      "value": null,
+      "evidence": [],
+      "notes": "TODO"
+    }
+  },
+  "financial_observations": [],
+  "review": {
+    "status": "pending",
+    "reviewer": null,
+    "reviewed_at": null,
+    "notes": ""
+  },
+  "annotation_hints": {
+    "stratum": "contracts",
+    "diavgeia_type": "Γ.3.4",
+    "subject": "Σύμβαση Έργου #27941 #164874",
+    "document_url": "https://diavgeia.gov.gr/doc/90ΖΝΟΡΕΙ-ΕΔ2",
+    "metadata_persons": [
+      {
+        "afm": "",
+        "name": "ΓΕΩΡΓΙΟΥ ΑΘΑΝΑΣΙΟΣ"
+      }
+    ],
+    "warning": "Hints only. Confirm every value in the PDF."
+  }
+}

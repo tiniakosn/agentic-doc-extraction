@@ -88,3 +88,4 @@ are never mixed with test results (`evaluation_results/test_v1/`).
 | Date | Change | Reason |
 |---|---|---|
 | 2026-11-30 | Re-sampled with diversity caps: ≤ 2 documents per issuing organization and ≤ 2 per API result page. | First draw had 7/14 assignments from one organization (same template); detected before any document was opened. |
+| 2026-11-30 | Verified annotations may keep `uncertain` with a mandatory note; such fields are excluded from scoring. | Genuinely ambiguous ground truth (e.g. distribution lists) should not be forced into a label. |

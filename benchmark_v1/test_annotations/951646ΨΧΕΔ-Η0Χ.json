@@ -1,0 +1,67 @@
+{
+  "schema_version": "1.0",
+  "annotation_id": "951646ΨΧΕΔ-Η0Χ_test_v1",
+  "document": {
+    "document_id": "951646ΨΧΕΔ-Η0Χ",
+    "pdf_path": "data/test/pdf/951646ΨΧΕΔ-Η0Χ.pdf",
+    "sha256": "2da4925f5c50f125ffc95d9d378dd8bc794426c788ecbd634c4447cfd60107b0",
+    "page_count": 2,
+    "split": "test"
+  },
+  "scope": "document",
+  "page_number": null,
+  "fields": {
+    "document_type": {
+      "status": "uncertain",
+      "value": null,
+      "evidence": [],
+      "notes": "TODO"
+    },
+    "issuing_authority": {
+      "status": "uncertain",
+      "value": null,
+      "evidence": [],
+      "notes": "TODO"
+    },
+    "recipient": {
+      "status": "uncertain",
+      "value": null,
+      "evidence": [],
+      "notes": "TODO"
+    },
+    "contractor": {
+      "status": "uncertain",
+      "value": null,
+      "evidence": [],
+      "notes": "TODO"
+    },
+    "contractor_tax_id": {
+      "status": "uncertain",
+      "value": null,
+      "evidence": [],
+      "notes": "TODO"
+    }
+  },
+  "financial_observations": [],
+  "review": {
+    "status": "pending",
+    "reviewer": null,
+    "reviewed_at": null,
+    "notes": ""
+  },
+  "annotation_hints": {
+    "stratum": "awards",
+    "diavgeia_type": "Δ.2.2",
+    "subject": "Αναγγελία κατακύρωσης προμήθειας και εγκατάστασης υλικών-ανταλλακτικών στο ΚΗΙ 7011",
+    "document_url": "https://diavgeia.gov.gr/doc/951646ΨΧΕΔ-Η0Χ",
+    "metadata_persons": [
+      {
+        "afm": "112407710",
+        "name": "ΒΛΑΧΑΚΗΣ,,ΑΘΑΝΑΣΙΟΣ,ΚΩΝΣΤΑΝΤΙΝΟΣ",
+        "afmType": "EL",
+        "enterName": false
+      }
+    ],
+    "warning": "Hints only. Confirm every value in the PDF."
+  }
+}

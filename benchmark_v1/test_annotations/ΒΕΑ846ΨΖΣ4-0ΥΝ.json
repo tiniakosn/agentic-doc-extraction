@@ -1,0 +1,65 @@
+{
+  "schema_version": "1.0",
+  "annotation_id": "ΒΕΑ846ΨΖΣ4-0ΥΝ_test_v1",
+  "document": {
+    "document_id": "ΒΕΑ846ΨΖΣ4-0ΥΝ",
+    "pdf_path": "data/test/pdf/ΒΕΑ846ΨΖΣ4-0ΥΝ.pdf",
+    "sha256": "67a5b55fff3cb84bb6d8526519365e93a03294acbdd08194f6cca2f7483f4c42",
+    "page_count": 1,
+    "split": "test"
+  },
+  "scope": "document",
+  "page_number": null,
+  "fields": {
+    "document_type": {
+      "status": "uncertain",
+      "value": null,
+      "evidence": [],
+      "notes": "TODO"
+    },
+    "issuing_authority": {
+      "status": "uncertain",
+      "value": null,
+      "evidence": [],
+      "notes": "TODO"
+    },
+    "recipient": {
+      "status": "uncertain",
+      "value": null,
+      "evidence": [],
+      "notes": "TODO"
+    },
+    "contractor": {
+      "status": "uncertain",
+      "value": null,
+      "evidence": [],
+      "notes": "TODO"
+    },
+    "contractor_tax_id": {
+      "status": "uncertain",
+      "value": null,
+      "evidence": [],
+      "notes": "TODO"
+    }
+  },
+  "financial_observations": [],
+  "review": {
+    "status": "pending",
+    "reviewer": null,
+    "reviewed_at": null,
+    "notes": ""
+  },
+  "annotation_hints": {
+    "stratum": "hard",
+    "diavgeia_type": "Δ.1",
+    "subject": "Έγκριση Σύναψης Σύμβασης Έργου #403226",
+    "document_url": "https://diavgeia.gov.gr/doc/ΒΕΑ846ΨΖΣ4-0ΥΝ",
+    "metadata_persons": {
+      "afm": "",
+      "name": "",
+      "afmCountry": "EL",
+      "afmType": "EL"
+    },
+    "warning": "Hints only. Confirm every value in the PDF."
+  }
+}

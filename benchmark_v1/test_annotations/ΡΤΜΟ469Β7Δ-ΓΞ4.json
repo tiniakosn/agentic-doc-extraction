@@ -1,0 +1,65 @@
+{
+  "schema_version": "1.0",
+  "annotation_id": "ΡΤΜΟ469Β7Δ-ΓΞ4_test_v1",
+  "document": {
+    "document_id": "ΡΤΜΟ469Β7Δ-ΓΞ4",
+    "pdf_path": "data/test/pdf/ΡΤΜΟ469Β7Δ-ΓΞ4.pdf",
+    "sha256": "938a281e905a330683f87cec3afd607c9b025aaf47d1bb49656068d2d90a1222",
+    "page_count": 2,
+    "split": "test"
+  },
+  "scope": "document",
+  "page_number": null,
+  "fields": {
+    "document_type": {
+      "status": "uncertain",
+      "value": null,
+      "evidence": [],
+      "notes": "TODO"
+    },
+    "issuing_authority": {
+      "status": "uncertain",
+      "value": null,
+      "evidence": [],
+      "notes": "TODO"
+    },
+    "recipient": {
+      "status": "uncertain",
+      "value": null,
+      "evidence": [],
+      "notes": "TODO"
+    },
+    "contractor": {
+      "status": "uncertain",
+      "value": null,
+      "evidence": [],
+      "notes": "TODO"
+    },
+    "contractor_tax_id": {
+      "status": "uncertain",
+      "value": null,
+      "evidence": [],
+      "notes": "TODO"
+    }
+  },
+  "financial_observations": [],
+  "review": {
+    "status": "pending",
+    "reviewer": null,
+    "reviewed_at": null,
+    "notes": ""
+  },
+  "annotation_hints": {
+    "stratum": "contracts",
+    "diavgeia_type": "Γ.3.4",
+    "subject": "Σύμβαση Πρόσθετης Απασχόλησης #31172 #156590",
+    "document_url": "https://diavgeia.gov.gr/doc/ΡΤΜΟ469Β7Δ-ΓΞ4",
+    "metadata_persons": [
+      {
+        "afm": "",
+        "name": "ΠΛΥΜΑΚΗΣ ΙΩΣΗΦ"
+      }
+    ],
+    "warning": "Hints only. Confirm every value in the PDF."
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "schema_version": "1.0",
+  "annotation_id": "97ΠΤ469Β7Τ-Ε0Σ_test_v1",
+  "document": {
+    "document_id": "97ΠΤ469Β7Τ-Ε0Σ",
+    "pdf_path": "data/test/pdf/97ΠΤ469Β7Τ-Ε0Σ.pdf",
+    "sha256": "578b71e152bd0bccc2f8aad65cd33a7f896a1e077693846792e6d17e10e9b14f",
+    "page_count": 1,
+    "split": "test"
+  },
+  "scope": "document",
+  "page_number": null,
+  "fields": {
+    "document_type": {
+      "status": "uncertain",
+      "value": null,
+      "evidence": [],
+      "notes": "TODO"
+    },
+    "issuing_authority": {
+      "status": "uncertain",
+      "value": null,
+      "evidence": [],
+      "notes": "TODO"
+    },
+    "recipient": {
+      "status": "uncertain",
+      "value": null,
+      "evidence": [],
+      "notes": "TODO"
+    },
+    "contractor": {
+      "status": "uncertain",
+      "value": null,
+      "evidence": [],
+      "notes": "TODO"
+    },
+    "contractor_tax_id": {
+      "status": "uncertain",
+      "value": null,
+      "evidence": [],
+      "notes": "TODO"
+    }
+  },
+  "financial_observations": [],
+  "review": {
+    "status": "pending",
+    "reviewer": null,
+    "reviewed_at": null,
+    "notes": ""
+  },
+  "annotation_hints": {
+    "stratum": "contracts",
+    "diavgeia_type": "Γ.3.4",
+    "subject": "Σύμβαση Έργου #2928 #37907",
+    "document_url": "https://diavgeia.gov.gr/doc/97ΠΤ469Β7Τ-Ε0Σ",
+    "metadata_persons": [
+      {
+        "afm": "",
+        "name": "ΣΤΡΑΤΑΚΟΣ ΓΕΩΡΓΙΟΣ"
+      }
+    ],
+    "warning": "Hints only. Confirm every value in the PDF."
+  }
+}

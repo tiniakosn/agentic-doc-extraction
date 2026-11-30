@@ -1,0 +1,65 @@
+{
+  "schema_version": "1.0",
+  "annotation_id": "ΒΛΩΜ469Β7Η-ΟΝΝ_test_v1",
+  "document": {
+    "document_id": "ΒΛΩΜ469Β7Η-ΟΝΝ",
+    "pdf_path": "data/test/pdf/ΒΛΩΜ469Β7Η-ΟΝΝ.pdf",
+    "sha256": "d5645ab4ad1ee53b4316d4221af420208b18979cc84be908c25f1760d8040794",
+    "page_count": 1,
+    "split": "test"
+  },
+  "scope": "document",
+  "page_number": null,
+  "fields": {
+    "document_type": {
+      "status": "uncertain",
+      "value": null,
+      "evidence": [],
+      "notes": "TODO"
+    },
+    "issuing_authority": {
+      "status": "uncertain",
+      "value": null,
+      "evidence": [],
+      "notes": "TODO"
+    },
+    "recipient": {
+      "status": "uncertain",
+      "value": null,
+      "evidence": [],
+      "notes": "TODO"
+    },
+    "contractor": {
+      "status": "uncertain",
+      "value": null,
+      "evidence": [],
+      "notes": "TODO"
+    },
+    "contractor_tax_id": {
+      "status": "uncertain",
+      "value": null,
+      "evidence": [],
+      "notes": "TODO"
+    }
+  },
+  "financial_observations": [],
+  "review": {
+    "status": "pending",
+    "reviewer": null,
+    "reviewed_at": null,
+    "notes": ""
+  },
+  "annotation_hints": {
+    "stratum": "hard",
+    "diavgeia_type": "Δ.1",
+    "subject": "ΑΝΑΘΕΣΗ ΣΥΜΒΑΣΗΣ ΓΙΑ ΤΗΝ ΕΚΤΕΛΕΣΗ ΕΡΓΑΣΙΩΝ ΣΥΝΤΗΡΗΣΗΣ ΑΥΤΟΝΟΜΩΝ ΚΛΙΜΑΤΙΣΤΙΚΩΝ ΜΟΝΑΔΩΝ ΤΟΥ Π.Ι.",
+    "document_url": "https://diavgeia.gov.gr/doc/ΒΛΩΜ469Β7Η-ΟΝΝ",
+    "metadata_persons": {
+      "afm": "061160605",
+      "name": "ΜΑΝΤΗΛΑΣ ΑΘ. ΝΙΚΟΛΑΟΣ",
+      "afmCountry": "EL",
+      "afmType": "EL"
+    },
+    "warning": "Hints only. Confirm every value in the PDF."
+  }
+}

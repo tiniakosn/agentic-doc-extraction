@@ -1,0 +1,67 @@
+{
+  "schema_version": "1.0",
+  "annotation_id": "6ΓΩ44690ΒΞ-Κ7Φ_test_v1",
+  "document": {
+    "document_id": "6ΓΩ44690ΒΞ-Κ7Φ",
+    "pdf_path": "data/test/pdf/6ΓΩ44690ΒΞ-Κ7Φ.pdf",
+    "sha256": "803b1dc4888ced0e3fcc73a75ccdb43c5d6aa7ca467f0978b6e4761d9bd17eef",
+    "page_count": 8,
+    "split": "test"
+  },
+  "scope": "document",
+  "page_number": null,
+  "fields": {
+    "document_type": {
+      "status": "uncertain",
+      "value": null,
+      "evidence": [],
+      "notes": "TODO"
+    },
+    "issuing_authority": {
+      "status": "uncertain",
+      "value": null,
+      "evidence": [],
+      "notes": "TODO"
+    },
+    "recipient": {
+      "status": "uncertain",
+      "value": null,
+      "evidence": [],
+      "notes": "TODO"
+    },
+    "contractor": {
+      "status": "uncertain",
+      "value": null,
+      "evidence": [],
+      "notes": "TODO"
+    },
+    "contractor_tax_id": {
+      "status": "uncertain",
+      "value": null,
+      "evidence": [],
+      "notes": "TODO"
+    }
+  },
+  "financial_observations": [],
+  "review": {
+    "status": "pending",
+    "reviewer": null,
+    "reviewed_at": null,
+    "notes": ""
+  },
+  "annotation_hints": {
+    "stratum": "awards",
+    "diavgeia_type": "Δ.2.2",
+    "subject": "ΣΥΜΒΑΣΗ ΥΠ. ΑΡΙΘΜ. ..81/2025 SARSTEDT Μ. ΕΠΕ Για την  Προμήθεια: \nΑΝΑΛΩΣΙΜΩΝ ΥΛΙΚΩΝ ΕΡΓΑΣΤΗΡΙΩΝ, για κάλυψη αναγκών περίπου ενός (1) έτους",
+    "document_url": "https://diavgeia.gov.gr/doc/6ΓΩ44690ΒΞ-Κ7Φ",
+    "metadata_persons": [
+      {
+        "afm": "095591419",
+        "name": "SARSTEDT ΜΟΝΟΠΡΟΣΩΠΗ ΕΤΑΙΡΕΙΑ ΠΕΡΙΟΡΙΣΜΕΝΗΣ ΕΥΘΥΝΗΣ",
+        "enterName": false,
+        "afmType": "EL"
+      }
+    ],
+    "warning": "Hints only. Confirm every value in the PDF."
+  }
+}

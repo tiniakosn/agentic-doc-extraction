@@ -75,7 +75,13 @@ def check(data):
         require(bool(review.get("reviewed_at")), "verified requires reviewed_at")
         require(isinstance(doc.get("sha256"), str) and len(doc["sha256"]) == 64, "verified requires SHA-256")
         require(isinstance(doc.get("page_count"), int) and doc["page_count"] > 0, "verified requires page_count")
-        require(all(f.get("status") != "uncertain" for f in fields.values() if isinstance(f, dict)), "verified record has unresolved uncertain fields; adjudicate or record in pending")
+        require(
+            all(
+                f.get("status") != "uncertain" or bool((f.get("notes") or "").strip())
+                for f in fields.values() if isinstance(f, dict)
+            ),
+            "verified uncertain fields require a note explaining the ambiguity (excluded from scoring)",
+        )
     return errors
 
 

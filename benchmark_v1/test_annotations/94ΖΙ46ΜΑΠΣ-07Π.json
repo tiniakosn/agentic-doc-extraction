@@ -1,0 +1,60 @@
+{
+  "schema_version": "1.0",
+  "annotation_id": "94ΖΙ46ΜΑΠΣ-07Π_test_v1",
+  "document": {
+    "document_id": "94ΖΙ46ΜΑΠΣ-07Π",
+    "pdf_path": "data/test/pdf/94ΖΙ46ΜΑΠΣ-07Π.pdf",
+    "sha256": "5b55c41505efb20b0764c2d655f1a85e71fb15e1fab15f95e5a707402ba5c288",
+    "page_count": 7,
+    "split": "test"
+  },
+  "scope": "document",
+  "page_number": null,
+  "fields": {
+    "document_type": {
+      "status": "uncertain",
+      "value": null,
+      "evidence": [],
+      "notes": "TODO"
+    },
+    "issuing_authority": {
+      "status": "uncertain",
+      "value": null,
+      "evidence": [],
+      "notes": "TODO"
+    },
+    "recipient": {
+      "status": "uncertain",
+      "value": null,
+      "evidence": [],
+      "notes": "TODO"
+    },
+    "contractor": {
+      "status": "uncertain",
+      "value": null,
+      "evidence": [],
+      "notes": "TODO"
+    },
+    "contractor_tax_id": {
+      "status": "uncertain",
+      "value": null,
+      "evidence": [],
+      "notes": "TODO"
+    }
+  },
+  "financial_observations": [],
+  "review": {
+    "status": "pending",
+    "reviewer": null,
+    "reviewed_at": null,
+    "notes": ""
+  },
+  "annotation_hints": {
+    "stratum": "tenders",
+    "diavgeia_type": "Δ.2.1",
+    "subject": "Προκήρυξη Ανοικτού Ηλεκτρονικού Διαγωνισμού άνω των ορίων για την παροχή υπηρεσιών ασφάλισης των περιουσιακών στοιχείων του e-ΕΦΚΑ χρονικής διάρκειας δύο (2) ετών με μονομερές δικαίωμα του e-ΕΦΚΑ προαίρεσης για την παράταση ενός  (1) επιπλέον έτους σύμφωνα με το άρθρο 27 του ν.4412/2016. (ΦΠΥ 30/25)",
+    "document_url": "https://diavgeia.gov.gr/doc/94ΖΙ46ΜΑΠΣ-07Π",
+    "metadata_persons": null,
+    "warning": "Hints only. Confirm every value in the PDF."
+  }
+}

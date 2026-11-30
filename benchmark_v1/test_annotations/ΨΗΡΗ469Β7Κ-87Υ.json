@@ -1,0 +1,65 @@
+{
+  "schema_version": "1.0",
+  "annotation_id": "ΨΗΡΗ469Β7Κ-87Υ_test_v1",
+  "document": {
+    "document_id": "ΨΗΡΗ469Β7Κ-87Υ",
+    "pdf_path": "data/test/pdf/ΨΗΡΗ469Β7Κ-87Υ.pdf",
+    "sha256": "655685f5af148549082ba6b70150604488839993679c1758fe42f3f2bc2189c1",
+    "page_count": 2,
+    "split": "test"
+  },
+  "scope": "document",
+  "page_number": null,
+  "fields": {
+    "document_type": {
+      "status": "uncertain",
+      "value": null,
+      "evidence": [],
+      "notes": "TODO"
+    },
+    "issuing_authority": {
+      "status": "uncertain",
+      "value": null,
+      "evidence": [],
+      "notes": "TODO"
+    },
+    "recipient": {
+      "status": "uncertain",
+      "value": null,
+      "evidence": [],
+      "notes": "TODO"
+    },
+    "contractor": {
+      "status": "uncertain",
+      "value": null,
+      "evidence": [],
+      "notes": "TODO"
+    },
+    "contractor_tax_id": {
+      "status": "uncertain",
+      "value": null,
+      "evidence": [],
+      "notes": "TODO"
+    }
+  },
+  "financial_observations": [],
+  "review": {
+    "status": "pending",
+    "reviewer": null,
+    "reviewed_at": null,
+    "notes": ""
+  },
+  "annotation_hints": {
+    "stratum": "contracts",
+    "diavgeia_type": "Γ.3.4",
+    "subject": "Σύμβαση Έργου #52446 #199301",
+    "document_url": "https://diavgeia.gov.gr/doc/ΨΗΡΗ469Β7Κ-87Υ",
+    "metadata_persons": [
+      {
+        "afm": "",
+        "name": "ΤΑΡΝΑΝΙΔΗΣ ΔΗΜΗΤΡΙΟΣ"
+      }
+    ],
+    "warning": "Hints only. Confirm every value in the PDF."
+  }
+}

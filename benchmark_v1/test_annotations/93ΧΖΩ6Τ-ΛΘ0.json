@@ -1,0 +1,60 @@
+{
+  "schema_version": "1.0",
+  "annotation_id": "93ΧΖΩ6Τ-ΛΘ0_test_v1",
+  "document": {
+    "document_id": "93ΧΖΩ6Τ-ΛΘ0",
+    "pdf_path": "data/test/pdf/93ΧΖΩ6Τ-ΛΘ0.pdf",
+    "sha256": "17ab810a33f46402e915d1e570f6c4ea8f5aad8e0d4dfd4ae5140be95b3504c7",
+    "page_count": 4,
+    "split": "test"
+  },
+  "scope": "document",
+  "page_number": null,
+  "fields": {
+    "document_type": {
+      "status": "uncertain",
+      "value": null,
+      "evidence": [],
+      "notes": "TODO"
+    },
+    "issuing_authority": {
+      "status": "uncertain",
+      "value": null,
+      "evidence": [],
+      "notes": "TODO"
+    },
+    "recipient": {
+      "status": "uncertain",
+      "value": null,
+      "evidence": [],
+      "notes": "TODO"
+    },
+    "contractor": {
+      "status": "uncertain",
+      "value": null,
+      "evidence": [],
+      "notes": "TODO"
+    },
+    "contractor_tax_id": {
+      "status": "uncertain",
+      "value": null,
+      "evidence": [],
+      "notes": "TODO"
+    }
+  },
+  "financial_observations": [],
+  "review": {
+    "status": "pending",
+    "reviewer": null,
+    "reviewed_at": null,
+    "notes": ""
+  },
+  "annotation_hints": {
+    "stratum": "awards",
+    "diavgeia_type": "Δ.2.2",
+    "subject": "Έγκριση πρακτικού και ανάθεση της προμήθειας «ΔΑΠΑΝΗ ΣΙΤΙΣΗΣ ΜΕΤΑΝΑΣΤΩΝ (ΚΑΤΟΠΙΝ ΡΑΓΔΑΙΑΣ ΕΠΙΔΕΙΝΩΣΗΣ ΤΟΥ ΜΕΤΑΝΑΣΤΕΥΤΙΚΟΥ ΡΕΥΜΑΤΟΣ)» προϋπολογισμού 99.998,22 €, κατόπιν προσφυγής στην διαδικασία της διαπραγμάτευσης χωρίς προηγούμενη δημοσίευση, σύμφωνα με το άρθρο 32 παρ. 2 (γ) του Ν. 4412/2016 όπως τροποποιήθηκε με το άρθρο 2 του Ν.4782/2021, λόγω κατεπείγουσας ανάγκης",
+    "document_url": "https://diavgeia.gov.gr/doc/93ΧΖΩ6Τ-ΛΘ0",
+    "metadata_persons": [],
+    "warning": "Hints only. Confirm every value in the PDF."
+  }
+}
