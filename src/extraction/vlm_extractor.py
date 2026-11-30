@@ -17,6 +17,7 @@ def extract_from_image(
     page_number: int,
     model: str = MODEL,
     dpi: int = 150,
+    feedback: str | None = None,
 ) -> PageExtraction:
     """Extract structured fields directly from a PDF page image."""
 
@@ -69,6 +70,9 @@ def extract_from_image(
         "Μην συμπληρώνεις πληροφορίες από υποθέσεις."
     )
 
+    if feedback:
+        prompt += f"\n\nΔΙΟΡΘΩΣΗ ΠΡΟΗΓΟΥΜΕΝΗΣ ΠΡΟΣΠΑΘΕΙΑΣ:\n{feedback}"
+
     message = HumanMessage(
         content=[
             {
@@ -94,5 +98,5 @@ def extract_from_image(
         call_type="vlm_extraction",
         model=model,
         latency_s=latency,
-        extra={"pdf": os.path.basename(pdf_path), "page": page_number, "dpi": dpi},
+        extra={"pdf": os.path.basename(pdf_path), "page": page_number, "dpi": dpi, "reflection": bool(feedback)},
     )

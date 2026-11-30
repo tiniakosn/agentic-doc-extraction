@@ -10,11 +10,18 @@ def extract_information_node(state: WorkflowState) -> dict:
 
     method = state.get("extraction_method", "text")
     feedback = state.get("correction_feedback")
+    previous_page = state.get("processed_page") or {}
+    escalated = state.get("correction_action") == "escalate"
 
     if method == "vlm":
-        result = extract_from_image(
-            pdf_path=state["pdf_path"],
-            page_number=state.get("page_number", 1),
+        image_args = {
+            "pdf_path": state["pdf_path"],
+            "page_number": state.get("page_number", 1),
+        }
+        result = (
+            extract_from_image(**image_args, feedback=feedback)
+            if feedback
+            else extract_from_image(**image_args)
         )
     else:
         text = state["processed_page"]["text"]
@@ -40,8 +47,13 @@ def extract_information_node(state: WorkflowState) -> dict:
         output["processed_page"] = {
             "page_number": state.get("page_number", 1),
             "method": "vlm",
-            "text": "",
+            # After escalation, verify VLM values against the previous
+            # text layer (cross-modal consistency check).
+            "text": previous_page.get("text", "") if escalated else "",
             "regions": [],
+            "grounding_text_method": (
+                previous_page.get("method") if escalated else None
+            ),
         }
 
     return output

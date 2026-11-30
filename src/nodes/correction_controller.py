@@ -3,10 +3,18 @@ from src.evaluation.correction_feedback import build_correction_feedback
 from src.schemas.workflow_state import WorkflowState
 
 
+SCHEDULED_STATUS = {
+    "retry": "retry_scheduled",
+    "reflect": "reflection_scheduled",
+    "escalate": "escalation_scheduled",
+}
+
+
 def correction_controller_node(state: WorkflowState) -> dict:
     retry_count = state.get("retry_count", 0)
     reflection_enabled = state.get("reflection_enabled", True)
     current_method = state["processed_page"]["method"]
+    history = list(state.get("correction_history", []))
 
     decision = decide_correction(
         final_decisions=state["final_decisions"],
@@ -14,11 +22,11 @@ def correction_controller_node(state: WorkflowState) -> dict:
         retry_count=retry_count,
         routing=state.get("routing"),
         allow_reflection=reflection_enabled,
+        allow_vlm_escalation=state.get("vlm_escalation_enabled", True),
+        history=history,
     )
 
-    history = list(state.get("correction_history", []))
-
-    if decision.action in ("retry", "reflect"):
+    if decision.action in SCHEDULED_STATUS:
         feedback = (
             build_correction_feedback(
                 state.get("extraction") or {},
@@ -41,20 +49,18 @@ def correction_controller_node(state: WorkflowState) -> dict:
         })
 
         output = {
-            "extraction_method": "text",
+            "extraction_method": (
+                "vlm" if decision.action == "escalate" else "text"
+            ),
             "retry_count": retry_count + 1,
             "correction_history": history,
             "correction_action": decision.action,
             "correction_feedback": feedback,
-            "status": (
-                "retry_scheduled"
-                if decision.action == "retry"
-                else "reflection_scheduled"
-            ),
+            "status": SCHEDULED_STATUS[decision.action],
         }
 
-        # Only a retry changes how the page is read.
-        if decision.action == "retry":
+        # Retry and escalation change how the page is read; reflection does not.
+        if decision.action in ("retry", "escalate"):
             output["processing_method"] = decision.next_method
 
         return output
@@ -65,16 +71,10 @@ def correction_controller_node(state: WorkflowState) -> dict:
         if field_decision["final_action"] in ("reprocess", "review")
     ]
 
-    final_status = (
-        "review_required"
-        if unresolved_fields
-        else "completed"
-    )
-
     return {
         "correction_action": "finish",
         "correction_history": history,
-        "status": final_status,
+        "status": "review_required" if unresolved_fields else "completed",
     }
 
 

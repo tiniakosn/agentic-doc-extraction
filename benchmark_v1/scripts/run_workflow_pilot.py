@@ -94,7 +94,8 @@ def main():
     parser.add_argument("--limit", type=int, default=None)
     parser.add_argument("--dry-run", action="store_true")
     parser.add_argument("--resume", type=Path, default=None)
-
+    parser.add_argument("--no-reflection", action="store_true")
+    parser.add_argument("--no-vlm-escalation", action="store_true")
     args = parser.parse_args()
 
     if args.limit is not None and args.limit < 1:
@@ -135,6 +136,10 @@ def main():
             "evaluation_unit": "page",
             "strategy": "adaptive_text_workflow",
             "ground_truth_scoring": "disabled",
+            "config": {
+                "reflection_enabled": not args.no_reflection,
+                "vlm_escalation_enabled": not args.no_vlm_escalation,
+            },
             "results": [],
         }
 
@@ -158,6 +163,10 @@ def main():
             "page_number": case["page_number"],
             "extraction_method": "text",
             "retry_count": 0,
+            "config": {
+                "reflection_enabled": not args.no_reflection,
+                "vlm_escalation_enabled": not args.no_vlm_escalation,
+            },
         }
 
         start = perf_counter()

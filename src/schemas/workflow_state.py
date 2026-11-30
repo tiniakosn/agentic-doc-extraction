@@ -38,3 +38,4 @@ class WorkflowState(TypedDict, total=False):
 
     correction_feedback: str | None
     reflection_enabled: bool
+    vlm_escalation_enabled: bool

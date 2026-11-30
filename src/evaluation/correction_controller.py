@@ -2,7 +2,7 @@ from dataclasses import dataclass
 from typing import Any, Literal
 
 
-CorrectionAction = Literal["finish", "retry", "reflect"]
+CorrectionAction = Literal["finish", "retry", "reflect", "escalate"]
 
 
 @dataclass(frozen=True)
@@ -12,9 +12,14 @@ class CorrectionDecision:
     reason: str
 
 
-MAX_RETRIES = 1
+MAX_RETRIES = 2
 
 TEXT_METHODS = {"digital", "tesseract", "paddleocr"}
+OCR_METHODS = {"tesseract", "paddleocr"}
+
+
+def _finish(reason: str) -> CorrectionDecision:
+    return CorrectionDecision(action="finish", next_method=None, reason=reason)
 
 
 def decide_correction(
@@ -24,15 +29,17 @@ def decide_correction(
     retry_count: int,
     routing: dict[str, Any] | None = None,
     allow_reflection: bool = True,
+    allow_vlm_escalation: bool = True,
+    history: list[dict[str, Any]] | None = None,
 ) -> CorrectionDecision:
-    """Bounded, conservative correction policy."""
+    """Bounded cost-aware correction policy.
+
+    Order: change a failed modality -> reflect on the same text ->
+    escalate OCR to VLM. Each method is tried at most once.
+    """
 
     if retry_count >= MAX_RETRIES:
-        return CorrectionDecision(
-            action="finish",
-            next_method=None,
-            reason="Retry budget exhausted",
-        )
+        return _finish("Retry budget exhausted")
 
     unresolved = [
         name
@@ -41,18 +48,26 @@ def decide_correction(
     ]
 
     if not unresolved:
-        return CorrectionDecision(
-            action="finish",
-            next_method=None,
-            reason="No reprocessing required",
-        )
+        return _finish("No reprocessing required")
 
     routing = routing or {}
     quality = routing.get("quality", {})
+    history = history or []
 
-    # 1. Retry an invalid VLM extraction using OCR + text LLM.
+    tried = {current_method}
+    for entry in history:
+        tried.update({entry.get("previous_method"), entry.get("next_method")})
+
+    reflected_here = any(
+        entry.get("action") == "reflect"
+        and entry.get("previous_method") == current_method
+        for entry in history
+    )
+
+    # 1. Invalid VLM extraction -> OCR + text LLM.
     if (
         current_method == "vlm"
+        and "tesseract" not in tried
         and any(
             final_decisions[name].get("decision_source")
             == "deterministic_validation"
@@ -65,10 +80,10 @@ def decide_correction(
             reason="Deterministic validation failed for VLM extraction",
         )
 
-    # 2. Retry OCR only when digital text is suspiciously limited
-    #    relative to visible page content.
+    # 2. Digital text suspiciously limited relative to visible content -> OCR.
     if (
         current_method == "digital"
+        and "tesseract" not in tried
         and quality.get("visual_ink_ratio", 0) >= 0.05
         and quality.get("text_chars", 0) < 500
     ):
@@ -78,17 +93,20 @@ def decide_correction(
             reason="Unresolved fields with insufficient digital text",
         )
 
-    # 3. Reflection: the page text is usable, but the model's answer
-    #    failed verification. Re-extract from the same text with feedback.
-    if allow_reflection and current_method in TEXT_METHODS:
+    # 3. Usable text, but the model's answer failed verification -> reflect once.
+    if allow_reflection and current_method in TEXT_METHODS and not reflected_here:
         return CorrectionDecision(
             action="reflect",
             next_method=current_method,
             reason="Re-extract from the same text with verification feedback",
         )
 
-    return CorrectionDecision(
-        action="finish",
-        next_method=None,
-        reason="No justified alternative processing method",
-    )
+    # 4. OCR-based extraction still fails -> escalate to the vision-language model.
+    if allow_vlm_escalation and current_method in OCR_METHODS and "vlm" not in tried:
+        return CorrectionDecision(
+            action="escalate",
+            next_method="vlm",
+            reason="OCR-based extraction still fails verification; escalate to VLM",
+        )
+
+    return _finish("No justified alternative processing method")

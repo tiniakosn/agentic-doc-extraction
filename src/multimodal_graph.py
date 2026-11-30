@@ -57,6 +57,7 @@ def build_multimodal_graph():
         {
             "retry": "process_page",
             "reflect": "extract_information",
+            "escalate": "extract_information",
             "finish": END,
         },
     )

@@ -34,7 +34,7 @@ def test_unresolved_vlm_field_requires_review_after_retry_budget():
                 "reason": "Invalid Greek AFM",
             }
         },
-        "retry_count": 1,
+        "retry_count": 2,
         "correction_history": [],
     }
 
