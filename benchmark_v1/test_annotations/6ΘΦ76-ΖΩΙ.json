@@ -11,44 +11,14 @@
   "scope": "document",
   "page_number": null,
   "fields": {
-    "document_type": {
-      "status": "uncertain",
-      "value": null,
-      "evidence": [],
-      "notes": "TODO"
-    },
-    "issuing_authority": {
-      "status": "uncertain",
-      "value": null,
-      "evidence": [],
-      "notes": "TODO"
-    },
-    "recipient": {
-      "status": "uncertain",
-      "value": null,
-      "evidence": [],
-      "notes": "TODO"
-    },
-    "contractor": {
-      "status": "uncertain",
-      "value": null,
-      "evidence": [],
-      "notes": "TODO"
-    },
-    "contractor_tax_id": {
-      "status": "uncertain",
-      "value": null,
-      "evidence": [],
-      "notes": "TODO"
-    }
+    "document_type": {"status": "present", "value": "award_decision", "notes": "Απόφαση απευθείας ανάθεσης"},
+    "issuing_authority": {"status": "present", "value": "ΛΟΧΟΣ ΣΤΡΑΤΗΓΕΙΟΥ", "notes": "Σημ. 7 «Αναθέτουσα Αρχή: ΛΟΧΟΣ ΣΤΡΑΤΗΓΕΙΟΥ/ΜΕΡΑΡΧΙΑ ΥΠΟΣΤΗΡΙΞΗΣ ΒΑΣΗΣ». Lenient: και οι δύο μορφές"},
+    "recipient": {"status": "uncertain", "value": "Βασιλέρης Αλέξανδρος και ΣΙΑ Ε.Ε", "notes": "ΠΡΟΣ: Πίνακας Αποδεκτών· σελ. 3 «Αποδέκτες για Ενέργεια» = ο ανάδοχος. Χρειάζεται απόφασή σου"},
+    "contractor": {"status": "present", "value": "Βασιλέρης Αλέξανδρος και ΣΙΑ Ε.Ε", "notes": "σελ. 2"},
+    "contractor_tax_id": {"status": "present", "value": "093747459", "notes": "σελ. 2 και 3"}
   },
   "financial_observations": [],
-  "review": {
-    "status": "pending",
-    "reviewer": null,
-    "reviewed_at": null,
-    "notes": ""
-  },
+  "review": {"status": "verified", "reviewer": "N. Tiniakos", "reviewed_at": "2026-11-30", "notes": ""},
   "annotation_hints": {
     "stratum": "assignments",
     "diavgeia_type": "Δ.1",
