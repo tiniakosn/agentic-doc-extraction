@@ -20,12 +20,26 @@ def aggregate_document(
     document_id: str,
     page_count: int,
     page_extractions: dict[int, PageExtraction],
+    *,
+    require_all_pages: bool = True,
 ) -> DocumentExtraction:
-    """Conservatively aggregate page-level extraction results."""
+    """Conservatively aggregate page-level extraction results.
 
-    if set(page_extractions) != set(range(1, page_count + 1)):
+    With require_all_pages=False, a non-empty subset of pages may be
+    aggregated (page selection for long documents).
+    """
+
+    expected = set(range(1, page_count + 1))
+    supplied = set(page_extractions)
+
+    if require_all_pages and supplied != expected:
         raise ValueError(
             "All document pages must be supplied for aggregation"
+        )
+
+    if not supplied or not supplied <= expected:
+        raise ValueError(
+            "Supplied pages must be a non-empty subset of the document pages"
         )
 
     fields = {}
