@@ -1,0 +1,22 @@
+{
+  "schema_version": "1.0",
+  "annotation_id": "Ψ6ΗΜΟΚΩ0-176_dev_v1",
+  "document": {
+    "document_id": "Ψ6ΗΜΟΚΩ0-176",
+    "pdf_path": "data/dev/pdf/Ψ6ΗΜΟΚΩ0-176.pdf",
+    "sha256": "ee2f2247e44c84ae115c9c77ead4652956d5af869f190227a5c462893184ab76",
+    "page_count": 1,
+    "split": "dev"
+  },
+  "scope": "document",
+  "page_number": null,
+  "fields": {
+    "document_type": {"status": "present", "value": "tender_notice", "evidence": [{"page": 1, "text": "ΠΡΟΣΚΛΗΣΗ ΥΠΟΒΟΛΗΣ ΠΡΟΣΦΟΡΩΝ  ΓΙΑ ΠΡΟΜΗΘΕΙΑ ΑΝΤ/ΚΩΝ - ΠΑΡΟΧΗ ΥΠΗΡΕΣΙΩΝ", "source_kind": "digital"}], "notes": "Τυποποιημένη φόρμα-πίνακας"},
+    "issuing_authority": {"status": "present", "value": "Ο.ΣΥ. Α.Ε.", "evidence": [{"page": 1, "text": "Ο.ΣΥ. Α.Ε.", "source_kind": "digital"}], "notes": "Lenient: Οδικές Συγκοινωνίες Α.Ε. / ΟΣΥ. Distractor: ΔΙΕΥΘΥΝΣΗ ΠΡΟΜΗΘΕΙΩΝ"},
+    "recipient": {"status": "not_present", "value": null, "evidence": [], "notes": "Ανοιχτή πρόσκληση χωρίς παραλήπτη"},
+    "contractor": {"status": "not_present", "value": null, "evidence": [], "notes": "Πρόσκληση. Distractors: SULLAIR, VAN HOOL (κατασκευαστές ανταλλακτικών)"},
+    "contractor_tax_id": {"status": "not_present", "value": null, "evidence": [], "notes": ""}
+  },
+  "financial_observations": [],
+  "review": {"status": "verified", "reviewer": "N. Tiniakos", "reviewed_at": "2026-12-02", "notes": "Προσχέδιο με βοήθεια LLM· ελέγχθηκε πεδίο-πεδίο απέναντι στο PDF από τον annotator. Corrections: 0"}
+}

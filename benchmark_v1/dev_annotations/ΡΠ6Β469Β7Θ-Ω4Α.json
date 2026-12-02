@@ -18,5 +18,5 @@
     "contractor_tax_id": {"status": "not_present", "value": null, "evidence": [], "notes": "Distractor: 998219694 = ΑΦΜ του ΕΛΚΕ (κεφαλίδα)"}
   },
   "financial_observations": [],
-  "review": {"status": "pending", "reviewer": "N. Tiniakos", "reviewed_at": "2026-12-02", "notes": "Προσχέδιο με βοήθεια LLM· ελέγχθηκε πεδίο-πεδίο απέναντι στο PDF από τον annotator. Corrections: 0"}
+  "review": {"status": "verified", "reviewer": "N. Tiniakos", "reviewed_at": "2026-12-02", "notes": "Προσχέδιο με βοήθεια LLM· ελέγχθηκε πεδίο-πεδίο απέναντι στο PDF από τον annotator. Corrections: 0"}
 }

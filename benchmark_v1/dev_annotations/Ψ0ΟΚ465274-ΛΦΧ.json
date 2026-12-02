@@ -1,0 +1,22 @@
+{
+  "schema_version": "1.0",
+  "annotation_id": "Ψ0ΟΚ465274-ΛΦΧ_dev_v1",
+  "document": {
+    "document_id": "Ψ0ΟΚ465274-ΛΦΧ",
+    "pdf_path": "data/dev/pdf/Ψ0ΟΚ465274-ΛΦΧ.pdf",
+    "sha256": "fc238bfad810663b7eaa23a6ec57116b9feaae2bbfefa4b2573d5d10632e7b42",
+    "page_count": 1,
+    "split": "dev"
+  },
+  "scope": "document",
+  "page_number": null,
+  "fields": {
+    "document_type": {"status": "present", "value": "award_decision", "evidence": [{"page": 1, "text": "2. Την έγκριση της σύμβασης ανάθεσης έργου", "source_kind": "digital"}], "notes": "Έγκριση σύμβασης ανάθεσης έργου (όπως το 90ΖΝΟΡΕΙ του test)"},
+    "issuing_authority": {"status": "present", "value": "Διευθυντής του ΕΠΙΣΕΥ", "evidence": [{"page": 1, "text": "Ο Διευθυντής του ΕΠΙΣΕΥ", "source_kind": "digital"}], "notes": "Μονομελές όργανο. Lenient: ΕΡΕΥΝΗΤΙΚΟ ΠΑΝΕΠΙΣΤΗΜΙΑΚΟ ΙΝΣΤΙΤΟΥΤΟ ΣΥΣΤΗΜΑΤΩΝ ΕΠΙΚΟΙΝΩΝΙΩΝ ΚΑΙ ΥΠΟΛΟΓΙΣΤΩΝ / ΕΠΙΣΕΥ"},
+    "recipient": {"status": "not_present", "value": null, "evidence": [], "notes": ""},
+    "contractor": {"status": "present", "value": "ΚΑΝΙΟΥΡΑΣ ΑΠΟ. ΧΡΥΣΟΣΤΟΜΟΣ", "evidence": [{"page": 1, "text": "ΚΑΝΙΟΥΡΑΣ ΑΠΟ. ΧΡΥΣΟΣΤΟΜΟΣ", "source_kind": "digital"}], "notes": "Συμβαλλόμενος = contractor. Distractor: ΑΜΔΙΤΗΣ ΙΩΑ. ΑΓΓΕΛΟΣ (Επιστημονικά Υπεύθυνος)"},
+    "contractor_tax_id": {"status": "not_present", "value": null, "evidence": [], "notes": ""}
+  },
+  "financial_observations": [],
+  "review": {"status": "verified", "reviewer": "N. Tiniakos", "reviewed_at": "2026-12-02", "notes": "Προσχέδιο με βοήθεια LLM· ελέγχθηκε πεδίο-πεδίο απέναντι στο PDF από τον annotator. Corrections: 0"}
+}

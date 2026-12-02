@@ -1,0 +1,22 @@
+{
+  "schema_version": "1.0",
+  "annotation_id": "Ψ0ΦΠ46Ψ8ΝΣ-ΨΥΝ_dev_v1",
+  "document": {
+    "document_id": "Ψ0ΦΠ46Ψ8ΝΣ-ΨΥΝ",
+    "pdf_path": "data/dev/pdf/Ψ0ΦΠ46Ψ8ΝΣ-ΨΥΝ.pdf",
+    "sha256": "2b41d89b5a6c32e2b35ae72f9f132a1813a57ff0fd64009ea19318ea68c893c6",
+    "page_count": 6,
+    "split": "dev"
+  },
+  "scope": "document",
+  "page_number": null,
+  "fields": {
+    "document_type": {"status": "present", "value": "tender_notice", "evidence": [{"page": 2, "text": "Απευθύνει πρόσκληση εκδήλωσης ενδιαφέροντος για την ανάθεση της προμήθειας", "source_kind": "digital"}], "notes": "Πρόσκληση υποβολής προσφοράς"},
+    "issuing_authority": {"status": "present", "value": "Επιτροπή Ερευνών της Ακαδημίας Αθηνών", "evidence": [{"page": 1, "text": "Η Επιτροπή Ερευνών της Ακαδημίας Αθηνών έχοντας υπόψη:", "source_kind": "digital"}], "notes": "Όργανο → το όργανο. Lenient: ΕΛΚΕ Ακαδημίας Αθηνών. Distractor: ΜΟΔΥ (κεφαλίδα)"},
+    "recipient": {"status": "uncertain", "value": null, "evidence": [{"page": 1, "text": "ΝΘ Metal Constructions,", "source_kind": "digital"}], "notes": "Πολλαπλοί παραλήπτες: Allhome Ζαφείρης Α-Αντωνίου Π, ΝΘ Metal Constructions, Χριστοδούλου Μαρούσα"},
+    "contractor": {"status": "not_present", "value": null, "evidence": [], "notes": "Πρόσκληση: δεν υπάρχει ακόμα ανάδοχος"},
+    "contractor_tax_id": {"status": "not_present", "value": null, "evidence": [], "notes": ""}
+  },
+  "financial_observations": [],
+  "review": {"status": "verified", "reviewer": "N. Tiniakos", "reviewed_at": "2026-12-02", "notes": "Προσχέδιο με βοήθεια LLM· ελέγχθηκε πεδίο-πεδίο απέναντι στο PDF από τον annotator. Corrections: 0"}
+}

@@ -1,0 +1,22 @@
+{
+  "schema_version": "1.0",
+  "annotation_id": "ΡΨΦΡΩΚ0-Η14_dev_v1",
+  "document": {
+    "document_id": "ΡΨΦΡΩΚ0-Η14",
+    "pdf_path": "data/dev/pdf/ΡΨΦΡΩΚ0-Η14.pdf",
+    "sha256": "d8b895c43f4c5bbcbcd666decc386fdbc03ace0d013c3ab67e7f71996f4efa1f",
+    "page_count": 2,
+    "split": "dev"
+  },
+  "scope": "document",
+  "page_number": null,
+  "fields": {
+    "document_type": {"status": "present", "value": "award_decision", "evidence": [{"page": 1, "text": "Αναθέτουμε την ανωτέρω προμήθεια στην επιχείρηση", "source_kind": "visual"}], "notes": "ΟΡΘΗ ΕΠΑΝΑΛΗΨΗ. Text layer χαλασμένο"},
+    "issuing_authority": {"status": "present", "value": "Δήμαρχος Ηρωικής Πόλης Νάουσας", "evidence": [{"page": 1, "text": "Ο ΔΗΜΑΡΧΟΣ ΗΡΩΙΚΗΣ ΠΟΛΗΣ ΝΑΟΥΣΑΣ", "source_kind": "visual"}], "notes": "Μονομελές όργανο. Lenient: ΔΗΜΟΣ ΗΡΩΙΚΗΣ ΠΟΛΕΩΣ ΝΑΟΥΣΑΣ. Distractor: Αυτοτελές Τμήμα Κοινωνικής Προστασίας (κεφαλίδα)"},
+    "recipient": {"status": "not_present", "value": null, "evidence": [], "notes": ""},
+    "contractor": {"status": "present", "value": "ΑΝΤΩΝΙΟΣ Φ. ΗΛΚΟΣ - ORIGINAL PRINT", "evidence": [{"page": 1, "text": "ΑΝΤΩΝΙΟΣ Φ. ΗΛΚΟΣ - ORIGINAL PRINT", "source_kind": "visual"}], "notes": "Lenient: ORIGINAL PRINT"},
+    "contractor_tax_id": {"status": "present", "value": "167463145", "evidence": [{"page": 1, "text": "Α.Φ.Μ. 167463145", "source_kind": "visual"}], "notes": "Τα ψηφία είναι σωστά και στο text layer"}
+  },
+  "financial_observations": [],
+  "review": {"status": "verified", "reviewer": "N. Tiniakos", "reviewed_at": "2026-12-02", "notes": "Προσχέδιο με βοήθεια LLM· ελέγχθηκε πεδίο-πεδίο απέναντι στο PDF από τον annotator. Corrections: 0"}
+}

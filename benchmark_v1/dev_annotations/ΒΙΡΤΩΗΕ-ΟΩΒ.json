@@ -18,5 +18,5 @@
     "contractor_tax_id": {"status": "present", "value": "024130490", "evidence": [{"page": 1, "text": "με ΑΦΜ 024130490", "source_kind": "visual"}], "notes": "Τα ψηφία είναι σωστά και στο text layer"}
   },
   "financial_observations": [],
-  "review": {"status": "pending", "reviewer": "N. Tiniakos", "reviewed_at": "2026-12-02", "notes": "Προσχέδιο με βοήθεια LLM· ελέγχθηκε πεδίο-πεδίο απέναντι στο PDF από τον annotator. Corrections: 0"}
+  "review": {"status": "verified", "reviewer": "N. Tiniakos", "reviewed_at": "2026-12-02", "notes": "Προσχέδιο με βοήθεια LLM· ελέγχθηκε πεδίο-πεδίο απέναντι στο PDF από τον annotator. Corrections: 0"}
 }

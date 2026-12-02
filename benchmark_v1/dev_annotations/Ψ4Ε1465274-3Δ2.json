@@ -1,0 +1,22 @@
+{
+  "schema_version": "1.0",
+  "annotation_id": "Ψ4Ε1465274-3Δ2_dev_v1",
+  "document": {
+    "document_id": "Ψ4Ε1465274-3Δ2",
+    "pdf_path": "data/dev/pdf/Ψ4Ε1465274-3Δ2.pdf",
+    "sha256": "1afd86d1e73ad820ab647c476239a36132182bd496a01ac586d58f7bebea56af",
+    "page_count": 1,
+    "split": "dev"
+  },
+  "scope": "document",
+  "page_number": null,
+  "fields": {
+    "document_type": {"status": "present", "value": "administrative_decision", "evidence": [{"page": 1, "text": "Απόφαση Ανάληψης Υποχρέωσης", "source_kind": "digital"}], "notes": "Δέσμευση πίστωσης, ΟΧΙ ανάθεση. Η Διαύγεια το τιτλοφορεί «Απόφαση Απευθείας Ανάθεσης» (metadata mismatch)"},
+    "issuing_authority": {"status": "present", "value": "Διευθυντής του ΕΠΙΣΕΥ", "evidence": [{"page": 1, "text": "Ο Διευθυντής του ΕΠΙΣΕΥ", "source_kind": "digital"}], "notes": "Μονομελές όργανο. Lenient: ΕΠΙΣΕΥ"},
+    "recipient": {"status": "not_present", "value": null, "evidence": [], "notes": ""},
+    "contractor": {"status": "not_present", "value": null, "evidence": [], "notes": "Δεν κατονομάζεται δικαιούχος. Distractor: ΑΜΔΙΤΗΣ ΑΓΓΕΛΟΣ ΙΩΑ. (Επιστημονικός Υπεύθυνος)"},
+    "contractor_tax_id": {"status": "not_present", "value": null, "evidence": [], "notes": ""}
+  },
+  "financial_observations": [],
+  "review": {"status": "verified", "reviewer": "N. Tiniakos", "reviewed_at": "2026-12-02", "notes": "Προσχέδιο με βοήθεια LLM· ελέγχθηκε πεδίο-πεδίο απέναντι στο PDF από τον annotator. Corrections: 0"}
+}
