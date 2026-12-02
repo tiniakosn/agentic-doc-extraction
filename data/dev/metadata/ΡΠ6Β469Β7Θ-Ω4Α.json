@@ -1,0 +1,55 @@
+{
+  "source": "diavgeia",
+  "ada": "ΡΠ6Β469Β7Θ-Ω4Α",
+  "collected_at": "2026-12-02T14:23:28.754441+00:00",
+  "pdf_sha256": "918147f6c9702f599fb79b630a8e5da442621f77b34533f269a36fb525a35fd4",
+  "pdf_size_bytes": 550014,
+  "page_count": 1,
+  "decision": {
+    "protocolNumber": "52162/2025",
+    "adam": null,
+    "subject": "Σύμβαση Πρόσθετης Απασχόλησης #127974 #790652",
+    "issueDate": 1747785600000,
+    "organizationId": "99206920",
+    "signerIds": [
+      "100061239"
+    ],
+    "unitIds": [
+      "74045"
+    ],
+    "decisionTypeId": "Γ.3.4",
+    "thematicCategoryIds": [
+      "44"
+    ],
+    "extraFieldValues": {
+      "contractType": "Σύμβαση Έργου",
+      "numberOfPeople": 1,
+      "financedProject": null,
+      "person": [
+        {
+          "afm": "",
+          "name": "ΒΑΣΙΛΟΠΟΥΛΟΣ ΣΤΕΦΑΝΟΣ"
+        }
+      ],
+      "contractAmount": {
+        "amount": 9531.5,
+        "currency": "EUR"
+      },
+      "duration": "16/06/2025 - 30/11/2025",
+      "relatedDecisions": null,
+      "documentType": "ΠΡΑΞΗ"
+    },
+    "privateData": true,
+    "ada": "ΡΠ6Β469Β7Θ-Ω4Α",
+    "publishTimestamp": 1772018135636,
+    "submissionTimestamp": 1772018135636,
+    "versionId": "f4950fb7-8ba7-4e2b-9c84-9b2c6a1af202",
+    "status": "PUBLISHED",
+    "url": "https://diavgeia.gov.gr/luminapi/api/decisions/ΡΠ6Β469Β7Θ-Ω4Α",
+    "documentUrl": "https://diavgeia.gov.gr/doc/ΡΠ6Β469Β7Θ-Ω4Α",
+    "documentChecksum": null,
+    "attachments": [],
+    "warnings": null,
+    "correctedVersionId": null
+  }
+}

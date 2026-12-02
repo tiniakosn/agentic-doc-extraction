@@ -1,0 +1,60 @@
+{
+  "source": "diavgeia",
+  "ada": "6ΙΡΔΩΡΥ-ΞΜ2",
+  "collected_at": "2026-12-02T14:22:57.720550+00:00",
+  "pdf_sha256": "0db791b0f007a8bad8a01a97af59879452dc7fd392c84a18ce54391f42d13141",
+  "pdf_size_bytes": 209320,
+  "page_count": 1,
+  "decision": {
+    "protocolNumber": "11",
+    "adam": null,
+    "subject": "Ανταλλακτικά του ΚΗΗ7647",
+    "issueDate": 1750982400000,
+    "organizationId": "6107",
+    "signerIds": [
+      "100083663"
+    ],
+    "unitIds": [
+      "88025"
+    ],
+    "decisionTypeId": "Δ.1",
+    "thematicCategoryIds": [
+      "24"
+    ],
+    "extraFieldValues": {
+      "person": [
+        {
+          "afm": "094036579",
+          "name": "ΒΙΟΜΗΧΑΝΙΑ ΕΙΔΙΚΩΝ ΚΑΤΑΣΚΕΥΩΝ Α ΚΑΟΥΣΗΣ ΑΝΩΝΥΜΟΣ ΕΤΑΙΡΕΙΑ",
+          "enterName": false,
+          "afmType": "EL"
+        }
+      ],
+      "awardAmount": {
+        "amount": 45.69,
+        "currency": "EUR"
+      },
+      "assignmentType": "Προμήθειες",
+      "cpv": [
+        "34330000-9"
+      ],
+      "textRelatedADA": null,
+      "relatedDecisions": [],
+      "documentType": "ΠΡΑΞΗ",
+      "adam": null,
+      "decisionDocumentHash": null
+    },
+    "privateData": false,
+    "ada": "6ΙΡΔΩΡΥ-ΞΜ2",
+    "publishTimestamp": 1751006999260,
+    "submissionTimestamp": 1754477908855,
+    "versionId": "b7d8a366-7067-4eab-9fb8-4cabf5a882e5",
+    "status": "PUBLISHED",
+    "url": "https://diavgeia.gov.gr/luminapi/api/decisions/6ΙΡΔΩΡΥ-ΞΜ2",
+    "documentUrl": "https://diavgeia.gov.gr/doc/6ΙΡΔΩΡΥ-ΞΜ2",
+    "documentChecksum": null,
+    "attachments": [],
+    "warnings": null,
+    "correctedVersionId": "42969d1d-32dc-4ac3-9f2b-dc4d0c1b6465"
+  }
+}

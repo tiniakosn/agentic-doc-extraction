@@ -1,0 +1,58 @@
+{
+  "source": "diavgeia",
+  "ada": "ΨΖΧΡΟΕ4Γ-ΗΘ7",
+  "collected_at": "2026-12-02T14:22:50.566452+00:00",
+  "pdf_sha256": "295605b240ac0e494b7b408da43d5e9d0a493050b5e3cf8232022fe2aced9cca",
+  "pdf_size_bytes": 950740,
+  "page_count": 3,
+  "decision": {
+    "protocolNumber": "4/48/2025",
+    "adam": null,
+    "subject": "Ανάθεση προμήθειας ελαστικών του υπηρεσιακού οχήματος ΚΡΤ 5234",
+    "issueDate": 1744070400000,
+    "organizationId": "50949",
+    "signerIds": [
+      "100087385"
+    ],
+    "unitIds": [
+      "81975"
+    ],
+    "decisionTypeId": "Δ.1",
+    "thematicCategoryIds": [
+      "24"
+    ],
+    "extraFieldValues": {
+      "person": [
+        {
+          "afm": "047383071",
+          "name": "ΠΙΤΣΑ,,ΦΩΤΕΙΝΗ,ΚΥΡΙΑΚΟΣ",
+          "enterName": false,
+          "afmType": "EL"
+        }
+      ],
+      "awardAmount": {
+        "amount": 306.45,
+        "currency": "EUR"
+      },
+      "assignmentType": "Προμήθειες",
+      "cpv": null,
+      "textRelatedADA": null,
+      "relatedDecisions": [],
+      "documentType": "ΠΡΑΞΗ",
+      "adam": null,
+      "decisionDocumentHash": null
+    },
+    "privateData": false,
+    "ada": "ΨΖΧΡΟΕ4Γ-ΗΘ7",
+    "publishTimestamp": 1748501657797,
+    "submissionTimestamp": 1753955578366,
+    "versionId": "887b9d51-4dd5-42fb-ad80-1626fd0a4baf",
+    "status": "PUBLISHED",
+    "url": "https://diavgeia.gov.gr/luminapi/api/decisions/ΨΖΧΡΟΕ4Γ-ΗΘ7",
+    "documentUrl": "https://diavgeia.gov.gr/doc/ΨΖΧΡΟΕ4Γ-ΗΘ7",
+    "documentChecksum": null,
+    "attachments": [],
+    "warnings": null,
+    "correctedVersionId": "e603d53a-4b45-4aca-80ec-3ac7cfbbc5de"
+  }
+}

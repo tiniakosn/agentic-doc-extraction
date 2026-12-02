@@ -1,0 +1,56 @@
+{
+  "source": "diavgeia",
+  "ada": "ΒΙΡΤΩΗΕ-ΟΩΒ",
+  "collected_at": "2026-12-02T14:26:04.311311+00:00",
+  "pdf_sha256": "f9f31abc033c17f8c2d1344c8af692b4c40c771608f42ddb60f6edf4adfe481a",
+  "pdf_size_bytes": 97665,
+  "page_count": 1,
+  "decision": {
+    "protocolNumber": "200",
+    "adam": null,
+    "subject": "ΑΠΟΦΑΣΗ ΔΗΜΑΡΧΟΥ",
+    "issueDate": 1332280800000,
+    "organizationId": "6300",
+    "signerIds": [
+      "112096"
+    ],
+    "unitIds": [
+      "83297"
+    ],
+    "decisionTypeId": "Δ.1",
+    "thematicCategoryIds": [
+      "04"
+    ],
+    "extraFieldValues": {
+      "person": {
+        "afm": "",
+        "name": "",
+        "afmCountry": "EL",
+        "afmType": "EL"
+      },
+      "awardAmount": {
+        "amount": 0.0,
+        "currency": "EUR"
+      },
+      "assignmentType": null,
+      "cpv": null,
+      "textRelatedADA": null,
+      "relatedDecisions": [],
+      "documentType": "ΠΡΑΞΗ",
+      "adam": null,
+      "decisionDocumentHash": null
+    },
+    "privateData": false,
+    "ada": "ΒΙΡΤΩΗΕ-ΟΩΒ",
+    "publishTimestamp": 1391508974000,
+    "submissionTimestamp": 1391508974000,
+    "versionId": "5d0173aa-3712-4b14-b1b2-8f5d516baa81",
+    "status": "PUBLISHED",
+    "url": "https://diavgeia.gov.gr/luminapi/api/decisions/ΒΙΡΤΩΗΕ-ΟΩΒ",
+    "documentUrl": "https://diavgeia.gov.gr/doc/ΒΙΡΤΩΗΕ-ΟΩΒ",
+    "documentChecksum": null,
+    "attachments": [],
+    "warnings": null,
+    "correctedVersionId": null
+  }
+}

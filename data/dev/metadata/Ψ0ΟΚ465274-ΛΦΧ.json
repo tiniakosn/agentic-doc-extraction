@@ -1,0 +1,55 @@
+{
+  "source": "diavgeia",
+  "ada": "Ψ0ΟΚ465274-ΛΦΧ",
+  "collected_at": "2026-12-02T14:23:33.811011+00:00",
+  "pdf_sha256": "fc238bfad810663b7eaa23a6ec57116b9feaae2bbfefa4b2573d5d10632e7b42",
+  "pdf_size_bytes": 554325,
+  "page_count": 1,
+  "decision": {
+    "protocolNumber": "16985/2025",
+    "adam": null,
+    "subject": "Σύμβαση Έργου #132584 #3923611",
+    "issueDate": 1749686400000,
+    "organizationId": "100018414",
+    "signerIds": [
+      "100070441"
+    ],
+    "unitIds": [
+      "100018807"
+    ],
+    "decisionTypeId": "Γ.3.4",
+    "thematicCategoryIds": [
+      "44"
+    ],
+    "extraFieldValues": {
+      "contractType": "Σύμβαση Έργου",
+      "numberOfPeople": 1,
+      "financedProject": null,
+      "person": [
+        {
+          "afm": "",
+          "name": "ΚΑΝΙΟΥΡΑΣ ΧΡΥΣΟΣΤΟΜΟΣ"
+        }
+      ],
+      "contractAmount": {
+        "amount": 1014.0,
+        "currency": "EUR"
+      },
+      "duration": "01/07/2025 - 31/12/2025",
+      "relatedDecisions": null,
+      "documentType": "ΠΡΑΞΗ"
+    },
+    "privateData": true,
+    "ada": "Ψ0ΟΚ465274-ΛΦΧ",
+    "publishTimestamp": 1750337172394,
+    "submissionTimestamp": 1770637012175,
+    "versionId": "c57040c3-0145-4d86-a63a-7c61ff5e9d54",
+    "status": "PUBLISHED",
+    "url": "https://diavgeia.gov.gr/luminapi/api/decisions/Ψ0ΟΚ465274-ΛΦΧ",
+    "documentUrl": "https://diavgeia.gov.gr/doc/Ψ0ΟΚ465274-ΛΦΧ",
+    "documentChecksum": null,
+    "attachments": [],
+    "warnings": null,
+    "correctedVersionId": "641a3869-10c6-450e-a567-1a9030b6b81c"
+  }
+}

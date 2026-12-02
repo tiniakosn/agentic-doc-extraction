@@ -1,0 +1,48 @@
+{
+  "source": "diavgeia",
+  "ada": "9ΛΕ746906Ψ-ΙΦΖ",
+  "collected_at": "2026-12-02T14:23:09.938553+00:00",
+  "pdf_sha256": "f1d7e38a7fe035c4c21b29f7db5357e5fb445257752f9fd91cd63ee4e95e4653",
+  "pdf_size_bytes": 1714135,
+  "page_count": 6,
+  "decision": {
+    "protocolNumber": "7135,7136,4682,7784,5415,7790",
+    "adam": null,
+    "subject": "ΑΝΑΛΩΣΙΜΑ ΥΛΙΚΑ ΧΕΙΡ",
+    "issueDate": 1750982400000,
+    "organizationId": "99222003",
+    "signerIds": [
+      "100080074"
+    ],
+    "unitIds": [
+      "75132"
+    ],
+    "decisionTypeId": "Δ.2.2",
+    "thematicCategoryIds": [
+      "10007"
+    ],
+    "extraFieldValues": {
+      "person": [],
+      "awardAmount": {
+        "currency": "EUR"
+      },
+      "textRelatedADA": null,
+      "relatedDecisions": [],
+      "documentType": "ΠΡΑΞΗ",
+      "adam": null,
+      "decisionDocumentHash": null
+    },
+    "privateData": false,
+    "ada": "9ΛΕ746906Ψ-ΙΦΖ",
+    "publishTimestamp": 1751016892812,
+    "submissionTimestamp": 1751016892812,
+    "versionId": "4f335908-d266-4f2b-b2d9-614532109aa8",
+    "status": "PUBLISHED",
+    "url": "https://diavgeia.gov.gr/luminapi/api/decisions/9ΛΕ746906Ψ-ΙΦΖ",
+    "documentUrl": "https://diavgeia.gov.gr/doc/9ΛΕ746906Ψ-ΙΦΖ",
+    "documentChecksum": null,
+    "attachments": [],
+    "warnings": null,
+    "correctedVersionId": null
+  }
+}

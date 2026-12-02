@@ -1,0 +1,55 @@
+{
+  "source": "diavgeia",
+  "ada": "Ψ6ΗΜΟΚΩ0-176",
+  "collected_at": "2026-12-02T14:23:19.254972+00:00",
+  "pdf_sha256": "ee2f2247e44c84ae115c9c77ead4652956d5af869f190227a5c462893184ab76",
+  "pdf_size_bytes": 131043,
+  "page_count": 1,
+  "decision": {
+    "protocolNumber": "55975 27/06/2025",
+    "adam": null,
+    "subject": "ΠΡΟΣΚΛΗΣΗ ΥΠΟΒΟΛΗΣ ΠΡΟΣΦΟΡΩΝ",
+    "issueDate": 1750982400000,
+    "organizationId": "53362",
+    "signerIds": [
+      "100078329"
+    ],
+    "unitIds": [
+      "87104"
+    ],
+    "decisionTypeId": "Δ.2.1",
+    "thematicCategoryIds": [
+      "24"
+    ],
+    "extraFieldValues": {
+      "cpv": [
+        "42950000-0"
+      ],
+      "contestProgressType": "Πρόχειρος",
+      "manifestSelectionCriterion": "Χαμηλότερη Τιμή",
+      "manifestContractType": "Προμήθειες",
+      "orgBudgetCode": "Τακτικός Προϋπολογισμός",
+      "estimatedAmount": {
+        "amount": 2075.0,
+        "currency": "EUR"
+      },
+      "textRelatedADA": "9Ζ5ΤΟΚΩ0-739",
+      "relatedDecisions": [],
+      "documentType": "ΠΡΑΞΗ",
+      "adam": null,
+      "decisionDocumentHash": null
+    },
+    "privateData": false,
+    "ada": "Ψ6ΗΜΟΚΩ0-176",
+    "publishTimestamp": 1751008889655,
+    "submissionTimestamp": 1751008889655,
+    "versionId": "604a5da4-ac70-4c80-a38c-31aec52b4906",
+    "status": "PUBLISHED",
+    "url": "https://diavgeia.gov.gr/luminapi/api/decisions/Ψ6ΗΜΟΚΩ0-176",
+    "documentUrl": "https://diavgeia.gov.gr/doc/Ψ6ΗΜΟΚΩ0-176",
+    "documentChecksum": null,
+    "attachments": [],
+    "warnings": null,
+    "correctedVersionId": null
+  }
+}

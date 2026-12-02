@@ -1,0 +1,49 @@
+{
+  "source": "diavgeia",
+  "ada": "ΨΣΨΝ46ΨΧΞ5-Ν7Ξ",
+  "collected_at": "2026-12-02T14:23:04.700668+00:00",
+  "pdf_sha256": "f66d624fe393fabf3f2ce014908be99258c3efb981916cab53734a2957fd4863",
+  "pdf_size_bytes": 177315,
+  "page_count": 2,
+  "decision": {
+    "protocolNumber": "89",
+    "adam": null,
+    "subject": "ΚΑΤΑΚΥΡΩΣΗ ΤΟΥ ΕΡΓΟΥ ΤΗΣ ΣΥΝΤΗΡΗΣΗΣ ΥΠΟΔΟΜΩΝ ΚΑΙ ΤΕΧΝΟΛΟΓΙΚΟΥ ΕΞΟΠΛΙΣΜΟΥ DATA CENTER ΕΛ.Γ.Α. ΣΤΗΝ ΕΤΑΙΡΕΙΑ COSMOS BUSINESS SYSTEMS AEBE",
+    "issueDate": 1750118400000,
+    "organizationId": "99200298",
+    "signerIds": [
+      "100055291"
+    ],
+    "unitIds": [
+      "75238"
+    ],
+    "decisionTypeId": "Δ.2.2",
+    "thematicCategoryIds": [
+      "20"
+    ],
+    "extraFieldValues": {
+      "person": [],
+      "awardAmount": {
+        "amount": 20509.6,
+        "currency": "EUR"
+      },
+      "textRelatedADA": null,
+      "relatedDecisions": [],
+      "documentType": "ΠΡΑΞΗ",
+      "adam": null,
+      "decisionDocumentHash": null
+    },
+    "privateData": false,
+    "ada": "ΨΣΨΝ46ΨΧΞ5-Ν7Ξ",
+    "publishTimestamp": 1754553316300,
+    "submissionTimestamp": 1754553316300,
+    "versionId": "6ffc70d2-7856-470b-9421-8497f1c198ed",
+    "status": "PUBLISHED",
+    "url": "https://diavgeia.gov.gr/luminapi/api/decisions/ΨΣΨΝ46ΨΧΞ5-Ν7Ξ",
+    "documentUrl": "https://diavgeia.gov.gr/doc/ΨΣΨΝ46ΨΧΞ5-Ν7Ξ",
+    "documentChecksum": null,
+    "attachments": [],
+    "warnings": null,
+    "correctedVersionId": null
+  }
+}

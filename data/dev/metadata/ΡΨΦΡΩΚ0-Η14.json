@@ -1,0 +1,58 @@
+{
+  "source": "diavgeia",
+  "ada": "ΡΨΦΡΩΚ0-Η14",
+  "collected_at": "2026-12-02T14:22:44.389722+00:00",
+  "pdf_sha256": "d8b895c43f4c5bbcbcd666decc386fdbc03ace0d013c3ab67e7f71996f4efa1f",
+  "pdf_size_bytes": 366657,
+  "page_count": 2,
+  "decision": {
+    "protocolNumber": "10368",
+    "adam": null,
+    "subject": "ΑΠΟΦΑΣΗ ΔΗΜΑΡΧΟΥ: ΕΚΤΥΠΩΣΗ ΕΝΗΜΕΡΩΤΙΚΟΥ BANNER  ΣΤΟ ΠΛΑΙΣΙΟ ΣΥΝΔΙΟΡΓΑΝΩΣΗΣ ΤΟΥ ΠΑΝΕΛΛΗΝΙΟΥ ΚΥΠΕΛΛΟΥ FITΝESS CHALLENGE – ΑΡΣΗΣ ΔΡΑΜΙΩΝ ΜΕ ΤΟΝ Α.Σ. «ΤΕΤΡΑΘΛΟΝ ΑΡΙΣΤΟΤΕΛΗΣ»",
+    "issueDate": 1747267200000,
+    "organizationId": "6204",
+    "signerIds": [
+      "100002246"
+    ],
+    "unitIds": [
+      "80185"
+    ],
+    "decisionTypeId": "Δ.1",
+    "thematicCategoryIds": [
+      "20"
+    ],
+    "extraFieldValues": {
+      "person": [
+        {
+          "afm": "167463145",
+          "name": "ΗΛΚΟΣ,,ΑΝΤΩΝΙΟΣ,ΦΙΛΩΤΑΣ",
+          "enterName": false,
+          "afmType": "EL"
+        }
+      ],
+      "awardAmount": {
+        "amount": 1388.8,
+        "currency": "EUR"
+      },
+      "assignmentType": "Προμήθειες",
+      "cpv": null,
+      "textRelatedADA": null,
+      "relatedDecisions": [],
+      "documentType": "ΠΡΑΞΗ",
+      "adam": null,
+      "decisionDocumentHash": null
+    },
+    "privateData": false,
+    "ada": "ΡΨΦΡΩΚ0-Η14",
+    "publishTimestamp": 1747302482326,
+    "submissionTimestamp": 1754301428445,
+    "versionId": "d32c05d5-8660-4c5e-b290-3088956120ab",
+    "status": "PUBLISHED",
+    "url": "https://diavgeia.gov.gr/luminapi/api/decisions/ΡΨΦΡΩΚ0-Η14",
+    "documentUrl": "https://diavgeia.gov.gr/doc/ΡΨΦΡΩΚ0-Η14",
+    "documentChecksum": null,
+    "attachments": [],
+    "warnings": null,
+    "correctedVersionId": "94f18dc3-8149-4bd2-8686-d23684dd12a5"
+  }
+}

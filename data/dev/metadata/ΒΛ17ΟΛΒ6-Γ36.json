@@ -1,0 +1,58 @@
+{
+  "source": "diavgeia",
+  "ada": "ΒΛ17ΟΛΒ6-Γ36",
+  "collected_at": "2026-12-02T14:25:43.016414+00:00",
+  "pdf_sha256": "2e0005dd73f9541b8d3090035c60e061dca1aef136a379d4b317318ff6b9ce55",
+  "pdf_size_bytes": 164394,
+  "page_count": 2,
+  "decision": {
+    "protocolNumber": "3-6/12",
+    "adam": null,
+    "subject": "ΕΠΙΤΡΟΠΗ ΣΥΣΤΑΣΗΣ",
+    "issueDate": 1327874400000,
+    "organizationId": "52128",
+    "signerIds": [
+      "117921"
+    ],
+    "unitIds": [
+      "93270"
+    ],
+    "decisionTypeId": "Δ.1",
+    "thematicCategoryIds": [
+      "20",
+      "40",
+      "24"
+    ],
+    "extraFieldValues": {
+      "person": {
+        "afm": "",
+        "name": "",
+        "afmCountry": "EL",
+        "afmType": "EL"
+      },
+      "awardAmount": {
+        "amount": 0.0,
+        "currency": "EUR"
+      },
+      "assignmentType": null,
+      "cpv": null,
+      "textRelatedADA": null,
+      "relatedDecisions": [],
+      "documentType": "ΠΡΑΞΗ",
+      "adam": null,
+      "decisionDocumentHash": null
+    },
+    "privateData": false,
+    "ada": "ΒΛ17ΟΛΒ6-Γ36",
+    "publishTimestamp": 1383901018000,
+    "submissionTimestamp": 1383901018000,
+    "versionId": "f0da37bc-ffa6-44fc-b2b7-2243802f169f",
+    "status": "PUBLISHED",
+    "url": "https://diavgeia.gov.gr/luminapi/api/decisions/ΒΛ17ΟΛΒ6-Γ36",
+    "documentUrl": "https://diavgeia.gov.gr/doc/ΒΛ17ΟΛΒ6-Γ36",
+    "documentChecksum": null,
+    "attachments": [],
+    "warnings": null,
+    "correctedVersionId": null
+  }
+}

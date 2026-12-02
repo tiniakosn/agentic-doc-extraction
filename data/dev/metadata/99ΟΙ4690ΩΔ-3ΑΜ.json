@@ -1,0 +1,55 @@
+{
+  "source": "diavgeia",
+  "ada": "99ΟΙ4690ΩΔ-3ΑΜ",
+  "collected_at": "2026-12-02T14:23:23.212821+00:00",
+  "pdf_sha256": "16a28255b5e1c997546d595feb76b17d801325760fe86f1f13514338dd8da2cb",
+  "pdf_size_bytes": 1424581,
+  "page_count": 13,
+  "decision": {
+    "protocolNumber": "24901/20-06-2025",
+    "adam": null,
+    "subject": "Δ30/2025 ΔΠΤ ΠΡΟΣΚΛΗΣΗ ΣΕ ΔΙΑΔΙΚΑΣΙΑ ΔΙΑΠΡΑΓΜΑΤΕΥΣΗΣ για την σύναψη σύμβασης για την αναβάθμιση της κάμερας SPECT/CT  Symbia Intevo 6 του οίκου SIEMENS με τη προμήθεια υλικού και λογισμικού (CPV: 72268000-1), για το Π.Γ.Ν. «ΑΤΤΙΚΟΝ»-Γ.Ν.Δ.Α. «Η ΑΓΙΑ ΒΑΡΒΑΡΑ», βάσει των άρθρων 32Α και 32 παρ. 2 εδ.β περ.γγ του Ν.4412/2016, προϋπολογισμού 58.000,00 € μη συμπεριλαμβανομένου του αναλογούντος ΦΠΑ.",
+    "issueDate": 1750377600000,
+    "organizationId": "99221986",
+    "signerIds": [
+      "100056253"
+    ],
+    "unitIds": [
+      "76267"
+    ],
+    "decisionTypeId": "Δ.2.1",
+    "thematicCategoryIds": [
+      "20"
+    ],
+    "extraFieldValues": {
+      "cpv": [
+        "72268000-1"
+      ],
+      "contestProgressType": "Κλειστός",
+      "manifestSelectionCriterion": "Χαμηλότερη Τιμή",
+      "manifestContractType": "Υπηρεσίες",
+      "orgBudgetCode": "Τακτικός Προϋπολογισμός",
+      "estimatedAmount": {
+        "amount": 58000.0,
+        "currency": "EUR"
+      },
+      "textRelatedADA": null,
+      "relatedDecisions": [],
+      "documentType": "ΠΡΑΞΗ",
+      "adam": null,
+      "decisionDocumentHash": null
+    },
+    "privateData": false,
+    "ada": "99ΟΙ4690ΩΔ-3ΑΜ",
+    "publishTimestamp": 1750415413097,
+    "submissionTimestamp": 1750415413097,
+    "versionId": "6f83a090-e068-4ee9-b159-6e4db46a7f6f",
+    "status": "PUBLISHED",
+    "url": "https://diavgeia.gov.gr/luminapi/api/decisions/99ΟΙ4690ΩΔ-3ΑΜ",
+    "documentUrl": "https://diavgeia.gov.gr/doc/99ΟΙ4690ΩΔ-3ΑΜ",
+    "documentChecksum": null,
+    "attachments": [],
+    "warnings": null,
+    "correctedVersionId": null
+  }
+}

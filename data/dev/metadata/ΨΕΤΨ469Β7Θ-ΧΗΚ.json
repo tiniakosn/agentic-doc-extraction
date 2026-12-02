@@ -1,0 +1,55 @@
+{
+  "source": "diavgeia",
+  "ada": "ΨΕΤΨ469Β7Θ-ΧΗΚ",
+  "collected_at": "2026-12-02T14:23:30.037635+00:00",
+  "pdf_sha256": "51958fd2064030ebf28e191dd6036b9b3d519871549a3e5f3699909df4abb59e",
+  "pdf_size_bytes": 549609,
+  "page_count": 1,
+  "decision": {
+    "protocolNumber": "52154/2025",
+    "adam": null,
+    "subject": "Σύμβαση Πρόσθετης Απασχόλησης #127966 #790651",
+    "issueDate": 1747785600000,
+    "organizationId": "99206920",
+    "signerIds": [
+      "100061239"
+    ],
+    "unitIds": [
+      "74045"
+    ],
+    "decisionTypeId": "Γ.3.4",
+    "thematicCategoryIds": [
+      "44"
+    ],
+    "extraFieldValues": {
+      "contractType": "Σύμβαση Έργου",
+      "numberOfPeople": 1,
+      "financedProject": null,
+      "person": [
+        {
+          "afm": "",
+          "name": "ΛΑΛΙΩΤΗΣ ΙΩΑΝΝΗΣ"
+        }
+      ],
+      "contractAmount": {
+        "amount": 11099.61,
+        "currency": "EUR"
+      },
+      "duration": "16/06/2025 - 30/11/2025",
+      "relatedDecisions": null,
+      "documentType": "ΠΡΑΞΗ"
+    },
+    "privateData": true,
+    "ada": "ΨΕΤΨ469Β7Θ-ΧΗΚ",
+    "publishTimestamp": 1772018130193,
+    "submissionTimestamp": 1772018130193,
+    "versionId": "be1f3e45-60f4-4f3d-962f-e7fc01db2342",
+    "status": "PUBLISHED",
+    "url": "https://diavgeia.gov.gr/luminapi/api/decisions/ΨΕΤΨ469Β7Θ-ΧΗΚ",
+    "documentUrl": "https://diavgeia.gov.gr/doc/ΨΕΤΨ469Β7Θ-ΧΗΚ",
+    "documentChecksum": null,
+    "attachments": [],
+    "warnings": null,
+    "correctedVersionId": null
+  }
+}

@@ -1,0 +1,789 @@
+{
+  "version": "dev_v2",
+  "protocol": "benchmark_v1/EVALUATION_PROTOCOL.md",
+  "created_at": "2026-12-02T14:26:04.313854+00:00",
+  "sampling": {
+    "seed": 2027,
+    "strata": [
+      {
+        "name": "assignments",
+        "type": "Δ.1",
+        "quota": 6,
+        "from": "2025-01-01",
+        "to": "2025-12-31",
+        "hard": false
+      },
+      {
+        "name": "awards",
+        "type": "Δ.2.2",
+        "quota": 3,
+        "from": "2025-01-01",
+        "to": "2025-12-31",
+        "hard": false
+      },
+      {
+        "name": "tenders",
+        "type": "Δ.2.1",
+        "quota": 3,
+        "from": "2025-01-01",
+        "to": "2025-12-31",
+        "hard": false
+      },
+      {
+        "name": "contracts",
+        "type": "Γ.3.4",
+        "quota": 3,
+        "from": "2025-01-01",
+        "to": "2025-12-31",
+        "hard": false
+      },
+      {
+        "name": "hard",
+        "type": "Δ.1",
+        "quota": 3,
+        "from": "2012-01-01",
+        "to": "2014-12-31",
+        "hard": true
+      }
+    ],
+    "max_pages": 15,
+    "excluded_adas": 100,
+    "excluded_test_organizations": 33,
+    "candidates_seen": 88,
+    "max_per_org": 2,
+    "max_per_result_page": 2
+  },
+  "shortfall": {},
+  "records": [
+    {
+      "ada": "ΨΖΘΒΩΡΥ-02Ε",
+      "stratum": "assignments",
+      "decision_type": "Δ.1",
+      "issue_date": "2025-06-24",
+      "subject": "Επισκευή του ΧΧ0629 οχήματος",
+      "page_count": 1,
+      "sha256": "8d9b8e5961c81b5b7675c39159cb744638492e6d213ef6de23582982316a8b62",
+      "pdf_path": "data/dev/pdf/ΨΖΘΒΩΡΥ-02Ε.pdf",
+      "page1_quality": {
+        "text_chars": 3545,
+        "image_count": 1,
+        "image_coverage": 0.0013,
+        "suspicious_text_ratio": 0.0,
+        "visual_ink_ratio": 0.1313,
+        "greek_letter_ratio": 0.9557,
+        "unassigned_char_count": 0
+      },
+      "split": "dev",
+      "organization_id": "6107"
+    },
+    {
+      "ada": "ΡΨΦΡΩΚ0-Η14",
+      "stratum": "assignments",
+      "decision_type": "Δ.1",
+      "issue_date": "2025-05-15",
+      "subject": "ΑΠΟΦΑΣΗ ΔΗΜΑΡΧΟΥ: ΕΚΤΥΠΩΣΗ ΕΝΗΜΕΡΩΤΙΚΟΥ BANNER  ΣΤΟ ΠΛΑΙΣΙΟ ΣΥΝΔΙΟΡΓΑΝΩΣΗΣ ΤΟΥ ΠΑΝΕΛΛΗΝΙΟΥ ΚΥΠΕΛΛΟΥ FITΝESS CHALLENGE – ΑΡΣΗΣ ΔΡΑΜΙΩΝ ΜΕ ΤΟΝ Α.Σ. «ΤΕΤΡΑΘΛΟΝ ΑΡΙΣΤΟΤΕΛΗΣ»",
+      "page_count": 2,
+      "sha256": "d8b895c43f4c5bbcbcd666decc386fdbc03ace0d013c3ab67e7f71996f4efa1f",
+      "pdf_path": "data/dev/pdf/ΡΨΦΡΩΚ0-Η14.pdf",
+      "page1_quality": {
+        "text_chars": 3028,
+        "image_count": 1,
+        "image_coverage": 0.0178,
+        "suspicious_text_ratio": 0.0,
+        "visual_ink_ratio": 0.1107,
+        "greek_letter_ratio": 0.9207,
+        "unassigned_char_count": 39
+      },
+      "split": "dev",
+      "organization_id": "6204"
+    },
+    {
+      "ada": "Ψ612469Η2Ξ-Ω41",
+      "stratum": "assignments",
+      "decision_type": "Δ.1",
+      "issue_date": "2025-04-04",
+      "subject": "ΕΓΚΡΙΣΗ ΑΝΑΓΟΜΩΣΗΣ ΠΥΡΟΣΒΕΣΤΗΡΩΝ ΚΥ ΜΥΤΙΛΗΝΗΣ",
+      "page_count": 3,
+      "sha256": "deae7a21186f0f5406eb7314a9ff1114968e9b2799d9a929c9e66a9c496fbcfb",
+      "pdf_path": "data/dev/pdf/Ψ612469Η2Ξ-Ω41.pdf",
+      "page1_quality": {
+        "text_chars": 2368,
+        "image_count": 1,
+        "image_coverage": 0.0013,
+        "suspicious_text_ratio": 0.0,
+        "visual_ink_ratio": 0.0744,
+        "greek_letter_ratio": 0.9155,
+        "unassigned_char_count": 0
+      },
+      "split": "dev",
+      "organization_id": "99221499"
+    },
+    {
+      "ada": "ΨΖΧΡΟΕ4Γ-ΗΘ7",
+      "stratum": "assignments",
+      "decision_type": "Δ.1",
+      "issue_date": "2025-04-08",
+      "subject": "Ανάθεση προμήθειας ελαστικών του υπηρεσιακού οχήματος ΚΡΤ 5234",
+      "page_count": 3,
+      "sha256": "295605b240ac0e494b7b408da43d5e9d0a493050b5e3cf8232022fe2aced9cca",
+      "pdf_path": "data/dev/pdf/ΨΖΧΡΟΕ4Γ-ΗΘ7.pdf",
+      "page1_quality": {
+        "text_chars": 1466,
+        "image_count": 0,
+        "image_coverage": 0.0,
+        "suspicious_text_ratio": 0.0,
+        "visual_ink_ratio": 0.0553,
+        "greek_letter_ratio": 0.9002,
+        "unassigned_char_count": 0
+      },
+      "split": "dev",
+      "organization_id": "50949"
+    },
+    {
+      "ada": "Ψ4Ε1465274-3Δ2",
+      "stratum": "assignments",
+      "decision_type": "Δ.1",
+      "issue_date": "2025-01-10",
+      "subject": "Απόφαση Απευθείας Ανάθεσης #2787398 #3738466",
+      "page_count": 1,
+      "sha256": "1afd86d1e73ad820ab647c476239a36132182bd496a01ac586d58f7bebea56af",
+      "pdf_path": "data/dev/pdf/Ψ4Ε1465274-3Δ2.pdf",
+      "page1_quality": {
+        "text_chars": 3550,
+        "image_count": 1,
+        "image_coverage": 0.0386,
+        "suspicious_text_ratio": 0.0,
+        "visual_ink_ratio": 0.1294,
+        "greek_letter_ratio": 0.9317,
+        "unassigned_char_count": 0
+      },
+      "split": "dev",
+      "organization_id": "100018414"
+    },
+    {
+      "ada": "6ΙΡΔΩΡΥ-ΞΜ2",
+      "stratum": "assignments",
+      "decision_type": "Δ.1",
+      "issue_date": "2025-06-27",
+      "subject": "Ανταλλακτικά του ΚΗΗ7647",
+      "page_count": 1,
+      "sha256": "0db791b0f007a8bad8a01a97af59879452dc7fd392c84a18ce54391f42d13141",
+      "pdf_path": "data/dev/pdf/6ΙΡΔΩΡΥ-ΞΜ2.pdf",
+      "page1_quality": {
+        "text_chars": 3498,
+        "image_count": 1,
+        "image_coverage": 0.0013,
+        "suspicious_text_ratio": 0.0,
+        "visual_ink_ratio": 0.1289,
+        "greek_letter_ratio": 0.9544,
+        "unassigned_char_count": 0
+      },
+      "split": "dev",
+      "organization_id": "6107"
+    },
+    {
+      "ada": "ΨΣΨΝ46ΨΧΞ5-Ν7Ξ",
+      "stratum": "awards",
+      "decision_type": "Δ.2.2",
+      "issue_date": "2025-06-17",
+      "subject": "ΚΑΤΑΚΥΡΩΣΗ ΤΟΥ ΕΡΓΟΥ ΤΗΣ ΣΥΝΤΗΡΗΣΗΣ ΥΠΟΔΟΜΩΝ ΚΑΙ ΤΕΧΝΟΛΟΓΙΚΟΥ ΕΞΟΠΛΙΣΜΟΥ DATA CENTER ΕΛ.Γ.Α. ΣΤΗΝ ΕΤΑΙΡΕΙΑ COSMOS BUSINESS SYSTEMS AEBE",
+      "page_count": 2,
+      "sha256": "f66d624fe393fabf3f2ce014908be99258c3efb981916cab53734a2957fd4863",
+      "pdf_path": "data/dev/pdf/ΨΣΨΝ46ΨΧΞ5-Ν7Ξ.pdf",
+      "page1_quality": {
+        "text_chars": 3528,
+        "image_count": 0,
+        "image_coverage": 0.0,
+        "suspicious_text_ratio": 0.0,
+        "visual_ink_ratio": 0.1306,
+        "greek_letter_ratio": 0.9569,
+        "unassigned_char_count": 0
+      },
+      "split": "dev",
+      "organization_id": "99200298"
+    },
+    {
+      "ada": "6ΦΥΕΩΞΒ-Ν71",
+      "stratum": "awards",
+      "decision_type": "Δ.2.2",
+      "issue_date": "2025-01-07",
+      "subject": "Έγκριση 4ου πρακτικού κατακύρωσης του ηλεκτρονικού ανοικτού διαγωνισμού με τίτλο: “Προμήθεια υγρών καυσίμων & ελαιολιπαντικών για τα έτη 2025-2026 για το Δήμο Ορεστιάδας” (αριθ. πρωτ.21223/18.09.2024). (ΚΑΤΑΚΥΡΩΣΗ ΚΑΥΣΙΜΩΝ)",
+      "page_count": 3,
+      "sha256": "96b0d306635638888c14d4e5589d229d25981828c23123eee703210d4a834af2",
+      "pdf_path": "data/dev/pdf/6ΦΥΕΩΞΒ-Ν71.pdf",
+      "page1_quality": {
+        "text_chars": 3113,
+        "image_count": 1,
+        "image_coverage": 0.0058,
+        "suspicious_text_ratio": 0.0,
+        "visual_ink_ratio": 0.1146,
+        "greek_letter_ratio": 0.954,
+        "unassigned_char_count": 0
+      },
+      "split": "dev",
+      "organization_id": "6225"
+    },
+    {
+      "ada": "9ΛΕ746906Ψ-ΙΦΖ",
+      "stratum": "awards",
+      "decision_type": "Δ.2.2",
+      "issue_date": "2025-06-27",
+      "subject": "ΑΝΑΛΩΣΙΜΑ ΥΛΙΚΑ ΧΕΙΡ",
+      "page_count": 6,
+      "sha256": "f1d7e38a7fe035c4c21b29f7db5357e5fb445257752f9fd91cd63ee4e95e4653",
+      "pdf_path": "data/dev/pdf/9ΛΕ746906Ψ-ΙΦΖ.pdf",
+      "page1_quality": {
+        "text_chars": 2803,
+        "image_count": 1,
+        "image_coverage": 0.0028,
+        "suspicious_text_ratio": 0.0,
+        "visual_ink_ratio": 0.0638,
+        "greek_letter_ratio": 0.9361,
+        "unassigned_char_count": 0
+      },
+      "split": "dev",
+      "organization_id": "99222003"
+    },
+    {
+      "ada": "Ψ0ΦΠ46Ψ8ΝΣ-ΨΥΝ",
+      "stratum": "tenders",
+      "decision_type": "Δ.2.1",
+      "issue_date": "2025-06-26",
+      "subject": "ΠΡΟΣΚΛΗΣΗ ΕΚΔΗΛΩΣΗΣ ΕΝΔΙΑΦΕΡΟΝΤΟΣ ΓΙΑ ΠΡΟΜΗΘΕΙΑ ΚΑΙ ΕΓΚΑΤΑΣΤΑΣΗ ΑΛΟΥΜΙΝΟΚΑΤΑΣΚΕΥΩΝ",
+      "page_count": 6,
+      "sha256": "2b41d89b5a6c32e2b35ae72f9f132a1813a57ff0fd64009ea19318ea68c893c6",
+      "pdf_path": "data/dev/pdf/Ψ0ΦΠ46Ψ8ΝΣ-ΨΥΝ.pdf",
+      "page1_quality": {
+        "text_chars": 1455,
+        "image_count": 0,
+        "image_coverage": 0.0,
+        "suspicious_text_ratio": 0.0,
+        "visual_ink_ratio": 0.0658,
+        "greek_letter_ratio": 0.8185,
+        "unassigned_char_count": 0
+      },
+      "split": "dev",
+      "organization_id": "99202030"
+    },
+    {
+      "ada": "Ψ6ΗΜΟΚΩ0-176",
+      "stratum": "tenders",
+      "decision_type": "Δ.2.1",
+      "issue_date": "2025-06-27",
+      "subject": "ΠΡΟΣΚΛΗΣΗ ΥΠΟΒΟΛΗΣ ΠΡΟΣΦΟΡΩΝ",
+      "page_count": 1,
+      "sha256": "ee2f2247e44c84ae115c9c77ead4652956d5af869f190227a5c462893184ab76",
+      "pdf_path": "data/dev/pdf/Ψ6ΗΜΟΚΩ0-176.pdf",
+      "page1_quality": {
+        "text_chars": 4389,
+        "image_count": 0,
+        "image_coverage": 0.0,
+        "suspicious_text_ratio": 0.0,
+        "visual_ink_ratio": 0.1949,
+        "greek_letter_ratio": 0.9288,
+        "unassigned_char_count": 0
+      },
+      "split": "dev",
+      "organization_id": "53362"
+    },
+    {
+      "ada": "99ΟΙ4690ΩΔ-3ΑΜ",
+      "stratum": "tenders",
+      "decision_type": "Δ.2.1",
+      "issue_date": "2025-06-20",
+      "subject": "Δ30/2025 ΔΠΤ ΠΡΟΣΚΛΗΣΗ ΣΕ ΔΙΑΔΙΚΑΣΙΑ ΔΙΑΠΡΑΓΜΑΤΕΥΣΗΣ για την σύναψη σύμβασης για την αναβάθμιση της κάμερας SPECT/CT  Symbia Intevo 6 του οίκου SIEMENS με τη προμήθεια υλικού και λογισμικού (CPV: 72268000-1), για το Π.Γ.Ν. «ΑΤΤΙΚΟΝ»-Γ.Ν.Δ.Α. «Η ΑΓΙΑ ΒΑΡΒΑΡΑ», βάσει των άρθρων 32Α και 32 παρ. 2 εδ.β περ.γγ του Ν.4412/2016, προϋπολογισμού 58.000,00 € μη συμπεριλαμβανομένου του αναλογούντος ΦΠΑ.",
+      "page_count": 13,
+      "sha256": "16a28255b5e1c997546d595feb76b17d801325760fe86f1f13514338dd8da2cb",
+      "pdf_path": "data/dev/pdf/99ΟΙ4690ΩΔ-3ΑΜ.pdf",
+      "page1_quality": {
+        "text_chars": 3236,
+        "image_count": 0,
+        "image_coverage": 0.0,
+        "suspicious_text_ratio": 0.0,
+        "visual_ink_ratio": 0.1077,
+        "greek_letter_ratio": 0.8939,
+        "unassigned_char_count": 0
+      },
+      "split": "dev",
+      "organization_id": "99221986"
+    },
+    {
+      "ada": "ΡΠ6Β469Β7Θ-Ω4Α",
+      "stratum": "contracts",
+      "decision_type": "Γ.3.4",
+      "issue_date": "2025-05-21",
+      "subject": "Σύμβαση Πρόσθετης Απασχόλησης #127974 #790652",
+      "page_count": 1,
+      "sha256": "918147f6c9702f599fb79b630a8e5da442621f77b34533f269a36fb525a35fd4",
+      "pdf_path": "data/dev/pdf/ΡΠ6Β469Β7Θ-Ω4Α.pdf",
+      "page1_quality": {
+        "text_chars": 1713,
+        "image_count": 1,
+        "image_coverage": 0.0295,
+        "suspicious_text_ratio": 0.0,
+        "visual_ink_ratio": 0.0739,
+        "greek_letter_ratio": 0.8996,
+        "unassigned_char_count": 0
+      },
+      "split": "dev",
+      "organization_id": "99206920"
+    },
+    {
+      "ada": "ΨΕΤΨ469Β7Θ-ΧΗΚ",
+      "stratum": "contracts",
+      "decision_type": "Γ.3.4",
+      "issue_date": "2025-05-21",
+      "subject": "Σύμβαση Πρόσθετης Απασχόλησης #127966 #790651",
+      "page_count": 1,
+      "sha256": "51958fd2064030ebf28e191dd6036b9b3d519871549a3e5f3699909df4abb59e",
+      "pdf_path": "data/dev/pdf/ΨΕΤΨ469Β7Θ-ΧΗΚ.pdf",
+      "page1_quality": {
+        "text_chars": 1709,
+        "image_count": 1,
+        "image_coverage": 0.0295,
+        "suspicious_text_ratio": 0.0,
+        "visual_ink_ratio": 0.0736,
+        "greek_letter_ratio": 0.9002,
+        "unassigned_char_count": 0
+      },
+      "split": "dev",
+      "organization_id": "99206920"
+    },
+    {
+      "ada": "Ψ0ΟΚ465274-ΛΦΧ",
+      "stratum": "contracts",
+      "decision_type": "Γ.3.4",
+      "issue_date": "2025-06-12",
+      "subject": "Σύμβαση Έργου #132584 #3923611",
+      "page_count": 1,
+      "sha256": "fc238bfad810663b7eaa23a6ec57116b9feaae2bbfefa4b2573d5d10632e7b42",
+      "pdf_path": "data/dev/pdf/Ψ0ΟΚ465274-ΛΦΧ.pdf",
+      "page1_quality": {
+        "text_chars": 3575,
+        "image_count": 1,
+        "image_coverage": 0.0399,
+        "suspicious_text_ratio": 0.0,
+        "visual_ink_ratio": 0.1052,
+        "greek_letter_ratio": 0.9198,
+        "unassigned_char_count": 0
+      },
+      "split": "dev",
+      "organization_id": "100018414"
+    },
+    {
+      "ada": "ΒΙΡΤΩΗΕ-ΙΨΦ",
+      "stratum": "hard",
+      "decision_type": "Δ.1",
+      "issue_date": "2012-01-29",
+      "subject": "ΑΠΟΦΑΣΗ ΔΗΜΑΡΧΟΥ",
+      "page_count": 1,
+      "sha256": "9d255359cc6af4650d3c016cc58f0734bbaa29edc68b5a571388e511d07da0f6",
+      "pdf_path": "data/dev/pdf/ΒΙΡΤΩΗΕ-ΙΨΦ.pdf",
+      "page1_quality": {
+        "text_chars": 2064,
+        "image_count": 1,
+        "image_coverage": 0.0023,
+        "suspicious_text_ratio": 0.0,
+        "visual_ink_ratio": 0.07,
+        "greek_letter_ratio": 1.0033,
+        "unassigned_char_count": 14
+      },
+      "split": "dev",
+      "organization_id": "6300"
+    },
+    {
+      "ada": "ΒΛ17ΟΛΒ6-Γ36",
+      "stratum": "hard",
+      "decision_type": "Δ.1",
+      "issue_date": "2012-01-29",
+      "subject": "ΕΠΙΤΡΟΠΗ ΣΥΣΤΑΣΗΣ",
+      "page_count": 2,
+      "sha256": "2e0005dd73f9541b8d3090035c60e061dca1aef136a379d4b317318ff6b9ce55",
+      "pdf_path": "data/dev/pdf/ΒΛ17ΟΛΒ6-Γ36.pdf",
+      "page1_quality": {
+        "text_chars": 1310,
+        "image_count": 0,
+        "image_coverage": 0.0,
+        "suspicious_text_ratio": 0.0,
+        "visual_ink_ratio": 0.0407,
+        "greek_letter_ratio": 1.0221,
+        "unassigned_char_count": 18
+      },
+      "split": "dev",
+      "organization_id": "52128"
+    },
+    {
+      "ada": "ΒΙΡΤΩΗΕ-ΟΩΒ",
+      "stratum": "hard",
+      "decision_type": "Δ.1",
+      "issue_date": "2012-03-20",
+      "subject": "ΑΠΟΦΑΣΗ ΔΗΜΑΡΧΟΥ",
+      "page_count": 1,
+      "sha256": "f9f31abc033c17f8c2d1344c8af692b4c40c771608f42ddb60f6edf4adfe481a",
+      "pdf_path": "data/dev/pdf/ΒΙΡΤΩΗΕ-ΟΩΒ.pdf",
+      "page1_quality": {
+        "text_chars": 2327,
+        "image_count": 1,
+        "image_coverage": 0.0023,
+        "suspicious_text_ratio": 0.0,
+        "visual_ink_ratio": 0.0795,
+        "greek_letter_ratio": 0.9971,
+        "unassigned_char_count": 14
+      },
+      "split": "dev",
+      "organization_id": "6300"
+    }
+  ],
+  "rejected": [
+    {
+      "ada": "Ψ8ΟΦ469Η1Γ-ΧΞΨ",
+      "stratum": "assignments",
+      "reason": "test_organization"
+    },
+    {
+      "ada": "ΡΨΡΣ469Η1Γ-ΧΟΙ",
+      "stratum": "assignments",
+      "reason": "test_organization"
+    },
+    {
+      "ada": "ΨΩΣΑ469Η1Γ-9ΣΠ",
+      "stratum": "assignments",
+      "reason": "test_organization"
+    },
+    {
+      "ada": "Ψ8Χ06-ΤΡΓ",
+      "stratum": "assignments",
+      "reason": "test_organization"
+    },
+    {
+      "ada": "9ΝΒΤ469Η1Γ-ΙΣ0",
+      "stratum": "assignments",
+      "reason": "test_organization"
+    },
+    {
+      "ada": "ΡΤ5Υ469Η1Γ-Φ94",
+      "stratum": "assignments",
+      "reason": "test_organization"
+    },
+    {
+      "ada": "9ΙΓ1Ω1Ο-3ΩΗ",
+      "stratum": "awards",
+      "reason": "too_long"
+    },
+    {
+      "ada": "9ΔΘ3469060-ΕΧ8",
+      "stratum": "tenders",
+      "reason": "test_organization"
+    },
+    {
+      "ada": "6ΧΡ4469060-Ρ5Σ",
+      "stratum": "tenders",
+      "reason": "test_organization"
+    },
+    {
+      "ada": "ΒΕΖ3ΟΞ1Α-ΜΚΚ",
+      "stratum": "hard",
+      "reason": "not_hard"
+    },
+    {
+      "ada": "ΒΕΖΘΟΚΩΞ-Ν5Ο",
+      "stratum": "hard",
+      "reason": "not_hard"
+    },
+    {
+      "ada": "ΒΕΖΘΟΚΩΞ-ΡΕΑ",
+      "stratum": "hard",
+      "reason": "not_hard"
+    },
+    {
+      "ada": "ΒΕΖΥΙ-Δ98",
+      "stratum": "hard",
+      "reason": "test_organization"
+    },
+    {
+      "ada": "ΒΕΖ3ΟΞ1Α-ΚΕ2",
+      "stratum": "hard",
+      "reason": "not_hard"
+    },
+    {
+      "ada": "ΒΕΖΘΟΚΩΞ-ΚΡΤ",
+      "stratum": "hard",
+      "reason": "not_hard"
+    },
+    {
+      "ada": "ΒΕΖΘΟΚΩΞ-4ΜΛ",
+      "stratum": "hard",
+      "reason": "not_hard"
+    },
+    {
+      "ada": "ΒΕΖΘΟΚΩΞ-ΠΚΔ",
+      "stratum": "hard",
+      "reason": "not_hard"
+    },
+    {
+      "ada": "ΒΕΖΘΟΚΩΞ-ΧΕΠ",
+      "stratum": "hard",
+      "reason": "not_hard"
+    },
+    {
+      "ada": "ΒΕΖΙ4690ΒΥ-ΒΨ4",
+      "stratum": "hard",
+      "reason": "not_hard"
+    },
+    {
+      "ada": "ΒΕΖ3ΟΞ1Α-ΔΝΚ",
+      "stratum": "hard",
+      "reason": "not_hard"
+    },
+    {
+      "ada": "ΒΕΖΘΟΚΩΞ-8Η5",
+      "stratum": "hard",
+      "reason": "not_hard"
+    },
+    {
+      "ada": "ΒΕΖΘΟΚΩΞ-ΗΜΔ",
+      "stratum": "hard",
+      "reason": "not_hard"
+    },
+    {
+      "ada": "ΒΕΖ3ΟΞ1Α-ΜΚΔ",
+      "stratum": "hard",
+      "reason": "not_hard"
+    },
+    {
+      "ada": "ΒΕΖΘΟΚΩΞ-Κ7Ω",
+      "stratum": "hard",
+      "reason": "not_hard"
+    },
+    {
+      "ada": "ΒΕΖΘΟΚΩΞ-532",
+      "stratum": "hard",
+      "reason": "not_hard"
+    },
+    {
+      "ada": "ΒΕΖΙΩ97-ΩΧ5",
+      "stratum": "hard",
+      "reason": "not_hard"
+    },
+    {
+      "ada": "ΒΕΖΘΟΚΩΞ-ΧΜΗ",
+      "stratum": "hard",
+      "reason": "not_hard"
+    },
+    {
+      "ada": "ΒΕΖΙΟΕΩΜ-Θ9Φ",
+      "stratum": "hard",
+      "reason": "not_hard"
+    },
+    {
+      "ada": "ΒΕΖΘ46907Κ-ΧΘΕ",
+      "stratum": "hard",
+      "reason": "not_hard"
+    },
+    {
+      "ada": "ΒΙΡΤΩΗΕ-9ΕΝ",
+      "stratum": "hard",
+      "reason": "not_hard"
+    },
+    {
+      "ada": "ΒΛΓΛ469Β7Η-5ΜΔ",
+      "stratum": "hard",
+      "reason": "test_organization"
+    },
+    {
+      "ada": "ΒΙΡΤΩΗΕ-9ΚΟ",
+      "stratum": "hard",
+      "reason": "not_hard"
+    },
+    {
+      "ada": "ΒΛΓΦΩΕ2-ΟΒΛ",
+      "stratum": "hard",
+      "reason": "not_hard"
+    },
+    {
+      "ada": "ΒΙΨ0ΟΚΨΠ-ΜΧΔ",
+      "stratum": "hard",
+      "reason": "not_hard"
+    },
+    {
+      "ada": "ΒΙΨΓΟΚ64-69Δ",
+      "stratum": "hard",
+      "reason": "not_hard"
+    },
+    {
+      "ada": "ΒΛΓΦΩΕ2-Χ1Α",
+      "stratum": "hard",
+      "reason": "not_hard"
+    },
+    {
+      "ada": "ΒΙΨ146ΨΖΣ4-Τ50",
+      "stratum": "hard",
+      "reason": "test_organization"
+    },
+    {
+      "ada": "ΒΙΡΤΩΗΕ-36Κ",
+      "stratum": "hard",
+      "reason": "not_hard"
+    },
+    {
+      "ada": "ΒΙΨ4ΟΚ18-ΗΙΘ",
+      "stratum": "hard",
+      "reason": "not_hard"
+    },
+    {
+      "ada": "ΒΙΨ146ΨΖΣ4-ΡΤΝ",
+      "stratum": "hard",
+      "reason": "test_organization"
+    },
+    {
+      "ada": "ΒΛΓ2Ω9Υ-Λ1Π",
+      "stratum": "hard",
+      "reason": "not_hard"
+    },
+    {
+      "ada": "ΒΙΨ146ΨΖΣ4-3ΜΘ",
+      "stratum": "hard",
+      "reason": "test_organization"
+    },
+    {
+      "ada": "ΒΙΨ146906Ι-Β0Ζ",
+      "stratum": "hard",
+      "reason": "not_hard"
+    },
+    {
+      "ada": "ΒΛΓ1ΟΚΕΒ-3ΙΒ",
+      "stratum": "hard",
+      "reason": "not_hard"
+    },
+    {
+      "ada": "ΒΛΓΞ469Β7Η-Β5Ω",
+      "stratum": "hard",
+      "reason": "test_organization"
+    },
+    {
+      "ada": "ΒΛΓΓΟΚΠ7-Τ37",
+      "stratum": "hard",
+      "reason": "not_hard"
+    },
+    {
+      "ada": "ΒΛΓΚ469Β7Η-ΚΩΙ",
+      "stratum": "hard",
+      "reason": "test_organization"
+    },
+    {
+      "ada": "ΒΛΓΥ7Λ9-ΣΘΛ",
+      "stratum": "hard",
+      "reason": "too_long"
+    },
+    {
+      "ada": "ΒΛΛ5ΟΞΥΧ-Δ6Υ",
+      "stratum": "hard",
+      "reason": "not_hard"
+    },
+    {
+      "ada": "ΒΛ17ΟΡ1Π-Κ3Θ",
+      "stratum": "hard",
+      "reason": "test_organization"
+    },
+    {
+      "ada": "ΒΛ1ΠΩΕ2-ΒΡΧ",
+      "stratum": "hard",
+      "reason": "not_hard"
+    },
+    {
+      "ada": "ΒΛΛΑΩ9Χ-ΑΒΙ",
+      "stratum": "hard",
+      "reason": "not_hard"
+    },
+    {
+      "ada": "ΒΛΛΜΟΚΨΠ-7ΞΒ",
+      "stratum": "hard",
+      "reason": "not_hard"
+    },
+    {
+      "ada": "ΒΛΛ5ΟΞΥΧ-ΔΓΟ",
+      "stratum": "hard",
+      "reason": "not_hard"
+    },
+    {
+      "ada": "ΒΛΞΧΩ11-Φ84",
+      "stratum": "hard",
+      "reason": "not_hard"
+    },
+    {
+      "ada": "ΒΛΛΑΟΚΩΖ-3ΨΓ",
+      "stratum": "hard",
+      "reason": "not_hard"
+    },
+    {
+      "ada": "ΒΛΛ57Λ1-7ΑΛ",
+      "stratum": "hard",
+      "reason": "not_hard"
+    },
+    {
+      "ada": "ΒΛΛ5ΟΚΖΡ-ΞΘ0",
+      "stratum": "hard",
+      "reason": "not_hard"
+    },
+    {
+      "ada": "ΒΛΛΑΩ9Χ-7ΓΡ",
+      "stratum": "hard",
+      "reason": "not_hard"
+    },
+    {
+      "ada": "ΒΛ1ΠΩΕ2-ΘΑΧ",
+      "stratum": "hard",
+      "reason": "not_hard"
+    },
+    {
+      "ada": "ΒΛΛ3Ω9Χ-ΛΞΙ",
+      "stratum": "hard",
+      "reason": "not_hard"
+    },
+    {
+      "ada": "ΒΛΛΜΟΚΨΠ-0ΓΠ",
+      "stratum": "hard",
+      "reason": "not_hard"
+    },
+    {
+      "ada": "ΒΛ1448Η-ΥΧ0",
+      "stratum": "hard",
+      "reason": "not_hard"
+    },
+    {
+      "ada": "ΒΛ174691ΩΔ-2ΚΗ",
+      "stratum": "hard",
+      "reason": "not_hard"
+    },
+    {
+      "ada": "ΒΛΛ5ΟΞΥΧ-0ΗΨ",
+      "stratum": "hard",
+      "reason": "not_hard"
+    },
+    {
+      "ada": "ΒΛ19ΩΗΜ-97Ω",
+      "stratum": "hard",
+      "reason": "not_hard"
+    },
+    {
+      "ada": "ΒΛΛΑΩ9Χ-3ΨΓ",
+      "stratum": "hard",
+      "reason": "not_hard"
+    },
+    {
+      "ada": "ΒΙΡ546904Τ-Τ96",
+      "stratum": "hard",
+      "reason": "not_hard"
+    },
+    {
+      "ada": "ΒΙΡ5ΟΛΘΧ-7ΟΧ",
+      "stratum": "hard",
+      "reason": "not_hard"
+    },
+    {
+      "ada": "ΒΙΡΤΩΗΕ-ΝΕΜ",
+      "stratum": "hard",
+      "reason": "not_hard"
+    }
+  ]
+}

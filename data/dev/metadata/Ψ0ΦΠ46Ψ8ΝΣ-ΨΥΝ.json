@@ -1,0 +1,54 @@
+{
+  "source": "diavgeia",
+  "ada": "Ψ0ΦΠ46Ψ8ΝΣ-ΨΥΝ",
+  "collected_at": "2026-12-02T14:23:18.066274+00:00",
+  "pdf_sha256": "2b41d89b5a6c32e2b35ae72f9f132a1813a57ff0fd64009ea19318ea68c893c6",
+  "pdf_size_bytes": 425203,
+  "page_count": 6,
+  "decision": {
+    "protocolNumber": "ΕΕ763/26-6-25",
+    "adam": null,
+    "subject": "ΠΡΟΣΚΛΗΣΗ ΕΚΔΗΛΩΣΗΣ ΕΝΔΙΑΦΕΡΟΝΤΟΣ ΓΙΑ ΠΡΟΜΗΘΕΙΑ ΚΑΙ ΕΓΚΑΤΑΣΤΑΣΗ ΑΛΟΥΜΙΝΟΚΑΤΑΣΚΕΥΩΝ",
+    "issueDate": 1750896000000,
+    "organizationId": "99202030",
+    "signerIds": [
+      "100095365"
+    ],
+    "unitIds": [
+      "86275"
+    ],
+    "decisionTypeId": "Δ.2.1",
+    "thematicCategoryIds": [
+      "20"
+    ],
+    "extraFieldValues": {
+      "cpv": [
+        "14720000-4"
+      ],
+      "contestProgressType": "Κλειστός",
+      "manifestSelectionCriterion": "Συμφερότερη από οικονομικής άποψης",
+      "manifestContractType": "Προμήθειες",
+      "orgBudgetCode": null,
+      "estimatedAmount": {
+        "currency": "EUR"
+      },
+      "textRelatedADA": null,
+      "relatedDecisions": [],
+      "documentType": "ΠΡΑΞΗ",
+      "adam": null,
+      "decisionDocumentHash": null
+    },
+    "privateData": false,
+    "ada": "Ψ0ΦΠ46Ψ8ΝΣ-ΨΥΝ",
+    "publishTimestamp": 1751009106820,
+    "submissionTimestamp": 1751009106820,
+    "versionId": "e14df7c7-1111-42f6-bc48-0d301abed72d",
+    "status": "PUBLISHED",
+    "url": "https://diavgeia.gov.gr/luminapi/api/decisions/Ψ0ΦΠ46Ψ8ΝΣ-ΨΥΝ",
+    "documentUrl": "https://diavgeia.gov.gr/doc/Ψ0ΦΠ46Ψ8ΝΣ-ΨΥΝ",
+    "documentChecksum": null,
+    "attachments": [],
+    "warnings": null,
+    "correctedVersionId": null
+  }
+}

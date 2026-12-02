@@ -1,0 +1,60 @@
+{
+  "source": "diavgeia",
+  "ada": "ΨΖΘΒΩΡΥ-02Ε",
+  "collected_at": "2026-12-02T14:22:42.098001+00:00",
+  "pdf_sha256": "8d9b8e5961c81b5b7675c39159cb744638492e6d213ef6de23582982316a8b62",
+  "pdf_size_bytes": 197004,
+  "page_count": 1,
+  "decision": {
+    "protocolNumber": "6",
+    "adam": null,
+    "subject": "Επισκευή του ΧΧ0629 οχήματος",
+    "issueDate": 1750723200000,
+    "organizationId": "6107",
+    "signerIds": [
+      "100083663"
+    ],
+    "unitIds": [
+      "88025"
+    ],
+    "decisionTypeId": "Δ.1",
+    "thematicCategoryIds": [
+      "24"
+    ],
+    "extraFieldValues": {
+      "person": [
+        {
+          "afm": "112986057",
+          "name": "ΤΣΟΥΚΑΛΑΣ,,ΧΟΡΕΝ,ΠΑΝΑΓΙΩΤΗΣ",
+          "enterName": false,
+          "afmType": "EL"
+        }
+      ],
+      "awardAmount": {
+        "amount": 644.8,
+        "currency": "EUR"
+      },
+      "assignmentType": "Υπηρεσίες",
+      "cpv": [
+        "50112110-7"
+      ],
+      "textRelatedADA": null,
+      "relatedDecisions": [],
+      "documentType": "ΠΡΑΞΗ",
+      "adam": null,
+      "decisionDocumentHash": null
+    },
+    "privateData": false,
+    "ada": "ΨΖΘΒΩΡΥ-02Ε",
+    "publishTimestamp": 1750760310767,
+    "submissionTimestamp": 1754305324598,
+    "versionId": "99fc26f6-7247-4faa-a2c4-c9d1e8f058a1",
+    "status": "PUBLISHED",
+    "url": "https://diavgeia.gov.gr/luminapi/api/decisions/ΨΖΘΒΩΡΥ-02Ε",
+    "documentUrl": "https://diavgeia.gov.gr/doc/ΨΖΘΒΩΡΥ-02Ε",
+    "documentChecksum": null,
+    "attachments": [],
+    "warnings": null,
+    "correctedVersionId": "6ed86ebe-d102-421e-821c-57d631b05b52"
+  }
+}

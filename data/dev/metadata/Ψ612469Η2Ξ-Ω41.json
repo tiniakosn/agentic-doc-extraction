@@ -1,0 +1,50 @@
+{
+  "source": "diavgeia",
+  "ada": "Ψ612469Η2Ξ-Ω41",
+  "collected_at": "2026-12-02T14:22:49.232418+00:00",
+  "pdf_sha256": "deae7a21186f0f5406eb7314a9ff1114968e9b2799d9a929c9e66a9c496fbcfb",
+  "pdf_size_bytes": 614783,
+  "page_count": 3,
+  "decision": {
+    "protocolNumber": "21730",
+    "adam": null,
+    "subject": "ΕΓΚΡΙΣΗ ΑΝΑΓΟΜΩΣΗΣ ΠΥΡΟΣΒΕΣΤΗΡΩΝ ΚΥ ΜΥΤΙΛΗΝΗΣ",
+    "issueDate": 1743724800000,
+    "organizationId": "99221499",
+    "signerIds": [
+      "100051084"
+    ],
+    "unitIds": [
+      "73145"
+    ],
+    "decisionTypeId": "Δ.1",
+    "thematicCategoryIds": [
+      "10007"
+    ],
+    "extraFieldValues": {
+      "person": [],
+      "awardAmount": {
+        "currency": "EUR"
+      },
+      "assignmentType": "Υπηρεσίες",
+      "cpv": null,
+      "textRelatedADA": null,
+      "relatedDecisions": [],
+      "documentType": "ΠΡΑΞΗ",
+      "adam": null,
+      "decisionDocumentHash": null
+    },
+    "privateData": false,
+    "ada": "Ψ612469Η2Ξ-Ω41",
+    "publishTimestamp": 1744093525026,
+    "submissionTimestamp": 1753948748479,
+    "versionId": "908d52c6-6ce2-4fb0-82ba-377762feae5a",
+    "status": "PUBLISHED",
+    "url": "https://diavgeia.gov.gr/luminapi/api/decisions/Ψ612469Η2Ξ-Ω41",
+    "documentUrl": "https://diavgeia.gov.gr/doc/Ψ612469Η2Ξ-Ω41",
+    "documentChecksum": null,
+    "attachments": [],
+    "warnings": null,
+    "correctedVersionId": "924a0e62-f0f9-43bb-bc82-48bb09ed5ce2"
+  }
+}

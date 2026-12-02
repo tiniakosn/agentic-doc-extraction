@@ -1,0 +1,69 @@
+{
+  "source": "diavgeia",
+  "ada": "6ΦΥΕΩΞΒ-Ν71",
+  "collected_at": "2026-12-02T14:23:05.929427+00:00",
+  "pdf_sha256": "96b0d306635638888c14d4e5589d229d25981828c23123eee703210d4a834af2",
+  "pdf_size_bytes": 324233,
+  "page_count": 3,
+  "decision": {
+    "protocolNumber": "3/2025",
+    "adam": null,
+    "subject": "Έγκριση 4ου πρακτικού κατακύρωσης του ηλεκτρονικού ανοικτού διαγωνισμού με τίτλο: “Προμήθεια υγρών καυσίμων & ελαιολιπαντικών για τα έτη 2025-2026 για το Δήμο Ορεστιάδας” (αριθ. πρωτ.21223/18.09.2024). (ΚΑΤΑΚΥΡΩΣΗ ΚΑΥΣΙΜΩΝ)",
+    "issueDate": 1736208000000,
+    "organizationId": "6225",
+    "signerIds": [
+      "100084344"
+    ],
+    "unitIds": [
+      "100086151"
+    ],
+    "decisionTypeId": "Δ.2.2",
+    "thematicCategoryIds": [
+      "20"
+    ],
+    "extraFieldValues": {
+      "person": [
+        {
+          "afm": "068152245",
+          "name": "ΚΑΝΙΔΗΣ,,ΘΕΟΔΩΡΟΣ,ΕΥΑΓΓΕΛΟΣ",
+          "afmType": "EL",
+          "enterName": false
+        }
+      ],
+      "awardAmount": {
+        "amount": 2947564.32,
+        "currency": "EUR"
+      },
+      "textRelatedADA": "6ΤΑΞΩΞΒ-Η9Β",
+      "relatedDecisions": [
+        {
+          "relatedDecisionsADA": "ΡΕΨΒΩΞΒ-86Ο"
+        },
+        {
+          "relatedDecisionsADA": "ΡΞ7ΥΩΞΒ-ΕΕΛ"
+        },
+        {
+          "relatedDecisionsADA": "ΡΠΟΝΩΞΒ-ΛΜΘ"
+        },
+        {
+          "relatedDecisionsADA": "9ΝΞΙΩΞΒ-ΛΟ5"
+        }
+      ],
+      "documentType": "ΠΡΑΞΗ",
+      "adam": null,
+      "decisionDocumentHash": null
+    },
+    "privateData": false,
+    "ada": "6ΦΥΕΩΞΒ-Ν71",
+    "publishTimestamp": 1740492914225,
+    "submissionTimestamp": 1754480820692,
+    "versionId": "591d9036-e1a4-44da-bc18-bc00bc72a288",
+    "status": "PUBLISHED",
+    "url": "https://diavgeia.gov.gr/luminapi/api/decisions/6ΦΥΕΩΞΒ-Ν71",
+    "documentUrl": "https://diavgeia.gov.gr/doc/6ΦΥΕΩΞΒ-Ν71",
+    "documentChecksum": null,
+    "attachments": [],
+    "warnings": null,
+    "correctedVersionId": null
+  }
+}
