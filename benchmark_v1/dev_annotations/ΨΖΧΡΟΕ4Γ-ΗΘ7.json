@@ -1,0 +1,22 @@
+{
+  "schema_version": "1.0",
+  "annotation_id": "ΨΖΧΡΟΕ4Γ-ΗΘ7_dev_v1",
+  "document": {
+    "document_id": "ΨΖΧΡΟΕ4Γ-ΗΘ7",
+    "pdf_path": "data/dev/pdf/ΨΖΧΡΟΕ4Γ-ΗΘ7.pdf",
+    "sha256": "295605b240ac0e494b7b408da43d5e9d0a493050b5e3cf8232022fe2aced9cca",
+    "page_count": 3,
+    "split": "dev"
+  },
+  "scope": "document",
+  "page_number": null,
+  "fields": {
+    "document_type": {"status": "present", "value": "award_decision", "evidence": [{"page": 2, "text": "2. Αναθέτει στην ΠΙΤΣΑ ΦΩΤΕΙΝΗ, 8ο χλμ. Π.Ε.Ο., ΑΦΜ 047383071", "source_kind": "digital"}], "notes": "ΟΡΘΗ ΕΠΑΝΑΛΗΨΗ"},
+    "issuing_authority": {"status": "present", "value": "Διοικητικό Συμβούλιο της ΔΕΥΑ Κορίνθου", "evidence": [{"page": 2, "text": "Το Διοικητικό Συμβούλιο της ΔΕΥΑ", "source_kind": "digital"}], "notes": "Απόφαση οργάνου → το όργανο. Lenient: ΔΕΥΑ-ΚΟΡ / ΔΗΜΟΤΙΚΗ ΕΠΙΧΕΙΡΗΣΗ ΥΔΡΕΥΣΗΣ-ΑΠΟΧΕΤΕΥΣΗΣ ΚΟΡΙΝΘΟΥ"},
+    "recipient": {"status": "not_present", "value": null, "evidence": [], "notes": ""},
+    "contractor": {"status": "present", "value": "ΠΙΤΣΑ ΦΩΤΕΙΝΗ", "evidence": [{"page": 2, "text": "2. Αναθέτει στην ΠΙΤΣΑ ΦΩΤΕΙΝΗ, 8ο χλμ. Π.Ε.Ο., ΑΦΜ 047383071", "source_kind": "digital"}], "notes": ""},
+    "contractor_tax_id": {"status": "present", "value": "047383071", "evidence": [{"page": 2, "text": "ΑΦΜ 047383071", "source_kind": "digital"}], "notes": "Distractor: 090077190 = ΑΦΜ της ΔΕΥΑ (σελ. 1)"}
+  },
+  "financial_observations": [],
+  "review": {"status": "verified", "reviewer": "N. Tiniakos", "reviewed_at": "2026-12-02", "notes": "Προσχέδιο με βοήθεια LLM· ελέγχθηκε πεδίο-πεδίο απέναντι στο PDF από τον annotator. Corrections: 0"}
+}

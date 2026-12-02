@@ -1,0 +1,22 @@
+{
+  "schema_version": "1.0",
+  "annotation_id": "ΨΖΘΒΩΡΥ-02Ε_dev_v1",
+  "document": {
+    "document_id": "ΨΖΘΒΩΡΥ-02Ε",
+    "pdf_path": "data/dev/pdf/ΨΖΘΒΩΡΥ-02Ε.pdf",
+    "sha256": "8d9b8e5961c81b5b7675c39159cb744638492e6d213ef6de23582982316a8b62",
+    "page_count": 1,
+    "split": "dev"
+  },
+  "scope": "document",
+  "page_number": null,
+  "fields": {
+    "document_type": {"status": "present", "value": "award_decision", "evidence": [{"page": 1, "text": "Αναθέτει στο συνεργείο : «ΤΣΟΥΚΑΛΑΣ ΠΑΝ.ΧΟΡΕΝ », ΑΦΜ11286057", "source_kind": "digital"}], "notes": ""},
+    "issuing_authority": {"status": "present", "value": "Ειδική Επιτροπή", "evidence": [{"page": 1, "text": "Η Ειδική Επιτροπή", "source_kind": "digital"}], "notes": "Ειδική Επιτροπή της ΥΑ 3373/390/1975 του Δήμου Ηλιούπολης. Lenient: ΔΗΜΟΣ ΗΛΙΟΥΠΟΛΗΣ. Δίδυμο με 6ΙΡΔΩΡΥ-ΞΜ2"},
+    "recipient": {"status": "not_present", "value": null, "evidence": [], "notes": ""},
+    "contractor": {"status": "present", "value": "ΤΣΟΥΚΑΛΑΣ ΠΑΝ.ΧΟΡΕΝ", "evidence": [{"page": 1, "text": "Αναθέτει στο συνεργείο : «ΤΣΟΥΚΑΛΑΣ ΠΑΝ.ΧΟΡΕΝ », ΑΦΜ11286057", "source_kind": "digital"}], "notes": ""},
+    "contractor_tax_id": {"status": "present", "value": "11286057", "evidence": [{"page": 1, "text": "ΑΦΜ11286057", "source_kind": "digital"}], "notes": "ΜΟΝΟ 8 ψηφία στο έγγραφο· αποτυγχάνει Mod-11 και με μηδενικό μπροστά. Καταγράφεται όπως γράφεται"}
+  },
+  "financial_observations": [],
+  "review": {"status": "verified", "reviewer": "N. Tiniakos", "reviewed_at": "2026-12-02", "notes": "Προσχέδιο με βοήθεια LLM· ελέγχθηκε πεδίο-πεδίο απέναντι στο PDF από τον annotator. Corrections: 0"}
+}

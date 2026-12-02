@@ -1,0 +1,22 @@
+{
+  "schema_version": "1.0",
+  "annotation_id": "ΨΣΨΝ46ΨΧΞ5-Ν7Ξ_dev_v1",
+  "document": {
+    "document_id": "ΨΣΨΝ46ΨΧΞ5-Ν7Ξ",
+    "pdf_path": "data/dev/pdf/ΨΣΨΝ46ΨΧΞ5-Ν7Ξ.pdf",
+    "sha256": "f66d624fe393fabf3f2ce014908be99258c3efb981916cab53734a2957fd4863",
+    "page_count": 2,
+    "split": "dev"
+  },
+  "scope": "document",
+  "page_number": null,
+  "fields": {
+    "document_type": {"status": "present", "value": "award_decision", "evidence": [{"page": 2, "text": "εγκρίνει την κατακύρωση του αποτελέσματος", "source_kind": "digital"}], "notes": ""},
+    "issuing_authority": {"status": "present", "value": "ΔΙΟΙΚΗΤΙΚΟ ΣΥΜΒΟΥΛΙΟ ΤΟΥ ΕΛ.Γ.Α.", "evidence": [{"page": 1, "text": "ΤΟ ΔΙΟΙΚΗΤΙΚΟ ΣΥΜΒΟΥΛΙΟ ΤΟΥ ΕΛ.Γ.Α.", "source_kind": "digital"}], "notes": "Απόφαση οργάνου → το όργανο. Lenient: ΟΡΓΑΝΙΣΜΟΣ ΕΛΛΗΝΙΚΩΝ ΓΕΩΡΓΙΚΩΝ ΑΣΦΑΛΙΣΕΩΝ. Distractor: Τριμελής Επιτροπή Προμηθειών"},
+    "recipient": {"status": "not_present", "value": null, "evidence": [], "notes": ""},
+    "contractor": {"status": "present", "value": "COSMOS BUSINESS SYSTEMS AEΒΕ", "evidence": [{"page": 2, "text": "BUSINESS SYSTEMS AEΒΕ»", "source_kind": "digital"}], "notes": "Στο «AEΒΕ» τα A,E είναι λατινικά και τα Β,Ε ελληνικά. Lenient: COSMOS BUSINESS SYSTEMS"},
+    "contractor_tax_id": {"status": "not_present", "value": null, "evidence": [], "notes": ""}
+  },
+  "financial_observations": [],
+  "review": {"status": "verified", "reviewer": "N. Tiniakos", "reviewed_at": "2026-12-02", "notes": "Προσχέδιο με βοήθεια LLM· ελέγχθηκε πεδίο-πεδίο απέναντι στο PDF από τον annotator. Corrections: 0"}
+}

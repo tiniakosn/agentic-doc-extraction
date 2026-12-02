@@ -1,0 +1,22 @@
+{
+  "schema_version": "1.0",
+  "annotation_id": "Ψ612469Η2Ξ-Ω41_dev_v1",
+  "document": {
+    "document_id": "Ψ612469Η2Ξ-Ω41",
+    "pdf_path": "data/dev/pdf/Ψ612469Η2Ξ-Ω41.pdf",
+    "sha256": "deae7a21186f0f5406eb7314a9ff1114968e9b2799d9a929c9e66a9c496fbcfb",
+    "page_count": 3,
+    "split": "dev"
+  },
+  "scope": "document",
+  "page_number": null,
+  "fields": {
+    "document_type": {"status": "present", "value": "award_decision", "evidence": [{"page": 2, "text": "2. Την ανάθεση των παραπάνω εργασιών στην εταιρεία:", "source_kind": "digital"}], "notes": "Θέμα «Έγκριση Συντήρησης» αλλά περιέχει ρητή ανάθεση. ΟΡΘΗ ΕΠΑΝΑΛΗΨΗ"},
+    "issuing_authority": {"status": "present", "value": "ΔΙΟΙΚΗΤΗΣ ΤΗΣ 2ης Υ.ΠΕ. ΠΕΙΡΑΙΩΣ ΚΑΙ ΑΙΓΑΙΟΥ", "evidence": [{"page": 1, "text": "Ο ΔΙΟΙΚΗΤΗΣ ΤΗΣ 2ης Υ.ΠΕ. ΠΕΙΡΑΙΩΣ ΚΑΙ ΑΙΓΑΙΟΥ", "source_kind": "digital"}], "notes": "Μονομελές όργανο. Lenient: 2η Υ.ΠΕ. Πειραιώς και Αιγαίου. Distractor: Δ/ΝΣΗ ΕΝΙΑΙΑΣ ΤΕΧΝΙΚΗΣ ΥΠΗΡΕΣΙΑΣ"},
+    "recipient": {"status": "uncertain", "value": null, "evidence": [{"page": 3, "text": "Αποδέκτες:", "source_kind": "digital"}], "notes": "Πολλαπλοί αποδέκτες: ΚΥ Μυτιλήνης, ΑΦΟΙ Παλαιολόγου ΑΒΕΕ"},
+    "contractor": {"status": "present", "value": "ΑΦΟΙ ΠΑΛΑΙΟΛΟΓΟΥ ΑΒΕΕ", "evidence": [{"page": 2, "text": "ΑΦΟΙ ΠΑΛΑΙΟΛΟΓΟΥ ΑΒΕΕ", "source_kind": "digital"}], "notes": ""},
+    "contractor_tax_id": {"status": "present", "value": "094310782", "evidence": [{"page": 2, "text": "ΑΦΜ: 094310782", "source_kind": "digital"}], "notes": "Distractor: 998998311 = ΑΦΜ της 2ης ΥΠΕ (στοιχεία τιμολόγησης)"}
+  },
+  "financial_observations": [],
+  "review": {"status": "verified", "reviewer": "N. Tiniakos", "reviewed_at": "2026-12-02", "notes": "Προσχέδιο με βοήθεια LLM· ελέγχθηκε πεδίο-πεδίο απέναντι στο PDF από τον annotator. Corrections: 0"}
+}

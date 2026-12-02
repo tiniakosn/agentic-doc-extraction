@@ -1,0 +1,22 @@
+{
+  "schema_version": "1.0",
+  "annotation_id": "ΨΕΤΨ469Β7Θ-ΧΗΚ_dev_v1",
+  "document": {
+    "document_id": "ΨΕΤΨ469Β7Θ-ΧΗΚ",
+    "pdf_path": "data/dev/pdf/ΨΕΤΨ469Β7Θ-ΧΗΚ.pdf",
+    "sha256": "51958fd2064030ebf28e191dd6036b9b3d519871549a3e5f3699909df4abb59e",
+    "page_count": 1,
+    "split": "dev"
+  },
+  "scope": "document",
+  "page_number": null,
+  "fields": {
+    "document_type": {"status": "present", "value": "administrative_decision", "evidence": [{"page": 1, "text": "Την τροποποίηση της υπ. αρίθμ. 127966 σύμβασης πρόσθετης απασχόλησης", "source_kind": "digital"}], "notes": "Τροποποίηση σύμβασης. Η Διαύγεια το κατατάσσει ως «Σύμβαση» (metadata mismatch)"},
+    "issuing_authority": {"status": "present", "value": "Επιτροπή Ερευνών του Ειδικού Λογαριασμού Κονδυλίων Έρευνας Π.Π.", "evidence": [{"page": 1, "text": "Η Επιτροπή Ερευνών του Ειδικού Λογαριασμού Κονδυλίων Έρευνας Π.Π.", "source_kind": "digital"}], "notes": "Lenient: ΕΛΚΕ Πανεπιστημίου Πατρών"},
+    "recipient": {"status": "not_present", "value": null, "evidence": [], "notes": ""},
+    "contractor": {"status": "present", "value": "ΛΑΛΙΩΤΗΣ ΣΠΥ. ΙΩΑΝΝΗΣ", "evidence": [{"page": 1, "text": "ΛΑΛΙΩΤΗΣ ΣΠΥ. ΙΩΑΝΝΗΣ", "source_kind": "digital"}], "notes": "Distractor: ΓΙΑΝΝΑΚΟΠΟΥΛΟΣ ΑΝΤ. ΝΙΚΟΛΑΟΣ (Επιστημονικά Υπεύθυνος)"},
+    "contractor_tax_id": {"status": "not_present", "value": null, "evidence": [], "notes": "Distractor: 998219694 = ΑΦΜ του ΕΛΚΕ"}
+  },
+  "financial_observations": [],
+  "review": {"status": "verified", "reviewer": "N. Tiniakos", "reviewed_at": "2026-12-02", "notes": "Προσχέδιο με βοήθεια LLM· ελέγχθηκε πεδίο-πεδίο απέναντι στο PDF από τον annotator. Corrections: 0"}
+}
