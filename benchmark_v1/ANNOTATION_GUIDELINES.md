@@ -98,3 +98,7 @@ The above observations came from supplied extracted-text review material, not an
 - Συμβάσεις εργασίας/έργου με φυσικό πρόσωπο (π.χ. ΙΔΟΧ, αποφάσεις ΕΛΚΕ): ο «Συμβαλλόμενος»/αντισυμβαλλόμενος = contractor. Ο «Επιστημονικά Υπεύθυνος» είναι distractor.
 - Το ίδιο το κείμενο σύμβασης ή η περίληψή της (και παράτασης) → `contract`. Απόφαση που εγκρίνει τροποποίηση/παράταση σύμβασης → `administrative_decision`.
 - Τυποποιημένες προκηρύξεις TED/eForms → `tender_notice`. issuing_authority = ο «Αγοραστής» (Επίσημη ονομασία). Η ΕΑΑΔΗΣΥ και το Publications Office είναι distractors.
+
+- ΑΦΜ αναδόχου χωρίς όνομα → contractor_tax_id `present`, contractor `not_present`.
+- Χειρόγραφες σημειώσεις πάνω σε σκαναρισμένα έγγραφα δεν αλλάζουν τον τύπο ούτε τα πεδία.
+- 9ψήφιοι κωδικοί υλικών/ΑΔΑΜ/ΚΑΕ = distractors για contractor_tax_id, ακόμα κι αν περνούν τον έλεγχο Mod-11.

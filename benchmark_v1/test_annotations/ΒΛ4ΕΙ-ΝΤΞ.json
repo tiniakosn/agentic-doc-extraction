@@ -11,44 +11,14 @@
   "scope": "document",
   "page_number": null,
   "fields": {
-    "document_type": {
-      "status": "uncertain",
-      "value": null,
-      "evidence": [],
-      "notes": "TODO"
-    },
-    "issuing_authority": {
-      "status": "uncertain",
-      "value": null,
-      "evidence": [],
-      "notes": "TODO"
-    },
-    "recipient": {
-      "status": "uncertain",
-      "value": null,
-      "evidence": [],
-      "notes": "TODO"
-    },
-    "contractor": {
-      "status": "uncertain",
-      "value": null,
-      "evidence": [],
-      "notes": "TODO"
-    },
-    "contractor_tax_id": {
-      "status": "uncertain",
-      "value": null,
-      "evidence": [],
-      "notes": "TODO"
-    }
+    "document_type": {"status": "present", "value": "administrative_decision", "evidence": [{"page": 1, "text": "ΣΥΓΚΡΟΤΟΥΜΕ ΕΠΙΤΡΟΠΗ", "source_kind": "visual"}], "notes": "Διαταγή συγκρότησης επιτροπής, όχι ανάθεση. Text layer χαλασμένο"},
+    "issuing_authority": {"status": "present", "value": "Δ/ΝΣΗ ΕΓΚΛΗΜ/ΚΩΝ ΕΡΕΥΝΩΝ", "evidence": [{"page": 1, "text": "Δ/ΝΣΗ ΕΓΚΛΗΜ/ΚΩΝ ΕΡΕΥΝΩΝ", "source_kind": "visual"}], "notes": "Υπογράφει ο Διευθυντής. Lenient: Διεύθυνση Εγκληματολογικών Ερευνών / ΑΡΧΗΓΕΙΟ ΕΛΛΗΝΙΚΗΣ ΑΣΤΥΝΟΜΙΑΣ"},
+    "recipient": {"status": "not_present", "value": null, "evidence": [], "notes": "Μόνο ΚΟΙΝΟΠΟΙΕΙΤΑΙ: ΜΕΛΗ ΕΠΙΤΡΟΠΗΣ (κοινοποίηση ≠ recipient)"},
+    "contractor": {"status": "not_present", "value": null, "evidence": [], "notes": "Τα μέλη της επιτροπής είναι distractors· ο «προμηθευτής» αναφέρεται γενικά"},
+    "contractor_tax_id": {"status": "not_present", "value": null, "evidence": [], "notes": ""}
   },
   "financial_observations": [],
-  "review": {
-    "status": "pending",
-    "reviewer": null,
-    "reviewed_at": null,
-    "notes": ""
-  },
+  "review": {"status": "verified", "reviewer": "N. Tiniakos", "reviewed_at": "2026-11-30", "notes": "none"},
   "annotation_hints": {
     "stratum": "hard",
     "diavgeia_type": "Δ.1",

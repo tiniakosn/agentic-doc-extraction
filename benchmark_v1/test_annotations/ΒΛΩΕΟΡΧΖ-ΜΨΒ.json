@@ -11,44 +11,14 @@
   "scope": "document",
   "page_number": null,
   "fields": {
-    "document_type": {
-      "status": "uncertain",
-      "value": null,
-      "evidence": [],
-      "notes": "TODO"
-    },
-    "issuing_authority": {
-      "status": "uncertain",
-      "value": null,
-      "evidence": [],
-      "notes": "TODO"
-    },
-    "recipient": {
-      "status": "uncertain",
-      "value": null,
-      "evidence": [],
-      "notes": "TODO"
-    },
-    "contractor": {
-      "status": "uncertain",
-      "value": null,
-      "evidence": [],
-      "notes": "TODO"
-    },
-    "contractor_tax_id": {
-      "status": "uncertain",
-      "value": null,
-      "evidence": [],
-      "notes": "TODO"
-    }
+    "document_type": {"status": "present", "value": "contract", "evidence": [{"page": 1, "text": "ΣΥΜΒΑΣΗ", "source_kind": "visual"}], "notes": "Σκαναρισμένο, χωρίς text layer. Η χειρόγραφη σημείωση πάνω (τροποποίηση άρθρου 6) δεν αλλάζει τον τύπο: το έγγραφο είναι η σύμβαση"},
+    "issuing_authority": {"status": "present", "value": "ΔΕΥΑ Μαλεβιζίου", "evidence": [{"page": 2, "text": "«Αναθέτουσα Αρχή» είναι η ΔΕΥΑ Μαλεβιζίου", "source_kind": "visual"}], "notes": "Αναθέτουσα Αρχή = issuing. Lenient: ΔΕΥΑΜ / ΔΗΜΟΤΙΚΗ ΕΠΙΧΕΙΡΗΣΗ ΥΔΡΕΥΣΗΣ ΑΠΟΧΕΤΕΥΣΗΣ ΜΑΛΕΒΙΖΙΟΥ"},
+    "recipient": {"status": "not_present", "value": null, "evidence": [], "notes": ""},
+    "contractor": {"status": "present", "value": "ΜΑΡΜΙ Α.Ε.", "evidence": [{"page": 1, "text": "Η εταιρία ΜΑΡΜΙ Α.Ε. με ΑΦΜ 094258860", "source_kind": "visual"}], "notes": "ΠΡΟΜΗΘΕΥΤΗΣ στη σύμβαση"},
+    "contractor_tax_id": {"status": "present", "value": "094258860", "evidence": [{"page": 1, "text": "ΑΦΜ 094258860", "source_kind": "visual"}], "notes": "Επαναλαμβάνεται στη σφραγίδα σελ. 3"}
   },
   "financial_observations": [],
-  "review": {
-    "status": "pending",
-    "reviewer": null,
-    "reviewed_at": null,
-    "notes": ""
-  },
+  "review": {"status": "verified", "reviewer": "N. Tiniakos", "reviewed_at": "2026-11-30", "notes": "none"},
   "annotation_hints": {
     "stratum": "hard",
     "diavgeia_type": "Δ.1",
