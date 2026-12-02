@@ -1,0 +1,22 @@
+{
+  "schema_version": "1.0",
+  "annotation_id": "6ΙΡΔΩΡΥ-ΞΜ2_dev_v1",
+  "document": {
+    "document_id": "6ΙΡΔΩΡΥ-ΞΜ2",
+    "pdf_path": "data/dev/pdf/6ΙΡΔΩΡΥ-ΞΜ2.pdf",
+    "sha256": "0db791b0f007a8bad8a01a97af59879452dc7fd392c84a18ce54391f42d13141",
+    "page_count": 1,
+    "split": "dev"
+  },
+  "scope": "document",
+  "page_number": null,
+  "fields": {
+    "document_type": {"status": "present", "value": "award_decision", "evidence": [{"page": 1, "text": "Αναθέτει στην : « ΚΑΟΥΣΗΣ Α. Α.Ε» ΑΦΜ  094036579", "source_kind": "digital"}], "notes": ""},
+    "issuing_authority": {"status": "present", "value": "Ειδική Επιτροπή", "evidence": [{"page": 1, "text": "Ειδική Επιτροπή", "source_kind": "digital"}], "notes": "Ειδική Επιτροπή της ΥΑ 3373/390/1975 του Δήμου Ηλιούπολης. Lenient: ΔΗΜΟΣ ΗΛΙΟΥΠΟΛΗΣ"},
+    "recipient": {"status": "not_present", "value": null, "evidence": [], "notes": ""},
+    "contractor": {"status": "present", "value": "ΚΑΟΥΣΗΣ Α. Α.Ε", "evidence": [{"page": 1, "text": "Αναθέτει στην : « ΚΑΟΥΣΗΣ Α. Α.Ε» ΑΦΜ  094036579", "source_kind": "digital"}], "notes": ""},
+    "contractor_tax_id": {"status": "present", "value": "094036579", "evidence": [{"page": 1, "text": "ΑΦΜ  094036579", "source_kind": "digital"}], "notes": ""}
+  },
+  "financial_observations": [],
+  "review": {"status": "verified", "reviewer": "N. Tiniakos", "reviewed_at": "2026-12-02", "notes": "Προσχέδιο με βοήθεια LLM· ελέγχθηκε πεδίο-πεδίο απέναντι στο PDF από τον annotator. Corrections: 0"}
+}

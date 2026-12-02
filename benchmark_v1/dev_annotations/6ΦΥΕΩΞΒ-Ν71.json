@@ -1,0 +1,22 @@
+{
+  "schema_version": "1.0",
+  "annotation_id": "6ΦΥΕΩΞΒ-Ν71_dev_v1",
+  "document": {
+    "document_id": "6ΦΥΕΩΞΒ-Ν71",
+    "pdf_path": "data/dev/pdf/6ΦΥΕΩΞΒ-Ν71.pdf",
+    "sha256": "96b0d306635638888c14d4e5589d229d25981828c23123eee703210d4a834af2",
+    "page_count": 3,
+    "split": "dev"
+  },
+  "scope": "document",
+  "page_number": null,
+  "fields": {
+    "document_type": {"status": "present", "value": "award_decision", "evidence": [{"page": 3, "text": "2. Την κατακύρωση του ηλεκτρονικού ανοικτού διαγωνισμού", "source_kind": "digital"}], "notes": ""},
+    "issuing_authority": {"status": "present", "value": "Δημοτική Επιτροπή του Δήμου Ορεστιάδας", "evidence": [{"page": 1, "text": "της Δημοτικής Επιτροπής του Δήμου Ορεστιάδας", "source_kind": "digital"}], "notes": "Απόφαση οργάνου → το όργανο. Distractor: Επιτροπή διενέργειας (πρακτικό)"},
+    "recipient": {"status": "not_present", "value": null, "evidence": [], "notes": ""},
+    "contractor": {"status": "uncertain", "value": null, "evidence": [{"page": 3, "text": "στον οικονομικό φορέα ΚΑΝΙΔΗ ΘΕΟΔΩΡΟ ΤΟΥ ΕΥΑΓΓΕΛΟΥ", "source_kind": "digital"}, {"page": 3, "text": "στον οικονομικό φορέα GANDOIL ΛΙΠΑΝΤΙΚΑ ΜΟΝΟΠΡΟΣΩΠΗ Ε.Π.Ε.", "source_kind": "digital"}], "notes": "Πολλαπλοί ανάδοχοι: ΚΑΝΙΔΗΣ ΘΕΟΔΩΡΟΣ (καύσιμα), GANDOIL ΛΙΠΑΝΤΙΚΑ ΜΟΝΟΠΡΟΣΩΠΗ Ε.Π.Ε. (λιπαντικά)"},
+    "contractor_tax_id": {"status": "not_present", "value": null, "evidence": [], "notes": "Δεν αναφέρεται ΑΦΜ. Distractors: 015478815 και 016374159 μέσα σε ΑΔΑΜ"}
+  },
+  "financial_observations": [],
+  "review": {"status": "verified", "reviewer": "N. Tiniakos", "reviewed_at": "2026-12-02", "notes": "Προσχέδιο με βοήθεια LLM· ελέγχθηκε πεδίο-πεδίο απέναντι στο PDF από τον annotator. Corrections: 0"}
+}

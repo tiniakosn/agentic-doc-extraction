@@ -1,0 +1,22 @@
+{
+  "schema_version": "1.0",
+  "annotation_id": "ΒΛ17ΟΛΒ6-Γ36_dev_v1",
+  "document": {
+    "document_id": "ΒΛ17ΟΛΒ6-Γ36",
+    "pdf_path": "data/dev/pdf/ΒΛ17ΟΛΒ6-Γ36.pdf",
+    "sha256": "2e0005dd73f9541b8d3090035c60e061dca1aef136a379d4b317318ff6b9ce55",
+    "page_count": 2,
+    "split": "dev"
+  },
+  "scope": "document",
+  "page_number": null,
+  "fields": {
+    "document_type": {"status": "present", "value": "administrative_decision", "evidence": [{"page": 2, "text": "Εγκρίνει την σύσταση παραλαβής προμηθειών και έργων", "source_kind": "visual"}], "notes": "Σύσταση επιτροπής παραλαβής, όχι ανάθεση. Text layer χαλασμένο"},
+    "issuing_authority": {"status": "present", "value": "Διοικητικό Συμβούλιο της Κοινωφελούς Επιχείρησης Παξών", "evidence": [{"page": 1, "text": "ΚΟΙΝΩΦΕΛΟΥΣ ΕΠΙΧΕΙΡΗΣΗΣ ΠΑΞΩΝ (Κ.Ε.ΠΑ.)", "source_kind": "visual"}], "notes": "Απόφαση οργάνου → το όργανο (Δ.Σ.). Lenient: Κ.Ε.ΠΑ."},
+    "recipient": {"status": "not_present", "value": null, "evidence": [], "notes": ""},
+    "contractor": {"status": "not_present", "value": null, "evidence": [], "notes": "Τα μέλη της επιτροπής είναι distractors"},
+    "contractor_tax_id": {"status": "not_present", "value": null, "evidence": [], "notes": ""}
+  },
+  "financial_observations": [],
+  "review": {"status": "pending", "reviewer": "N. Tiniakos", "reviewed_at": "2026-12-02", "notes": "Προσχέδιο με βοήθεια LLM· ελέγχθηκε πεδίο-πεδίο απέναντι στο PDF από τον annotator. Corrections: 0"}
+}

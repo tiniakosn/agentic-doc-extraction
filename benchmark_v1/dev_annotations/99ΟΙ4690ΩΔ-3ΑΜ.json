@@ -1,0 +1,22 @@
+{
+  "schema_version": "1.0",
+  "annotation_id": "99ΟΙ4690ΩΔ-3ΑΜ_dev_v1",
+  "document": {
+    "document_id": "99ΟΙ4690ΩΔ-3ΑΜ",
+    "pdf_path": "data/dev/pdf/99ΟΙ4690ΩΔ-3ΑΜ.pdf",
+    "sha256": "16a28255b5e1c997546d595feb76b17d801325760fe86f1f13514338dd8da2cb",
+    "page_count": 13,
+    "split": "dev"
+  },
+  "scope": "document",
+  "page_number": null,
+  "fields": {
+    "document_type": {"status": "present", "value": "tender_notice", "evidence": [{"page": 1, "text": "ΠΡΟΣΚΛΗΣΗ ΣΕ ΔΙΑΔΙΚΑΣΙΑ ΔΙΑΠΡΑΓΜΑΤΕΥΣΗΣ", "source_kind": "digital"}], "notes": "Πρόσκληση σε διαπραγμάτευση χωρίς δημοσίευση (μοναδικός προμηθευτής)"},
+    "issuing_authority": {"status": "present", "value": "ΠΑΝΕΠΙΣΤΗΜΙΑΚΟ ΓΕΝΙΚΟ ΝΟΣΟΚΟΜΕΙΟ «ΑΤΤΙΚΟΝ»", "evidence": [{"page": 1, "text": "Το  ΠΑΝΕΠΙΣΤΗΜΙΑΚΟ ΓΕΝΙΚΟ ΝΟΣΟΚΟΜΕΙΟ «ΑΤΤΙΚΟΝ»", "source_kind": "digital"}], "notes": "Distractors: ΥΠΟΥΡΓΕΙΟ ΥΓΕΙΑΣ, 2η ΥΠΕ, Γ.Ν.Δ.Α. «Η ΑΓΙΑ ΒΑΡΒΑΡΑ» (ενιαίο νοσοκομείο)"},
+    "recipient": {"status": "present", "value": "SIEMENS HEALTHCARE ΑΒΕΕ", "evidence": [{"page": 1, "text": "ΠΡΟΣ: SIEMENS HEALTHCARE ΑΒΕΕ", "source_kind": "digital"}], "notes": "Συγκεκριμένος παραλήπτης"},
+    "contractor": {"status": "not_present", "value": null, "evidence": [], "notes": "Πρόσκληση: η ανάθεση ΔΕΝ έχει ακόμα εγκριθεί (διαφορά από Ψ36246ΜΩΜΖ του test)"},
+    "contractor_tax_id": {"status": "not_present", "value": null, "evidence": [], "notes": "Distractor: 999696736 = ΑΦΜ του νοσοκομείου (Στοιχεία Αναθέτουσας Αρχής, σελ. 2)"}
+  },
+  "financial_observations": [],
+  "review": {"status": "verified", "reviewer": "N. Tiniakos", "reviewed_at": "2026-12-02", "notes": "Προσχέδιο με βοήθεια LLM· ελέγχθηκε πεδίο-πεδίο απέναντι στο PDF από τον annotator. Corrections: 0"}
+}

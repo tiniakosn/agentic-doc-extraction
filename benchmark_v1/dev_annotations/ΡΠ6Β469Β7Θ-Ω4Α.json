@@ -1,0 +1,22 @@
+{
+  "schema_version": "1.0",
+  "annotation_id": "ΡΠ6Β469Β7Θ-Ω4Α_dev_v1",
+  "document": {
+    "document_id": "ΡΠ6Β469Β7Θ-Ω4Α",
+    "pdf_path": "data/dev/pdf/ΡΠ6Β469Β7Θ-Ω4Α.pdf",
+    "sha256": "918147f6c9702f599fb79b630a8e5da442621f77b34533f269a36fb525a35fd4",
+    "page_count": 1,
+    "split": "dev"
+  },
+  "scope": "document",
+  "page_number": null,
+  "fields": {
+    "document_type": {"status": "present", "value": "administrative_decision", "evidence": [{"page": 1, "text": "Την τροποποίηση της υπ. αρίθμ. 127974 σύμβασης πρόσθετης απασχόλησης", "source_kind": "digital"}], "notes": "Τροποποίηση σύμβασης. Η Διαύγεια το κατατάσσει ως «Σύμβαση» (metadata mismatch)"},
+    "issuing_authority": {"status": "present", "value": "Επιτροπή Ερευνών του Ειδικού Λογαριασμού Κονδυλίων Έρευνας Π.Π.", "evidence": [{"page": 1, "text": "Η Επιτροπή Ερευνών του Ειδικού Λογαριασμού Κονδυλίων Έρευνας Π.Π.", "source_kind": "digital"}], "notes": "Απόφαση οργάνου → το όργανο. Lenient: ΕΛΚΕ Πανεπιστημίου Πατρών"},
+    "recipient": {"status": "not_present", "value": null, "evidence": [], "notes": ""},
+    "contractor": {"status": "present", "value": "ΒΑΣΙΛΟΠΟΥΛΟΣ ΦΙΛ. ΣΤΕΦΑΝΟΣ", "evidence": [{"page": 1, "text": "ΒΑΣΙΛΟΠΟΥΛΟΣ ΦΙΛ. ΣΤΕΦΑΝΟΣ", "source_kind": "digital"}], "notes": "Συμβαλλόμενος = contractor. Distractor: ΓΙΑΝΝΑΚΟΠΟΥΛΟΣ ΑΝΤ. ΝΙΚΟΛΑΟΣ (Επιστημονικά Υπεύθυνος)"},
+    "contractor_tax_id": {"status": "not_present", "value": null, "evidence": [], "notes": "Distractor: 998219694 = ΑΦΜ του ΕΛΚΕ (κεφαλίδα)"}
+  },
+  "financial_observations": [],
+  "review": {"status": "pending", "reviewer": "N. Tiniakos", "reviewed_at": "2026-12-02", "notes": "Προσχέδιο με βοήθεια LLM· ελέγχθηκε πεδίο-πεδίο απέναντι στο PDF από τον annotator. Corrections: 0"}
+}

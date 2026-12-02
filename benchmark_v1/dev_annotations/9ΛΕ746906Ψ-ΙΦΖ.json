@@ -1,0 +1,22 @@
+{
+  "schema_version": "1.0",
+  "annotation_id": "9ΛΕ746906Ψ-ΙΦΖ_dev_v1",
+  "document": {
+    "document_id": "9ΛΕ746906Ψ-ΙΦΖ",
+    "pdf_path": "data/dev/pdf/9ΛΕ746906Ψ-ΙΦΖ.pdf",
+    "sha256": "f1d7e38a7fe035c4c21b29f7db5357e5fb445257752f9fd91cd63ee4e95e4653",
+    "page_count": 6,
+    "split": "dev"
+  },
+  "scope": "document",
+  "page_number": null,
+  "fields": {
+    "document_type": {"status": "present", "value": "award_decision", "evidence": [{"page": 1, "text": "Την ανάθεση της προμήθειας", "source_kind": "digital"}], "notes": "6 αποφάσεις Διοικητή (μία ανά σελίδα). Η σειρά κειμένου στο text layer είναι ανακατεμένη"},
+    "issuing_authority": {"status": "present", "value": "ΔΙΟΙΚΗΤΗΣ Γ.Ν. ΝΙΚΑΙΑΣ - ΠΕΙΡΑΙΑ «ΑΓΙΟΣ ΠΑΝΤΕΛΕΗΜΩΝ»", "evidence": [{"page": 1, "text": "Ο ΔΙΟΙΚΗΤΗΣ", "source_kind": "digital"}, {"page": 1, "text": "Γ.Ν.ΝΙΚΑΙΑΣ - ΠΕΙΡΑΙΑ «ΑΓΙΟΣ ΠΑΝΤΕΛΕΗΜΩΝ»", "source_kind": "digital"}], "notes": "Μονομελές όργανο· το νοσοκομείο από την κεφαλίδα. Lenient: Γ.Ν. ΝΙΚΑΙΑΣ - ΠΕΙΡΑΙΑ «ΑΓΙΟΣ ΠΑΝΤΕΛΕΗΜΩΝ». Distractor: 2η Υ.ΠΕ."},
+    "recipient": {"status": "not_present", "value": null, "evidence": [], "notes": "Μόνο ΚΟΙΝΟΠΟΙΗΣΗ"},
+    "contractor": {"status": "uncertain", "value": null, "evidence": [{"page": 1, "text": "MEDIPOWER    (800473978)", "source_kind": "digital"}, {"page": 3, "text": "KALTEQ AE    (999307110)", "source_kind": "digital"}, {"page": 5, "text": "SPINE ACTION    (998413534)", "source_kind": "digital"}], "notes": "Πολλαπλοί ανάδοχοι: MEDIPOWER (σελ. 1-2), KALTEQ AE (σελ. 3), SPINE ACTION (σελ. 4-6). Το σχήμα υποστηρίζει έναν"},
+    "contractor_tax_id": {"status": "uncertain", "value": null, "evidence": [], "notes": "Πολλαπλοί: 800473978 (MEDIPOWER), 999307110 (KALTEQ AE), 998413534 (SPINE ACTION)"}
+  },
+  "financial_observations": [],
+  "review": {"status": "verified", "reviewer": "N. Tiniakos", "reviewed_at": "2026-12-02", "notes": "Προσχέδιο με βοήθεια LLM· ελέγχθηκε πεδίο-πεδίο απέναντι στο PDF από τον annotator. Corrections: 0"}
+}

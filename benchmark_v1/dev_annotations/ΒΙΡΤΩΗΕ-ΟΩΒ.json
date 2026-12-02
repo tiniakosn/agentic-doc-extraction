@@ -1,0 +1,22 @@
+{
+  "schema_version": "1.0",
+  "annotation_id": "ΒΙΡΤΩΗΕ-ΟΩΒ_dev_v1",
+  "document": {
+    "document_id": "ΒΙΡΤΩΗΕ-ΟΩΒ",
+    "pdf_path": "data/dev/pdf/ΒΙΡΤΩΗΕ-ΟΩΒ.pdf",
+    "sha256": "f9f31abc033c17f8c2d1344c8af692b4c40c771608f42ddb60f6edf4adfe481a",
+    "page_count": 1,
+    "split": "dev"
+  },
+  "scope": "document",
+  "page_number": null,
+  "fields": {
+    "document_type": {"status": "present", "value": "award_decision", "evidence": [{"page": 1, "text": "Αναθέτει την προμήθεια λιπαντικών και ανταλλακτικών", "source_kind": "visual"}], "notes": "Text layer μερικώς χαλασμένο (κάποιες λέξεις σωστές, άλλες όχι)"},
+    "issuing_authority": {"status": "present", "value": "Δήμαρχος του Δήμου Τριφυλίας", "evidence": [{"page": 1, "text": "Ο Δήμαρχος του Δήμου Τριφυλίας", "source_kind": "visual"}], "notes": "Μονομελές όργανο. Lenient: ΔΗΜΟΣ ΤΡΙΦΥΛΙΑΣ"},
+    "recipient": {"status": "not_present", "value": null, "evidence": [], "notes": ""},
+    "contractor": {"status": "present", "value": "Χρήστος Π. Σταθόπουλος", "evidence": [{"page": 1, "text": "ελαιοτριβείο Χρήστος Π. Σταθόπουλος, με ΑΦΜ 024130490", "source_kind": "visual"}], "notes": "Συνεργείο αυτοκινήτων - ελαιοτριβείο. Δίδυμο με ΒΙΡΤΩΗΕ-ΙΨΦ"},
+    "contractor_tax_id": {"status": "present", "value": "024130490", "evidence": [{"page": 1, "text": "με ΑΦΜ 024130490", "source_kind": "visual"}], "notes": "Τα ψηφία είναι σωστά και στο text layer"}
+  },
+  "financial_observations": [],
+  "review": {"status": "pending", "reviewer": "N. Tiniakos", "reviewed_at": "2026-12-02", "notes": "Προσχέδιο με βοήθεια LLM· ελέγχθηκε πεδίο-πεδίο απέναντι στο PDF από τον annotator. Corrections: 0"}
+}
