@@ -11,44 +11,14 @@
   "scope": "document",
   "page_number": null,
   "fields": {
-    "document_type": {
-      "status": "uncertain",
-      "value": null,
-      "evidence": [],
-      "notes": "TODO"
-    },
-    "issuing_authority": {
-      "status": "uncertain",
-      "value": null,
-      "evidence": [],
-      "notes": "TODO"
-    },
-    "recipient": {
-      "status": "uncertain",
-      "value": null,
-      "evidence": [],
-      "notes": "TODO"
-    },
-    "contractor": {
-      "status": "uncertain",
-      "value": null,
-      "evidence": [],
-      "notes": "TODO"
-    },
-    "contractor_tax_id": {
-      "status": "uncertain",
-      "value": null,
-      "evidence": [],
-      "notes": "TODO"
-    }
+    "document_type": {"status": "present", "value": "award_decision", "evidence": [{"page": 1, "text": "β. Αναθέτουμε απευθείας στον ΠΑΠΑΔΗΜΗΤΡΙΟΥ ΚΩΝΣΤΑΝΤΙΝΟΣ με ΑΦΜ 050887493", "source_kind": "digital"}], "notes": "Η σειρά κειμένου στο text layer είναι ανακατεμένη (layout)"},
+    "issuing_authority": {"status": "present", "value": "ΔΗΜΟΣ ΛΗΜΝΟΥ", "evidence": [{"page": 1, "text": "ΔΗΜΟΣ ΛΗΜΝΟΥ", "source_kind": "digital"}], "notes": "Ίδιο με 9Θ3ΥΩΛΘ-53Π. Distractor: ΝΟΜΟΣ ΛΕΣΒΟΥ"},
+    "recipient": {"status": "not_present", "value": null, "evidence": [], "notes": ""},
+    "contractor": {"status": "present", "value": "ΠΑΠΑΔΗΜΗΤΡΙΟΥ ΚΩΝΣΤΑΝΤΙΝΟΣ", "evidence": [{"page": 1, "text": "β. Αναθέτουμε απευθείας στον ΠΑΠΑΔΗΜΗΤΡΙΟΥ ΚΩΝΣΤΑΝΤΙΝΟΣ με ΑΦΜ 050887493", "source_kind": "digital"}], "notes": ""},
+    "contractor_tax_id": {"status": "present", "value": "050887493", "evidence": [{"page": 1, "text": "με ΑΦΜ 050887493", "source_kind": "digital"}], "notes": ""}
   },
   "financial_observations": [],
-  "review": {
-    "status": "pending",
-    "reviewer": null,
-    "reviewed_at": null,
-    "notes": ""
-  },
+  "review": {"status": "verified", "reviewer": "N. Tiniakos", "reviewed_at": "2026-11-30", "notes": "none"},
   "annotation_hints": {
     "stratum": "assignments",
     "diavgeia_type": "Δ.1",
