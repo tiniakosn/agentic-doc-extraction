@@ -11,44 +11,14 @@
   "scope": "document",
   "page_number": null,
   "fields": {
-    "document_type": {
-      "status": "uncertain",
-      "value": null,
-      "evidence": [],
-      "notes": "TODO"
-    },
-    "issuing_authority": {
-      "status": "uncertain",
-      "value": null,
-      "evidence": [],
-      "notes": "TODO"
-    },
-    "recipient": {
-      "status": "uncertain",
-      "value": null,
-      "evidence": [],
-      "notes": "TODO"
-    },
-    "contractor": {
-      "status": "uncertain",
-      "value": null,
-      "evidence": [],
-      "notes": "TODO"
-    },
-    "contractor_tax_id": {
-      "status": "uncertain",
-      "value": null,
-      "evidence": [],
-      "notes": "TODO"
-    }
+    "document_type": {"status": "present", "value": "administrative_decision", "evidence": [{"page": 1, "text": "Την τροποποίηση της υπ. αρίθμ. 31172 σύμβασης πρόσθετης απασχόλησης", "source_kind": "digital"}], "notes": "Τροποποίηση σύμβασης → administrative_decision"},
+    "issuing_authority": {"status": "present", "value": "Επιτροπή Ερευνών του Ειδικού Λογαριασμού Κονδυλίων Έρευνας του Πανεπιστημίου Πελοποννήσου", "evidence": [{"page": 1, "text": "Η Επιτροπή Ερευνών του Ειδικού Λογαριασμού Κονδυλίων Έρευνας του Πανεπιστημίου", "source_kind": "digital"}], "notes": "Απόφαση οργάνου → το όργανο. Distractor: Μονάδα Οικονομικής και Διοικητικής Υποστήριξης (κεφαλίδα)"},
+    "recipient": {"status": "not_present", "value": null, "evidence": [], "notes": ""},
+    "contractor": {"status": "present", "value": "ΠΛΥΜΑΚΗΣ ΛΕΩ. ΙΩΣΗΦ", "evidence": [{"page": 1, "text": "ΠΛΥΜΑΚΗΣ ΛΕΩ. ΙΩΣΗΦ", "source_kind": "digital"}], "notes": "Συμβαλλόμενος = contractor. Εδώ ο ίδιος είναι ΚΑΙ Επιστημονικά Υπεύθυνος (εξαίρεση στο μοτίβο distractor)"},
+    "contractor_tax_id": {"status": "not_present", "value": null, "evidence": [], "notes": ""}
   },
   "financial_observations": [],
-  "review": {
-    "status": "pending",
-    "reviewer": null,
-    "reviewed_at": null,
-    "notes": ""
-  },
+  "review": {"status": "verified", "reviewer": "N. Tiniakos", "reviewed_at": "2026-11-30", "notes": "none"},
   "annotation_hints": {
     "stratum": "contracts",
     "diavgeia_type": "Γ.3.4",
