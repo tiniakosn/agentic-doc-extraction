@@ -35,6 +35,13 @@ def decide_field_action(
             decision_source="deterministic_validation",
         )
 
+    if deterministic and deterministic.get("status") == "needs_review":
+        return FieldDecision(
+            action="review",
+            reason=deterministic.get("reason", "Deterministic validation needs review"),
+            decision_source="deterministic_validation",
+        )
+
     value = verification.get("value_grounding")
     evidence = verification.get("evidence_matching")
     references = verification.get("source_references", [])

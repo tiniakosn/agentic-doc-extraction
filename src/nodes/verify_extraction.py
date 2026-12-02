@@ -7,7 +7,7 @@ from src.evaluation.spatial_verifier import compare_boxes
 from src.evaluation.source_anchor import anchor_value
 from src.schemas.workflow_state import WorkflowState
 from src.evaluation.verification_decision import decide_field_action
-from src.evaluation.field_validation import validate_greek_afm
+from src.evaluation.field_validation import afm_context, validate_greek_afm
 
 
 ROLE_LABELS = {
@@ -66,15 +66,29 @@ def verify_extraction_node(state: WorkflowState) -> dict:
             and field["status"] == "present"
         ):
             is_valid = validate_greek_afm(field["value"])
+            context = afm_context(field["value"], source_text)
 
-            deterministic_validation = {
-                "status": "valid" if is_valid else "invalid",
-                "reason": (
-                    "Valid Greek AFM format and checksum"
-                    if is_valid
-                    else "Invalid Greek AFM format or checksum"
-                ),
-            }
+            if context == "embedded":
+                deterministic_validation = {
+                    "status": "invalid",
+                    "reason": "Digits occur only inside another identifier (e.g. ΑΔΑΜ)",
+                }
+            elif not is_valid:
+                deterministic_validation = {
+                    "status": "invalid",
+                    "reason": "Invalid Greek AFM format or checksum",
+                }
+            elif context == "unlabeled":
+                deterministic_validation = {
+                    "status": "needs_review",
+                    "reason": "Valid checksum but no AFM/VAT label next to the number",
+                }
+            else:
+                deterministic_validation = {
+                    "status": "valid",
+                    "reason": "Valid Greek AFM checksum and AFM label in context",
+                }
+            deterministic_validation["context"] = context
 
         # Fields without an asserted value
         if field["status"] != "present":

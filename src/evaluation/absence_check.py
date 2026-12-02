@@ -5,7 +5,7 @@ field could exist. This is a heuristic signal, not proof of absence.
 """
 import re
 
-from src.evaluation.field_validation import validate_greek_afm
+from src.evaluation.field_validation import afm_context
 from src.evaluation.normalization import normalized
 
 # Patterns applied to accent-free, casefolded text (see normalization.normalized).
@@ -19,7 +19,8 @@ ROLE_CUES = {
     ),
 }
 
-AFM_CANDIDATE = re.compile(r"(?<!\d)\d{9}(?!\d)")
+# 8-9 digits: real documents contain mistyped 8-digit AFMs.
+AFM_CANDIDATE = re.compile(r"(?<!\d)\d{8,9}(?!\d)")
 
 
 def check_absence(field_name: str, source_text: str) -> dict:
@@ -33,10 +34,12 @@ def check_absence(field_name: str, source_text: str) -> dict:
         }
 
     if field_name == "contractor_tax_id":
+        # A cue is a number with an AFM/VAT label next to it; unlabeled
+        # 9-digit codes (material codes, ΑΔΑΜ fragments) are not cues.
         cues = [
             candidate
             for candidate in AFM_CANDIDATE.findall(source_text)
-            if validate_greek_afm(candidate)
+            if afm_context(candidate, source_text) == "labeled"
         ]
     elif field_name in ROLE_CUES:
         text = normalized(source_text)
