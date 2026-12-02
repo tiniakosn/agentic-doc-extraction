@@ -10,6 +10,7 @@ from langchain_core.messages import HumanMessage
 
 from src.schemas.page_extraction import PageExtraction
 from src.extraction.llm_extractor import MODEL
+from src.extraction.prompts import EXTRACTION_RULES, IMAGE_MODALITY_NOTE
 
 
 def extract_from_image(
@@ -52,22 +53,9 @@ def extract_from_image(
     )
 
     prompt = (
-        "Ανάλυσε τη συγκεκριμένη σελίδα ελληνικού "
-        "δημόσιου εγγράφου και επέστρεψε αποκλειστικά "
-        "έγκυρο JSON σύμφωνα με το PageExtraction schema. "
-        "Εξήγαγε document_type, issuing_authority, "
-        "recipient, contractor και contractor_tax_id. "
-        "Κάθε πεδίο πρέπει να έχει value, status, evidence. "
-        "Επιτρεπόμενα status: present, not_present, uncertain. "
-        "Για present δώσε value και evidence. "
-        "Για not_present δώσε value=null και evidence=null. "
-        "Για uncertain μην επινοείς τιμές. "
-        "Ο παραλήπτης μιας πρόσκλησης δεν είναι απαραίτητα "
-        "ανάδοχος. Μην υποθέτεις ανάθεση χωρίς ρητή "
-        "τεκμηρίωση. "
-        "Το evidence πρέπει να προέρχεται από το ορατό "
-        "κείμενο της εικόνας. "
-        "Μην συμπληρώνεις πληροφορίες από υποθέσεις."
+        "Ανάλυσε τη συγκεκριμένη σελίδα ελληνικού δημόσιου εγγράφου. "
+        + EXTRACTION_RULES
+        + IMAGE_MODALITY_NOTE
     )
 
     if feedback:

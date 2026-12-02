@@ -5,6 +5,7 @@ from dotenv import load_dotenv
 from langchain_core.messages import HumanMessage
 
 from src.extraction.llm_client import get_llm, unwrap_structured
+from src.extraction.prompts import EXTRACTION_RULES, TEXT_MODALITY_NOTE
 
 from src.schemas.page_extraction import PageExtraction
 
@@ -41,19 +42,7 @@ def extract_from_text(
         include_raw=True,
     )
 
-    prompt = (
-        "Επέστρεψε αποκλειστικά έγκυρο JSON με τα πεδία "
-        "document_type, issuing_authority, recipient, "
-        "contractor και contractor_tax_id. "
-        "Κάθε πεδίο περιέχει value, status, evidence. "
-        "Επιτρεπόμενα status: present, not_present, uncertain. "
-        "Για present απαιτούνται value και evidence. "
-        "Για not_present δώσε value=null και evidence=null. "
-        "Για uncertain μην επινοείς πληροφορίες. "
-        "Ο παραλήπτης μιας πρόσκλησης δεν είναι απαραίτητα ανάδοχος. "
-        "Το OCR μπορεί να έχει λάθη και προβλήματα reading order. "
-        "Μη συμπληρώνεις μη τεκμηριωμένα στοιχεία.\n\n"
-    )
+    prompt = EXTRACTION_RULES + TEXT_MODALITY_NOTE + "\n\n"
 
     if feedback:
         prompt += f"ΔΙΟΡΘΩΣΗ ΠΡΟΗΓΟΥΜΕΝΗΣ ΠΡΟΣΠΑΘΕΙΑΣ:\n{feedback}\n\n"

@@ -50,8 +50,8 @@ from benchmark_v1.scripts.evaluate_pilot import normalize_document_type
         ("Απόφαση απευθείας ανάθεσης", "award_decision"),
         ("Απευθείας ανάθεση", "award_decision"),
         ("Πράξη αναθέσεως", "award_decision"),
-        ("invitation", "invitation"),
-        ("Πρόσκληση υποβολής προσφοράς", "invitation"),
+        ("invitation", "tender_notice"),
+        ("Πρόσκληση υποβολής προσφοράς", "tender_notice"),
         ("ΑΠΟΦΑΣΗ", "αποφαση"),
     ],
 )

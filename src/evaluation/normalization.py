@@ -10,6 +10,22 @@ import unicodedata
 from src.evaluation.text_normalization import fold_confusables
 
 
+CANONICAL_DOCUMENT_TYPES = {
+    "award_decision",
+    "tender_notice",
+    "contract",
+    "administrative_decision",
+}
+
+# Labels used before the four-type scheme (dev v1 pilot annotations, old outputs).
+LEGACY_DOCUMENT_TYPES = {
+    "invitation": "tender_notice",
+    "contract_summary": "contract",
+    "commitment_decision": "administrative_decision",
+    "administrative_order": "administrative_decision",
+}
+
+
 def normalized(value):
     """Confusables/accents/case/whitespace normalization."""
     if value is None:
@@ -25,37 +41,34 @@ def normalized(value):
 
 
 def normalize_document_type(value):
-    """Map well-supported document-type synonyms to canonical types."""
+    """Map labels and free-text descriptions to the four canonical types.
+
+    Safety net only: extractors are instructed to answer with a canonical type.
+    Order matters (amendments before awards, awards before contracts).
+    Unknown descriptions are intentionally NOT forced into a category.
+    """
     s = normalized(value)
     if not s:
         return s
 
-    canonical_types = {
-        "award_decision",
-        "invitation",
-        "commitment_decision",
-        "administrative_order",
-        "administrative_decision",
-        "contract_summary",
-    }
+    s_code = s.replace(" ", "_")
+    if s_code in CANONICAL_DOCUMENT_TYPES:
+        return s_code
+    if s_code in LEGACY_DOCUMENT_TYPES:
+        return LEGACY_DOCUMENT_TYPES[s_code]
 
-    if s in canonical_types:
-        return s
     if "αναληψη" in s and "υποχρεωσ" in s:
-        return "commitment_decision"
-    if "περιληψη συμβαση" in s or "contract_summary" in s:
-        return "contract_summary"
-    if "προσκληση" in s or s == "invitation":
-        return "invitation"
-    if (
-        ("απευθειασ" in s and "αναθεσ" in s)
-        or "πραξη αναθεσ" in s
-        or "αναθεση προμηθειασ" in s
-    ):
+        return "administrative_decision"
+    if "τροποποιησ" in s or "amend" in s:
+        return "administrative_decision"
+    if any(k in s for k in ("προσκλησ", "διακηρυξ", "προκηρυξ", "tender", "invitation")):
+        return "tender_notice"
+    if any(k in s for k in ("κατακυρωσ", "αναθεσ", "αναθετ", "εντολη αγορασ", "award")):
         return "award_decision"
-    if "διαταγη διοικητου" in s or "διαταξη διοικητου" in s:
-        return "administrative_order"
-    # Unknown names are intentionally NOT forced into a category.
+    if any(k in s for k in ("συμβασ", "συμφωνητικ", "contract")):
+        return "contract"
+    if any(k in s for k in ("διαταγη", "συγκροτησ", "συστασ", "διαπιστων")):
+        return "administrative_decision"
     return s
 
 
