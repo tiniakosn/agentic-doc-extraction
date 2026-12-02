@@ -11,44 +11,14 @@
   "scope": "document",
   "page_number": null,
   "fields": {
-    "document_type": {
-      "status": "uncertain",
-      "value": null,
-      "evidence": [],
-      "notes": "TODO"
-    },
-    "issuing_authority": {
-      "status": "uncertain",
-      "value": null,
-      "evidence": [],
-      "notes": "TODO"
-    },
-    "recipient": {
-      "status": "uncertain",
-      "value": null,
-      "evidence": [],
-      "notes": "TODO"
-    },
-    "contractor": {
-      "status": "uncertain",
-      "value": null,
-      "evidence": [],
-      "notes": "TODO"
-    },
-    "contractor_tax_id": {
-      "status": "uncertain",
-      "value": null,
-      "evidence": [],
-      "notes": "TODO"
-    }
+    "document_type": {"status": "present", "value": "contract", "evidence": [{"page": 1, "text": "μεταξύ των κάτωθι συμβαλλομένων", "source_kind": "visual"}], "notes": "Σύμβαση άδειας παράστασης (πνευματικά δικαιώματα). Σκαναρισμένο"},
+    "issuing_authority": {"status": "present", "value": "ΚΡΑΤΙΚΟ ΘΕΑΤΡΟ ΒΟΡΕΙΟΥ ΕΛΛΑΔΟΣ", "evidence": [{"page": 1, "text": "«ΚΡΑΤΙΚΟ ΘΕΑΤΡΟ ΒΟΡΕΙΟΥ ΕΛΛΑΔΟΣ»", "source_kind": "visual"}], "notes": "Ο δημόσιος φορέας (Ν.Π.Ι.Δ.). Παγίδα: στη σύμβαση αποκαλείται «ΕΠΙΧΕΙΡΗΜΑΤΙΑΣ». Distractor: INFORMATICS DEVELOPMENT AGENCY (ψηφιακή υπογραφή Διαύγειας)"},
+    "recipient": {"status": "not_present", "value": null, "evidence": [], "notes": ""},
+    "contractor": {"status": "present", "value": "Κ. ΣΑΜΑΡΑΣ ΚΑΙ ΣΙΑ Ο.Ε. - ΕΤΑΙΡΕΙΑ ΠΡΟΣΤΑΣΙΑΣ ΣΥΓΓΡΑΦΙΚΟΥ ΔΙΚΑΙΩΜΑΤΟΣ – ΣΟΠΕ", "evidence": [{"page": 1, "text": "«Κ. ΣΑΜΑΡΑΣ ΚΑΙ ΣΙΑ Ο.Ε.", "source_kind": "visual"}], "notes": "Ο αντισυμβαλλόμενος («ΕΤΑΙΡΕΙΑ»). Lenient: ΣΟΠΕ / Κ. ΣΑΜΑΡΑΣ & ΣΙΑ Ο.Ε."},
+    "contractor_tax_id": {"status": "uncertain", "value": null, "evidence": [{"page": 7, "text": "ΑΦΜ: 092?15841", "source_kind": "visual"}], "notes": "Μόνο στη σφραγίδα σελ. 7· ένα ψηφίο καλύπτεται από υπογραφή. Μόνο το 0 περνά Mod-11 → πιθανώς 092015841, αλλά δεν είναι αναγνώσιμο. Distractor: 090024737 = ΑΦΜ ΚΘΒΕ"}
   },
   "financial_observations": [],
-  "review": {
-    "status": "pending",
-    "reviewer": null,
-    "reviewed_at": null,
-    "notes": ""
-  },
+  "review": {"status": "verified", "reviewer": "N. Tiniakos", "reviewed_at": "2026-11-30", "notes": "none"},
   "annotation_hints": {
     "stratum": "hard",
     "diavgeia_type": "Δ.1",
