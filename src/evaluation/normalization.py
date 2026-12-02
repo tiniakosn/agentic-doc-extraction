@@ -1,17 +1,21 @@
 """Shared value normalization for the pipeline and evaluation scripts.
 
-Conservative: removes accents, case and extra whitespace.
+Conservative: removes accents, case and extra whitespace, and folds
+Greek/Latin look-alike letters inside Greek words.
 It does NOT perform identity resolution (e.g. abbreviations).
 """
 import re
 import unicodedata
 
+from src.evaluation.text_normalization import fold_confusables
+
 
 def normalized(value):
-    """Accents/case/whitespace normalization."""
+    """Confusables/accents/case/whitespace normalization."""
     if value is None:
         return None
     s = unicodedata.normalize("NFKC", str(value))
+    s = fold_confusables(s)
     s = "".join(
         c for c in unicodedata.normalize("NFD", s)
         if unicodedata.category(c) != "Mn"

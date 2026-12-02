@@ -1,10 +1,11 @@
-
 import re
 import unicodedata
 from dataclasses import dataclass
 from typing import Literal
 
 from rapidfuzz.fuzz import partial_ratio
+
+from src.evaluation.text_normalization import fold_confusables
 
 
 VerificationStatus = Literal[
@@ -23,6 +24,7 @@ class EvidenceResult:
 
 def normalize(text: str) -> str:
     text = unicodedata.normalize("NFKC", text)
+    text = fold_confusables(text)
     text = text.casefold()
 
     # Normalize whitespace only; preserve punctuation and digits.
@@ -69,7 +71,8 @@ def verify_evidence(
 
 
 def _fold_tokens(text: str) -> list[str]:
-    """Casefold, strip accents, split into word tokens."""
+    """Fold confusables, casefold, strip accents, split into word tokens."""
+    text = fold_confusables(unicodedata.normalize("NFKC", text))
     text = unicodedata.normalize("NFD", text.casefold())
     text = "".join(c for c in text if not unicodedata.combining(c))
     return re.findall(r"\w+", text)
